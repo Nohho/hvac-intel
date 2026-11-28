@@ -200,6 +200,12 @@
       "date": "2026-11-26",
       "value": 11960,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-11-27",
+      "value": 12330,
+      "src": "westmetall",
+      "brief_value": 12251
     }
   ],
   "aluminium_lme_usd_t": [
@@ -396,6 +402,11 @@
     {
       "date": "2026-11-26",
       "value": 2820.5,
+      "src": "westmetall"
+    },
+    {
+      "date": "2026-11-27",
+      "value": 2835.5,
       "src": "westmetall"
     }
   ],
@@ -789,11 +800,6 @@
     }
   ],
   "copper_shfe_cny_t": [
-    {
-      "date": "2025-11-27",
-      "value": 86990,
-      "src": "sina"
-    },
     {
       "date": "2025-11-28",
       "value": 87430,
@@ -2006,11 +2012,6 @@
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-11-27",
-      "value": 10925,
-      "src": "westmetall"
-    },
     {
       "date": "2025-11-28",
       "value": 10985.5,
@@ -3270,6 +3271,11 @@
       "date": "2026-11-26",
       "value": 11960,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-11-27",
+      "value": 12330,
+      "src": "westmetall"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -3314,6 +3320,13 @@
       "low": 64500,
       "high": 65500,
       "src": "brief"
+    },
+    {
+      "date": "2026-11-27",
+      "value": 65500,
+      "low": 65500,
+      "high": 65500,
+      "src": "brief"
     }
   ],
   "refrigerant_r410a_cny_t": [
@@ -3354,13 +3367,13 @@
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-11-25",
+    "date": "2026-11-27",
     "region": "华东",
     "outlet": "氟务在线",
     "items": [
       {
         "name": "R32",
-        "low": 64500,
+        "low": 65500,
         "high": 65500
       }
     ]
