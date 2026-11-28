@@ -61,6 +61,11 @@
      "date": "2026-11-25",
      "change": "PCIM分析称安森美部分产品交期由年初26周以上拉长至10月逾50周，主要客户MOSFET及分立元件到货仅约下单量七成；安森美取消捷克约19亿欧元扩产计划",
      "text_en": "PCIM analysis: onsemi lead times for some products stretched from over 26 weeks early in the year to over 50 weeks by October, with key customers receiving only about 70% of ordered MOSFETs and discretes; onsemi cancelled its ~EUR 1.9B Czech expansion plan"
+    },
+    {
+     "date": "2026-11-26",
+     "change": "PCIM 11-24 行业分析：AI 基建需求把硅基功率半导体拉入短缺，安森美交期逾 50 周、主要客户到货仅约七成，ST 订单出货比远高于 2；英飞凌数据中心电源收入 2026 财年约 22 亿欧元、预计 2027 财年近 40 亿欧元；ST 11-04 通知自 2027 年 1 月起涨价（幅度未定）；TI 交期由 12 周拉至 24 周",
+     "text_en": "PCIM Nov 24 industry analysis: AI infrastructure demand pulls silicon power semiconductors into shortage; onsemi lead times over 50 weeks with top customers receiving ~70% of orders; ST book-to-bill far above 2; Infineon data-center power revenue ~EUR 2.2B in FY2026, expected near EUR 4B in FY2027; ST notified a price rise from January 2027 (range undecided); TI lead times stretch from 12 to 24 weeks"
     }
    ],
    "title": "安森美第二轮涨价",
@@ -97,6 +102,11 @@
      "date": "2026-11-05",
      "change": "iM证券11-02：村田产能利用率95%、AI服务器高容MLCC市占率约70%、需求至少旺到2028。",
      "text_en": "iM Securities Nov 2: Murata utilization at 95%, ~70% share of AI-server high-capacitance MLCC, demand strong through at least 2028."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "停产范围明确为 GRM、GRJ、GRT、GXM、GXT、GCM、GCJ、GCG、ZRA 九个系列的部分料号，最终出货 2029-03-31（最后下单 2028-03-31 不变）",
+     "text_en": "Discontinuation scope clarified as selected part numbers across nine series (GRM, GRJ, GRT, GXM, GXT, GCM, GCJ, GCG, ZRA); final shipment Mar 31, 2029 (last order Mar 31, 2028 unchanged)"
     }
    ],
    "title": "村田消费型通用 MLCC 停产",
@@ -328,6 +338,11 @@
      "date": "2026-11-22",
      "change": "三星电机 Q3 MLCC 均价同比 +21.4%；Q4 涨价扩大至 AI 用 X6S +10%–20%（TrendForce 估计），消费级 X5R +25%–30%。",
      "text_en": "Samsung Electro-Mechanics Q3 MLCC average price +21.4% YoY; Q4 hikes extend to AI-grade X6S +10%-20% (TrendForce estimate), consumer X5R +25%-30%."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "TrendForce 口径 MLCC 交期由 9 月底 32 周拉至 11 月中 40 周；AMD MI450 单板 MLCC 用量由 1,440 颗跳至 10,544 颗（+632%）；三星电机再签 8,793 亿韩元 AI 服务器 MLCC 长约（2026-12-21 至 2027-12-21）",
+     "text_en": "TrendForce: MLCC lead times stretched from 32 weeks at end-September to 40 weeks by mid-November; AMD MI450 single-board MLCC count jumps from 1,440 to 10,544 (+632%); Samsung Electro-Mechanics signs another KRW 879.3B AI-server MLCC long-term contract (Dec 21, 2026-Dec 21, 2027)"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -577,6 +592,11 @@
      "date": "2026-11-27",
      "change": "LME 铜盘中一度 +6.45% 至约 12,595 美元/吨（1 月以来最大单日涨幅），沪铜主力收 93,660 元/吨（+5.51%）；LME 11-26 收盘 11,872 美元/吨（+1.91%）；美国精炼铜关税 15% 建议仍未批准。",
      "text_en": "LME copper jumped as much as +6.45% intraday to about $12,595/t (largest single-day gain since January); SHFE copper closed at 93,660 yuan/t (+5.51%); LME closed at $11,872/t on 11-26 (+1.91%); the proposed 15% US refined-copper tariff remains unapproved."
+    },
+    {
+     "date": "2026-11-28",
+     "change": "LME 三个月铜 11-27 收 12,251 美元/吨（+3.19%），盘中一度 +6.45% 至 12,637.50 美元（2 月以来最大单日涨幅）；沪铜主力收 93,660 元/吨（+5.51%）；全周 +0.84%，但 11 月累计 -17%（1 月以来最大月度跌幅）；LME 铜库存 338,325 吨",
+     "text_en": "LME three-month copper closed Nov 27 at $12,251/t (+3.19%), intraday up as much as +6.45% to $12,637.50 (biggest one-day gain since February); SHFE copper closed at RMB 93,660/t (+5.51%); up +0.84% for the week but -17% for November (steepest monthly drop since January); LME copper stocks 338,325 t"
     }
    ],
    "title": "铜价历史高位",
@@ -848,6 +868,11 @@
      "date": "2026-11-27",
      "change": "现货 DDR5 16Gb 跌 0.71%、DDR4 16Gb 跌 1.13%；TrendForce 预计 NAND 合约价 2027Q1 环比 -0~5%、Q2 起全线下跌；美光 11-27 +7.60%。",
      "text_en": "Spot DDR5 16Gb -0.71%, DDR4 16Gb -1.13%; TrendForce expects NAND contract prices -0~5% QoQ in 2027Q1 and falling across the board from Q2; Micron +7.60% on 11-27."
+    },
+    {
+     "date": "2026-11-25",
+     "change": "TrendForce 下调 2027 展望：NAND 收入 4,193 亿美元（+29%）、DRAM 1.15 万亿美元（+69%）；NAND 现货自 10 月中下旬以来 -20%，512Gb 晶圆 14.30 美元；NAND 合约价 2027Q1 环比 -0~5%、Q2 起全线下跌；DRAM 合约仍涨（Q4 +8%、2027Q1 +5%）",
+     "text_en": "TrendForce cuts 2027 outlook: NAND revenue $419.3B (+29%), DRAM $1.15T (+69%); NAND spot down ~20% since mid-to-late October, 512Gb wafers $14.30; NAND contract prices -0~5% QoQ in Q1 2027, falling across the board from Q2; DRAM contracts still rising (+8% in Q4, +5% in Q1 2027)"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -3128,6 +3153,11 @@
      "date": "2026-11-25",
      "change": "R32 单点报价 65,500 元/吨（浙江大厂）；R32/R134a 主流现货约 6.5 万元/吨、处十年高位；R410A 当日区间未核实到；R22 2027-01-01 起禁产新机。",
      "text_en": "R32 quoted at a single point of RMB 65,500/t (a major Zhejiang plant); mainstream R32/R134a spot around RMB 65,000/t, a decade high; no R410A range verified for the day; new R22 multi-split units banned from production from Jan 1, 2027."
+    },
+    {
+     "date": "2026-11-27",
+     "change": "R32 11-27 浙江大厂与东岳均报 65,500 元/吨持平（浙江大厂 13 万吨产能、负荷约 5 成；东岳 12 万吨、负荷约 7 成）；R410A 最近可核实 11-23 华东 59,000 元/吨持平",
+     "text_en": "R32 quoted at RMB 65,500/t by both a Zhejiang major and Dongyue on Nov 27, flat (Zhejiang major 130kt capacity, ~50% load; Dongyue 120kt, ~70% load); R410A last verified at RMB 59,000/t in East China on Nov 23, flat"
     }
    ]
   },
