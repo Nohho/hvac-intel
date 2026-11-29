@@ -343,6 +343,11 @@
      "date": "2026-11-28",
      "change": "TrendForce 口径 MLCC 交期由 9 月底 32 周拉至 11 月中 40 周；AMD MI450 单板 MLCC 用量由 1,440 颗跳至 10,544 颗（+632%）；三星电机再签 8,793 亿韩元 AI 服务器 MLCC 长约（2026-12-21 至 2027-12-21）",
      "text_en": "TrendForce: MLCC lead times stretched from 32 weeks at end-September to 40 weeks by mid-November; AMD MI450 single-board MLCC count jumps from 1,440 to 10,544 (+632%); Samsung Electro-Mechanics signs another KRW 879.3B AI-server MLCC long-term contract (Dec 21, 2026-Dec 21, 2027)"
+    },
+    {
+     "date": "2026-11-30",
+     "change": "三星电机拒绝苹果 MLCC 降价要求（MoneyToday 11-29），2027 年产能约 60% 已被长约锁定；村田拟 5 年投 1 万亿日元扩产 MLCC、目标 FY2030 销售额翻倍，7 月以来部分 AI/车规 MLCC 已涨 10%–40%；1.6T 光模块单颗 MLCC 用量较 800G 增加近七成",
+     "text_en": "Samsung Electro-Mechanics rejected Apple's MLCC price-cut request (MoneyToday Nov 29); about 60% of 2027 capacity already locked in long-term contracts; Murata plans a 1 trillion yen MLCC expansion over 5 years targeting doubled sales by FY2030; some AI/automotive MLCCs already up 10%-40% since July; a 1.6T optical module uses nearly 70% more MLCCs per unit than 800G"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -597,6 +602,11 @@
      "date": "2026-11-28",
      "change": "LME 三个月铜 11-27 收 12,251 美元/吨（+3.19%），盘中一度 +6.45% 至 12,637.50 美元（2 月以来最大单日涨幅）；沪铜主力收 93,660 元/吨（+5.51%）；全周 +0.84%，但 11 月累计 -17%（1 月以来最大月度跌幅）；LME 铜库存 338,325 吨",
      "text_en": "LME three-month copper closed Nov 27 at $12,251/t (+3.19%), intraday up as much as +6.45% to $12,637.50 (biggest one-day gain since February); SHFE copper closed at RMB 93,660/t (+5.51%); up +0.84% for the week but -17% for November (steepest monthly drop since January); LME copper stocks 338,325 t"
+    },
+    {
+     "date": "2026-11-30",
+     "change": "周一亚市 LME 铜回落至约 12,069.50 美元/吨（-0.8%，盘中一度 -1.7%），周五暴涨后获利回吐；11 月累计仍 -17%；洋山溢价约 320 美元/吨，仍处高位",
+     "text_en": "LME copper eased to about $12,069.50/t in Monday Asian trading (-0.8%, as much as -1.7% intraday) after Friday's surge; November still -17%; Yangshan premium about $320/t, still elevated"
     }
    ],
    "title": "铜价历史高位",
@@ -873,6 +883,11 @@
      "date": "2026-11-25",
      "change": "TrendForce 下调 2027 展望：NAND 收入 4,193 亿美元（+29%）、DRAM 1.15 万亿美元（+69%）；NAND 现货自 10 月中下旬以来 -20%，512Gb 晶圆 14.30 美元；NAND 合约价 2027Q1 环比 -0~5%、Q2 起全线下跌；DRAM 合约仍涨（Q4 +8%、2027Q1 +5%）",
      "text_en": "TrendForce cuts 2027 outlook: NAND revenue $419.3B (+29%), DRAM $1.15T (+69%); NAND spot down ~20% since mid-to-late October, 512Gb wafers $14.30; NAND contract prices -0~5% QoQ in Q1 2027, falling across the board from Q2; DRAM contracts still rising (+8% in Q4, +5% in Q1 2027)"
+    },
+    {
+     "date": "2026-11-30",
+     "change": "TrendForce 11-18 首尔说明会：PC DRAM Q4 +13~18%、2027Q1 +5~10%、Q2 +3~8%；NAND 2027Q1 0~-5%、Q2 起全线下跌；美光称短缺\"将持续好几年\"，Boise 新厂 2027 年中才出首片晶圆；Q3 笔记本出货环比 -15.8%",
+     "text_en": "TrendForce Seoul briefing Nov 18: PC DRAM +13-18% in Q4, +5-10% in 2027Q1, +3-8% in Q2; NAND 0 to -5% in 2027Q1, declining across the board from Q2; Micron says the shortage will last 'several years', with the Boise fab's first wafer only in mid-2027; Q3 notebook shipments -15.8% QoQ"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1383,6 +1398,11 @@
      "date": "2026-11-27",
      "change": "氧化钕 741,500 元/吨（Mysteel，与 11-25 持平）；SMM 日评称镨钕暂稳、镝铽同步回落；氧化镝 147–149 万元/吨回落。",
      "text_en": "Neodymium oxide at 741,500 yuan/t (Mysteel, flat vs 11-25); SMM daily review: PrNd stable, dysprosium and terbium falling; dysprosium oxide down to 1.47-1.49 million yuan/t."
+    },
+    {
+     "date": "2026-11-30",
+     "change": "氧化钕 741,500 元/吨（11-29，Mysteel，与 11-27 持平）；氧化镨钕 731,500 元/吨（-500）；SMM 预测 2027 年氧化镨钕 69–73 万元/吨、镨钕金属 85–88 万元/吨",
+     "text_en": "Neodymium oxide RMB 741,500/t (Nov 29, Mysteel, flat vs Nov 27); praseodymium-neodymium oxide RMB 731,500/t (-500); SMM forecasts 2027 praseodymium-neodymium oxide at RMB 690,000-730,000/t and PrNd metal at RMB 850,000-880,000/t"
     }
    ],
    "title": "稀土精矿 Q4 调价（高位企稳）",
@@ -3251,6 +3271,11 @@
      "date": "2026-11-03",
      "change": "depend-ele 10-31~11-06周报：车规IGBT供应仍紧，IDM车规IGBT交期约40-50周、供应缺口估计40-50%；中信建投11-03：AIDC爆发+新能源车增量驱动功率半导体进入新周期，英飞凌/TI/安森美/ST 2026年以来集体涨价",
      "text_en": "depend-ele weekly: automotive IGBT still tight, IDM auto IGBT lead times ~40-50 weeks, supply gap ~40-50%; CSC Nov 3: AIDC + NEV drive power semiconductors into new cycle, Infineon/TI/onsemi/ST all raised prices in 2026"
+    },
+    {
+     "date": "2026-11-30",
+     "change": "富昌电子 11 月报告：英飞凌/安森美低压及高压 MOSFET 交期 8–52 周，IGBT 交期上限超 52 周，Vishay 小信号二极管上限 60 周以上；ST/英飞凌智能功率开关 30–52 周；8 英寸产能 2026 年预计 -2.4%",
+     "text_en": "Future Electronics November report: Infineon/onsemi low- and high-voltage MOSFET lead times 8-52 weeks, IGBT ceiling above 52 weeks, Vishay small-signal diodes above 60 weeks; ST/Infineon intelligent power switches 30-52 weeks; 8-inch capacity expected -2.4% in 2026"
     }
    ]
   },
@@ -4444,6 +4469,11 @@
      "date": "2026-11-20",
      "change": "部分市场开关柜交期已拉长至 2–4 年，铜线缆同比涨 22%–36%；JHU 研究提示未来四年变压器缺口约 15%。",
      "text_en": "Switchgear lead times in some markets have stretched to 2-4 years, with copper cable prices up 22%-36% YoY; a Johns Hopkins study flags a transformer gap of about 15% over the next four years."
+    },
+    {
+     "date": "2026-11-30",
+     "change": "UAnalyze 11-27：大型变压器交期 3–5 年、价格较疫情前 +70% 以上；美国配电变压器等待时间 2025Q2 已降至约 30 周；新增产能 2027–2028 集中，超高壓缺口拖到 2028 年后；GE Vernova 11-10 宣布 3,450 万美元扩建 Shreveport 变压器厂、2028 年满产；西门子能源 FY2026 在手订单 1,640 亿欧元",
+     "text_en": "UAnalyze Nov 27: large power transformer lead times 3-5 years, prices up over 70% vs pre-pandemic; US distribution transformer wait times fell to about 30 weeks in Q2 2025; new capacity concentrates in 2027-2028, ultra-high-voltage shortage extends past 2028; GE Vernova announced a $34.5M Shreveport transformer plant expansion Nov 10, full output in 2028; Siemens Energy FY2026 backlog EUR 164B"
     }
    ],
    "title": "美国变压器/开关柜交期拉至 40–160 周",
@@ -4642,6 +4672,11 @@
      "date": "2026-11-19",
      "change": "金融时报 11-19：台积电、三星 11-19 起暂停部分对华芯片出货以申领许可。",
      "text_en": "FT Nov 19: TSMC and Samsung suspended some chip shipments to China from Nov 19 to apply for licences."
+    },
+    {
+     "date": "2026-11-30",
+     "change": "英伟达 11-26 通知戴尔、超微暂停向马来西亚、新加坡、泰国、印尼发运 AI 服务器，已下单客户暂收不到货、恢复时间未定（外媒 11-26/27 报道）",
+     "text_en": "Nvidia told Dell and Supermicro on Nov 26 to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia; ordered customers temporarily cannot receive goods, with no resumption date given"
     }
    ],
    "title": "美国 BIS 新规：管制先进芯片远程算力接入（11-19 生效）",
@@ -5159,6 +5194,11 @@
      "date": "2026-11-27",
      "change": "日程确认：12-01–02 黄仁勋与总法律顾问 Tim Teter 接受众议院三委员会闭门笔录访谈，12-03 10:00 ET 参议院银行委员会公开作证（唯一证人）；商务部长 Lutnick 被要求 12-10 出席同一委员会。",
      "text_en": "Schedule confirmed: Dec 1-2 closed-door transcribed interviews with Huang and General Counsel Tim Teter before three House committees; Dec 3, 10:00 ET public testimony before the Senate Banking Committee (sole witness); Commerce Secretary Lutnick asked to appear before the same committee on Dec 10."
+    },
+    {
+     "date": "2026-11-30",
+     "change": "原定 12-01 的 GTC 主题演讲改由副总裁 Ian Buck 代讲；美媒 11-27 披露上海一数据中心出现 GB300 NVL72 机柜（Shanghai Shuoyao 以该机柜抵押贷款 9,600 万元，机柜由技嘉制造）",
+     "text_en": "The Dec 1 GTC keynote was reassigned to VP Ian Buck; US media reported Nov 27 that a GB300 NVL72 cabinet appeared in a Shanghai data center (Shanghai Shuoyao pledged it for a RMB 96 million loan; the cabinet was made by Gigabyte)"
     }
    ]
   },
@@ -5205,6 +5245,19 @@
    ],
    "title": "欧盟热泵含氟制冷剂豁免一年（(EU) 2026/2486）",
    "title_en": "EU grants one-year F-gas exemption for heat pumps (Regulation (EU) 2026/2486)"
+  },
+  {
+   "id": "evt-ustr-301-excess-capacity",
+   "title": "USTR 301 超额产能认定：拟对 14 个经济体加征关税",
+   "title_en": "USTR Section 301 excess-capacity findings: proposed tariffs on 14 economies",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-11-25",
+     "change": "USTR 就 14 个经济体作出 301 认定并提出加税方案：中国拟加征最高 20%（协商不满意则最高 40%）、越南 35%（达成协议则 20%）、欧盟 15%；半导体与 232 覆盖金属件在豁免之列；仅处征求意见阶段，意见截止 2027-01-05、听证 2027-01-25，未生效；商务部 11-26 回应保留反制权利",
+     "text_en": "USTR issued Section 301 findings on 14 economies with proposed tariffs: China up to 20% (up to 40% if talks unsatisfactory), Vietnam 35% (20% with a deal), EU 15%; semiconductors and Section 232-covered metals exempt; comments due Jan 5, 2027, hearings Jan 25, 2027; MOFCOM said Nov 26 it reserves the right to counter"
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -5216,5 +5269,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-11-28"
+ "updated": "2026-11-30"
 }
