@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 1% in a week (SHFE main contract: 92,400 on Nov 20 to 93,660 CNY/t on Nov 27), while the spot premium is 2,500 CNY/t, down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-11-29"
+      "sub": "Futures fell about 1% in a week (SHFE main contract: 92,400 on Nov 20 to 93,660 CNY/t on Nov 27), while the spot premium is 2,500 CNY/t, down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-11-30"
     },
     {
       "light": "y",
@@ -30,7 +30,7 @@
     "spot_rows": [
       {
         "d": "Spot",
-        "head": "SHFE spot premium 2,500 CNY/t",
+        "head": "SHFE spot premium 2,500 CNY/t · Yangshan premium $320/t",
         "body": "SHFE inventory 30,846 t (2026-11-25)."
       },
       {
