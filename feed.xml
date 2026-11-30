@@ -3,7 +3,10 @@
 <channel>
 <title>HVAC 供应链情报</title><link>https://nohho.github.io/hvac-intel/</link>
 <description>HVAC / 液冷 CDU 供应链每日情报：行业动态、头条事件、AI 虹吸、跨行业传导、供应商动态、预警与建议</description>
-<language>zh-CN</language><lastBuildDate>Sun, 29 Nov 2026 23:51:47 GMT</lastBuildDate>
+<language>zh-CN</language><lastBuildDate>Mon, 30 Nov 2026 23:55:00 GMT</lastBuildDate>
+<item><title>HVAC 供应链情报早报 2026-12-01</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-01</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-01</guid><pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate><description>• 铜价11月创2011年以来最差单月：LME三个月铜收12,122美元/吨（-1%），11月累计跌逾14%
+• 存储合约价分化：11月PC DRAM固定价28美元（环比+1.8%），NAND 28.2美元（环比-8.0%，23个月来首次下跌）
+• 英伟达听证今日开场：黄仁勋出席众议院闭门访谈，12-03参议院公开作证</description></item>
 <item><title>HVAC 供应链情报早报 2026-11-30</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-30</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-30</guid><pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate><description>• 铜价周五暴涨后周一回吐：LME三个月铜收12,251美元/吨（+3.19%），周一亚市回落至约12,069.50美元
 • MLCC短缺再升级：三星电机拒绝苹果降价要求，村田拟5年投1万亿日元扩产MLCC
 • 英伟达听证明日开场、GB300机柜现身上海数据中心：12-01闭门面谈、12-03公开作证</description></item>
@@ -91,8 +94,5 @@
 <item><title>HVAC 供应链情报早报 2026-11-02</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-02</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-02</guid><pubDate>Sun, 01 Nov 2026 16:00:00 GMT</pubDate><description>• 178项Section 301排除条款11-09（美东）到期倒计时7天，仍无延期公告
 • 功率MOSFET/分立器件交期拉长至48-104+周、部分进入分配
 • SK海力士Q3：DRAM均价环比涨20%+、14家长约锁定27-28逾半产能</description></item>
-<item><title>HVAC 供应链情报早报 2026-11-01</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-01</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-01</guid><pubDate>Sat, 31 Oct 2026 16:00:00 GMT</pubDate><description>• 178项Section 301排除条款11-09（美东）到期，截至10-31无延期公告
-• SK海力士Q3电话会：DRAM/HBM产能到2029年"近乎售罄"，供不应求延续至2030年
-• JCI/特灵/开利Q3在手订单齐创新高，数据中心需求拉动</description></item>
 </channel>
 </rss>
