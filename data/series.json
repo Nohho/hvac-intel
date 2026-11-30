@@ -206,6 +206,11 @@
       "value": 12330,
       "src": "westmetall",
       "brief_value": 12251
+    },
+    {
+      "date": "2026-11-30",
+      "value": 12122,
+      "src": "brief"
     }
   ],
   "aluminium_lme_usd_t": [
@@ -595,6 +600,11 @@
       "date": "2026-11-27",
       "value": 6.7075,
       "src": "chinamoney"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 6.708,
+      "src": "chinamoney"
     }
   ],
   "silver_usd_oz": [
@@ -796,6 +806,11 @@
     {
       "date": "2026-11-27",
       "value": 43.34,
+      "src": "conv"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 42.99,
       "src": "conv"
     }
   ],
@@ -2003,6 +2018,11 @@
     {
       "date": "2026-11-27",
       "value": 93660,
+      "src": "sina"
+    },
+    {
+      "date": "2026-11-30",
+      "value": 92620,
       "src": "sina"
     }
   ],
