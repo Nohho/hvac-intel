@@ -3,7 +3,10 @@
 <channel>
 <title>HVAC 供应链情报</title><link>https://nohho.github.io/hvac-intel/</link>
 <description>HVAC / 液冷 CDU 供应链每日情报：行业动态、头条事件、AI 虹吸、跨行业传导、供应商动态、预警与建议</description>
-<language>zh-CN</language><lastBuildDate>Mon, 30 Nov 2026 23:55:00 GMT</lastBuildDate>
+<language>zh-CN</language><lastBuildDate>Tue, 01 Dec 2026 23:56:40 GMT</lastBuildDate>
+<item><title>HVAC 供应链情报早报 2026-12-02</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-02</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-02</guid><pubDate>Tue, 01 Dec 2026 16:00:00 GMT</pubDate><description>• 铜价12月开门反弹、11月创15年来最差单月：LME三个月铜收12,308美元/吨（+1.8%）
+• 三星电机拒绝苹果MLCC降价要求，卖方市场确认：TrendForce研判2027Q1合约价再涨
+• 英伟达听证第二日：黄仁勋闭门访谈逾6小时、承认个人错误；10-Q仍未提交</description></item>
 <item><title>HVAC 供应链情报早报 2026-12-01</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-01</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-01</guid><pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate><description>• 铜价11月创2011年以来最差单月：LME三个月铜收12,122美元/吨（-1%），11月累计跌逾14%
 • 存储合约价分化：11月PC DRAM固定价28美元（环比+1.8%），NAND 28.2美元（环比-8.0%，23个月来首次下跌）
 • 英伟达听证今日开场：黄仁勋出席众议院闭门访谈，12-03参议院公开作证</description></item>
@@ -91,8 +94,5 @@
 <item><title>HVAC 供应链情报早报 2026-11-03</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-03</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-03</guid><pubDate>Mon, 02 Nov 2026 16:00:00 GMT</pubDate><description>• Section 338加拿大清单新增窗式空调等HVAC品类加征50%（10-30生效）；178项Section 301排除11-09到期倒计时6天、仍无延期
 • 生益11月板材再提价15%/25%（近两年单轮最大）、松下2027-01起多层板基材上调200%
 • DDR5现货$61.48/片（30天+7.8%）、Q4合约预期再涨；国巨10月底-11月新一轮涨价（高容或+50%+）、村田1万亿日元MLCC扩产</description></item>
-<item><title>HVAC 供应链情报早报 2026-11-02</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-02</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-02</guid><pubDate>Sun, 01 Nov 2026 16:00:00 GMT</pubDate><description>• 178项Section 301排除条款11-09（美东）到期倒计时7天，仍无延期公告
-• 功率MOSFET/分立器件交期拉长至48-104+周、部分进入分配
-• SK海力士Q3：DRAM均价环比涨20%+、14家长约锁定27-28逾半产能</description></item>
 </channel>
 </rss>
