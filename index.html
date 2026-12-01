@@ -340,7 +340,7 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cw-table td{padding:7px 9px;border-bottom:1px solid #f0f4f8;vertical-align:top}
 .cw-table.fc{table-layout:fixed}
 @media(max-width:1023px){.cw-table.fc td.n{white-space:normal}.cw-table.fc td.u{white-space:normal}}
-.cw-table.gr,.cw-table.pl,.cw-table.bai{table-layout:fixed}
+.cw-table.gr,.cw-table.pl,.cw-table.bai,.cw-table.chp{table-layout:fixed}
 .cw-table td.u{white-space:nowrap;font-size:13px;color:var(--mut)}
 .cw-table td .oen{color:var(--mut);font-size:12px}
 .cw-table td.n,.cw-table th.n{text-align:left;white-space:nowrap}
@@ -548,7 +548,7 @@ zh:{
  cw_cu_t:"铜价走势 · {r}日度",cw_shfe:"沪铜主力连续 · 日收盘（元/吨，含税）",cw_lme:"LME 3M 铜（美元/吨，不含税）",cw_range:"近一年高 {hi} / 低 {lo}",cw_5d:"近 5 交易日",
  cw_fc_t:"机构预测跟踪 · LME 铜均价（美元/吨，不含税）",cw_h_org:"机构",cw_h_view:"核心观点",cw_h_upd:"更新",
  cw_sc_t:"情景研判 · 2027 年上半年 LME 铜（美元/吨，不含税）",cw_cur:"预判基准",
- cw_rf_t:"冷媒长协价走势 · 分牌号（元/吨，含税）",cw_rf_spot:"华东现货 · 早报每日核实",cw_unit_t:"元/吨（含税）",cw_h_grade:"品种",cw_h_trend:"走势",cw_h_ytd:"年初至 Q3",cw_approx:"约 ",cw_leg_hd:"华东现货",cw_leg_bai:"百川市场均价",cw_bai_t:"百川价格 · 最新",cw_bai_h_prod:"产品",cw_bai_h_price:"最新价（元/吨）",cw_bai_h_date:"日期",cw_bai_h_cal:"口径",cw_bai_cal_mkt:"市场均价",cw_bai_cal_exp:"外贸参考价",cw_bai_src:"数据：百川盈孚 MCP，更新至 {d}；市场均价为含税价；外贸参考价口径不同，百川未注明含税情况",
+ cw_rf_t:"冷媒长协价走势 · 分牌号（元/吨，含税）",cw_rf_spot:"华东现货 · 早报每日核实",cw_unit_t:"元/吨（含税）",cw_h_grade:"品种",cw_h_trend:"走势",cw_h_ytd:"年初至 Q3",cw_approx:"约 ",cw_leg_hd:"华东现货",cw_leg_bai:"百川市场均价",cw_bai_t:"百川价格 · 最新",cw_bai_h_prod:"产品",cw_bai_h_price:"最新价（元/吨）",cw_bai_h_date:"日期",cw_bai_h_cal:"口径",cw_bai_cal_mkt:"市场均价",cw_bai_cal_exp:"外贸参考价",cw_bai_src:"数据：百川盈孚 MCP，更新至 {d}；市场均价为含税价；外贸参考价口径不同，百川未注明含税情况",cw_chp_t:"ChemPriceHub 华东周均价 · 最新",cw_chp_h_prod:"商品",cw_chp_h_price:"周均价",cw_chp_h_prev:"上周",cw_chp_h_chg:"涨跌",cw_chp_h_date:"日期",cw_chp_src:"数据：ChemPriceHub 制冷剂周报（{d}）；华东周均价（元/吨），萤石为全国均价",
  cw_po_t:"政策框架与关键节点",cw_h_region:"地区",cw_h_law:"法规",cw_h_state:"2027 年状态",cw_h_next:"下一节点",en_fb:"英文版每周一至五发布，当前显示 {d} 期英文版。",
  cw_range_r:"区间高 {hi} / 低 {lo}",cw_r_1m:"近 1 月",cw_r_3m:"近 3 月",cw_r_1y:"近 1 年",cw_mt:"更多历史数据：Macrotrends 铜价历史（COMEX，美元/磅）",
  cw_arch_no:"该日期暂无存档（存档自 2026-11-10 起）",
@@ -650,7 +650,7 @@ en:{
  cw_cu_t:"Copper prices · {r} daily",cw_shfe:"SHFE copper, continuous · daily close (CNY/t, VAT incl.)",cw_lme:"LME copper 3M (USD/t, ex-tax)",cw_range:"1Y high {hi} / low {lo}",cw_5d:"5 sessions",
  cw_fc_t:"Institutional forecasts · LME copper average (USD/t, ex-tax)",cw_h_org:"Institution",cw_h_view:"Core view",cw_h_upd:"Updated",
  cw_sc_t:"Scenarios · LME copper, H1 2027 (USD/t, ex-tax)",cw_cur:"Base case",
- cw_rf_t:"Refrigerant contract prices by grade (CNY/t, VAT incl.)",cw_rf_spot:"East China spot · verified daily in the briefing",cw_unit_t:"CNY/t (VAT incl.)",cw_h_grade:"Grade",cw_h_trend:"Trend",cw_h_ytd:"YTD to Q3",cw_approx:"~",cw_leg_hd:"East China spot",cw_leg_bai:"Baichuan market avg",cw_bai_t:"Baichuan prices · latest",cw_bai_h_prod:"Product",cw_bai_h_price:"Latest (CNY/t)",cw_bai_h_date:"Date",cw_bai_h_cal:"Basis",cw_bai_cal_mkt:"Market avg",cw_bai_cal_exp:"Export ref",cw_bai_src:"Source: Baichuan MCP, updated {d}; market averages are VAT-inclusive; export reference prices use a different basis (Baichuan does not state their tax treatment)",
+ cw_rf_t:"Refrigerant contract prices by grade (CNY/t, VAT incl.)",cw_rf_spot:"East China spot · verified daily in the briefing",cw_unit_t:"CNY/t (VAT incl.)",cw_h_grade:"Grade",cw_h_trend:"Trend",cw_h_ytd:"YTD to Q3",cw_approx:"~",cw_leg_hd:"East China spot",cw_leg_bai:"Baichuan market avg",cw_bai_t:"Baichuan prices · latest",cw_bai_h_prod:"Product",cw_bai_h_price:"Latest (CNY/t)",cw_bai_h_date:"Date",cw_bai_h_cal:"Basis",cw_bai_cal_mkt:"Market avg",cw_bai_cal_exp:"Export ref",cw_bai_src:"Source: Baichuan MCP, updated {d}; market averages are VAT-inclusive; export reference prices use a different basis (Baichuan does not state their tax treatment)",cw_chp_t:"ChemPriceHub East China weekly avg · latest",cw_chp_h_prod:"Product",cw_chp_h_price:"Weekly avg",cw_chp_h_prev:"Last wk",cw_chp_h_chg:"Change",cw_chp_h_date:"Week",cw_chp_src:"Source: ChemPriceHub refrigerant weekly review ({d}); East China weekly averages (CNY/t); fluorite is a nationwide average",
  cw_po_t:"Policy framework & key dates",cw_h_region:"Region",cw_h_law:"Framework",cw_h_state:"Status in 2027",cw_h_next:"Next milestone",en_fb:"The English edition is published Monday to Friday. Showing the {d} edition.",
  cw_range_r:"Range high {hi} / low {lo}",cw_r_1m:"Past 1M",cw_r_3m:"Past 3M",cw_r_1y:"Past 1Y",cw_mt:"More history: Macrotrends copper prices (COMEX, USD/lb)",
  cw_arch_no:"No archive for this date (archives start 2026-11-10)",
@@ -1430,7 +1430,7 @@ async function paintSituation(date,dayData){
 }
 
 /* ---- 关键指标走势（data/series.json；缺失或点数不足时静默隐藏） ---- */
-let SERIES=null,BAI=null;
+let SERIES=null,BAI=null,CHP=null;
 function sparkSVG(pts){
   const w=260,h=30;
   const vs=pts.map(p=>+p.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),rg=(mx-mn)||1;
@@ -1475,6 +1475,11 @@ async function loadSeries(){
     if(!rb.ok)throw 0;
     BAI=await rb.json();
   }catch(e){BAI=null;}
+  try{
+    const rc=await fetch("data/chempricehub-weekly.json");
+    if(!rc.ok)throw 0;
+    CHP=await rc.json();
+  }catch(e){CHP=null;}
   paintSpark();
   paintCw();
 }
@@ -1544,6 +1549,10 @@ function paintCw(){
   const hasBai=bai32.length>=2||bai410a.length>=2;
   const baiT=BAI&&BAI.series?BAI.series:null;
   const baiRows=baiT?["R32","R410A","R134a","R125","R22","萤石","氢氟酸","R143a","R404A","R507"].filter(k=>baiT[k]&&baiT[k].points&&baiT[k].points.length):[];
+  const chpW=(CHP&&CHP.weeks&&CHP.weeks.length)?CHP.weeks[CHP.weeks.length-1]:null;
+  const chpAdj=(a,b)=>{if(!a||!b||!a.week||!b.week)return false;const pa=String(a.week).match(/^(\d{4})-(\d{2})-(\d{2})[^\d](\d{2})$/),pb=String(b.week).match(/^(\d{4})-(\d{2})-(\d{2})[^\d](\d{2})$/);if(!pa||!pb)return false;const e=new Date(+pa[1],+pa[2]-1,+pa[4]),s=new Date(+pb[1],+pb[2]-1,+pb[3]);return e.getTime()+86400000===s.getTime();};
+  const chpP=(CHP&&CHP.weeks&&CHP.weeks.length>1&&chpAdj(CHP.weeks[CHP.weeks.length-2],CHP.weeks[CHP.weeks.length-1]))?CHP.weeks[CHP.weeks.length-2]:null;
+  const chpRows=chpW?["R32","R410A","R134a","R125","R22","萤石","氢氟酸","R143a","R404A","R507"].filter(k=>chpW.prices&&isFinite(+chpW.prices[k])):[];
   const rfRange=n=>{const it=rfL?rfL.items.find(x=>x.name===n):null;return it?Number(it.low).toLocaleString("en-US")+"\u2013"+Number(it.high).toLocaleString("en-US")+" "+t("cw_unit_t"):"";};
   const d=CW;
   let h=secttl("专",t("sec")[8],fmt(t("cw_cnt"),{d:d.updated||""}))+guide(t("cw_guide"));
@@ -1575,6 +1584,9 @@ function paintCw(){
     +(baiRows.length?`<div class="cw-chartlab"><span class="cl">${t("cw_bai_t")}</span><span class="cv">${esc((BAI.updated||"").slice(5))}</span></div><div class="cw-twrap"><table class="cw-table bai"><colgroup><col style="width:26%"><col style="width:28%"><col style="width:20%"><col style="width:26%"></colgroup><thead><tr><th>${t("cw_bai_h_prod")}</th><th class="n">${t("cw_bai_h_price")}</th><th class="n">${t("cw_bai_h_date")}</th><th>${t("cw_bai_h_cal")}</th></tr></thead><tbody>`
     +baiRows.map(k=>{const s=baiT[k],last=s.points[s.points.length-1];return `<tr><td><b>${esc(LANG==="en"?(s.short_en||k):k)}</b></td><td class="n"><b>${Number(last.value).toLocaleString("en-US")}</b></td><td class="n">${esc(last.date)}</td><td>${esc(t(s.caliber==="export"?"cw_bai_cal_exp":"cw_bai_cal_mkt"))}</td></tr>`;}).join("")
     +`</tbody></table></div><div class="src">${fmt(t("cw_bai_src"),{d:(BAI.updated||"")})}</div>`:"")
+    +(chpRows.length?`<div class="cw-chartlab"><span class="cl">${t("cw_chp_t")}</span><span class="cv">${esc((chpW.week||"").slice(5))}</span></div><div class="cw-twrap"><table class="cw-table chp"><colgroup><col style="width:22%"><col style="width:20%"><col style="width:20%"><col style="width:18%"><col style="width:20%"></colgroup><thead><tr><th>${t("cw_chp_h_prod")}</th><th class="n">${t("cw_chp_h_price")}</th><th class="n">${t("cw_chp_h_prev")}</th><th class="n">${t("cw_chp_h_chg")}</th><th>${t("cw_chp_h_date")}</th></tr></thead><tbody>`
+    +chpRows.map(k=>{const v=+chpW.prices[k],p=chpP&&chpP.prices&&isFinite(+chpP.prices[k])?+chpP.prices[k]:null,c=chpW.chg?chpW.chg[k]:null;return `<tr><td><b>${esc(LANG==="en"?((CHP.names_en||{})[k]||k):k)}</b></td><td class="n"><b>${v.toLocaleString("en-US")}</b></td><td class="n">${p==null?"—":p.toLocaleString("en-US")}</td><td class="n">${c==null?"—":(c===0?"0":(c>0?"+":"")+Number(c).toLocaleString("en-US"))}</td><td>${esc((chpW.week||"").slice(5))}</td></tr>`;}).join("")
+    +`</tbody></table></div><div class="src">${fmt(t("cw_chp_src"),{d:(chpW.week||"").slice(5)})}</div>`:"")
     +(d.refrigerant.rows||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
     +(d.refrigerant.supply_signals||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
     +`<div class="src">${esc(d.refrigerant.src)}</div></div>`;
