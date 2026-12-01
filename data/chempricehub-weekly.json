@@ -1,0 +1,172 @@
+{
+ "updated": "2026-11-19",
+ "source": "ChemPriceHub 制冷剂周报",
+ "unit": "元/吨",
+ "caliber": "华东周均价（萤石为全国均价）",
+ "national_products": [
+  "萤石"
+ ],
+ "names_en": {
+  "萤石": "Fluorite",
+  "氢氟酸": "AHF"
+ },
+ "note": "周报约每周四发布；共 3 期（2026-09-25–30 至 2026-11-13–19），缺期以周报原文为准。",
+ "weeks": [
+  {
+   "week": "2026-09-25–30",
+   "published": "2026-09-30",
+   "prices": {
+    "R32": 64500,
+    "R410A": 59500,
+    "R134a": 64000,
+    "R125": 55000,
+    "R22": 21500,
+    "萤石": 3465,
+    "氢氟酸": 15350,
+    "R143a": 52000,
+    "R404A": 52500,
+    "R507": 53000
+   },
+   "chg": {
+    "R32": 0,
+    "R410A": 0,
+    "R134a": 0,
+    "R125": 0,
+    "R22": -1714,
+    "萤石": 14,
+    "氢氟酸": 0,
+    "R143a": 0,
+    "R404A": 0,
+    "R507": 0
+   },
+   "operating": {
+    "R22": {
+     "rate": 69.0,
+     "output_kt": null,
+     "approx": false
+    },
+    "R32": {
+     "rate": 44.0,
+     "output_kt": null,
+     "approx": false
+    },
+    "R134a": {
+     "rate": 41.0,
+     "output_kt": null,
+     "approx": false
+    }
+   },
+   "contracts": {
+    "R32": 65100,
+    "R410A": 60000
+   },
+   "ac_plan_10k": 975,
+   "exports_r32_t": null,
+   "url": "https://www.chempricehub.com/news/detail-refrigerant-weekly-review-fluorocarbon-refrigerant-market-consolidates-amid-rising-costs-sep-2530-20-3ia9rx1m.html"
+  },
+  {
+   "week": "2026-11-06–12",
+   "published": "2026-11-12",
+   "prices": {
+    "R32": 64500,
+    "R410A": 59500,
+    "R134a": 64000,
+    "R125": 55000,
+    "R22": 17000,
+    "萤石": 3440,
+    "氢氟酸": 15533,
+    "R143a": 52000,
+    "R404A": 52500,
+    "R507": 53000
+   },
+   "chg": {
+    "R32": 0,
+    "R410A": 0,
+    "R134a": 0,
+    "R125": 0,
+    "R22": -214,
+    "萤石": 0,
+    "氢氟酸": 251,
+    "R143a": 0,
+    "R404A": 0,
+    "R507": 0
+   },
+   "operating": {
+    "R22": {
+     "rate": 66.0,
+     "output_kt": 15.2,
+     "approx": false
+    },
+    "R32": {
+     "rate": 42.0,
+     "output_kt": 3.5,
+     "approx": false
+    },
+    "R134a": {
+     "rate": 53.64,
+     "output_kt": 3.7,
+     "approx": false
+    }
+   },
+   "contracts": {
+    "R32": 65600,
+    "R410A": 60500
+   },
+   "ac_plan_10k": 1223,
+   "exports_r32_t": 4354.17,
+   "url": "https://www.chempricehub.com/news/detail-refrigerant-weekly-review-fluorinated-refrigerant-market-remains-broadly-firm-with-high-domesticexpo-59fd6pwz.html"
+  },
+  {
+   "week": "2026-11-13–19",
+   "published": "2026-11-19",
+   "prices": {
+    "R32": 64500,
+    "R410A": 57786,
+    "R134a": 64000,
+    "R125": 53929,
+    "R22": 17000,
+    "萤石": 3440,
+    "氢氟酸": 15533,
+    "R143a": 52000,
+    "R404A": 52500,
+    "R507": 53000
+   },
+   "chg": {
+    "R32": 0,
+    "R410A": -1714,
+    "R134a": 0,
+    "R125": -1071,
+    "R22": 0,
+    "萤石": 0,
+    "氢氟酸": 0,
+    "R143a": 0,
+    "R404A": 0,
+    "R507": 0
+   },
+   "operating": {
+    "R22": {
+     "rate": 66.0,
+     "output_kt": 15.2,
+     "approx": false
+    },
+    "R32": {
+     "rate": 40.0,
+     "output_kt": 3.4,
+     "approx": true
+    },
+    "R134a": {
+     "rate": 51.0,
+     "output_kt": 3.5,
+     "approx": true
+    }
+   },
+   "contracts": {
+    "R32": 65600,
+    "R410A": 60500
+   },
+   "ac_plan_10k": 1223,
+   "exports_r32_t": 4400.0,
+   "url": "https://www.chempricehub.com/news/detail-weekly-review-of-refrigerants-quotations-for-fluorinated-refrigerants-remain-firm-market-trades-side-1r5easqh.html"
+  }
+ ]
+}
