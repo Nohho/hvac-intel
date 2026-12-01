@@ -340,7 +340,7 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cw-table td{padding:7px 9px;border-bottom:1px solid #f0f4f8;vertical-align:top}
 .cw-table.fc{table-layout:fixed}
 @media(max-width:1023px){.cw-table.fc td.n{white-space:normal}.cw-table.fc td.u{white-space:normal}}
-.cw-table.gr,.cw-table.pl{table-layout:fixed}
+.cw-table.gr,.cw-table.pl,.cw-table.bai{table-layout:fixed}
 .cw-table td.u{white-space:nowrap;font-size:13px;color:var(--mut)}
 .cw-table td .oen{color:var(--mut);font-size:12px}
 .cw-table td.n,.cw-table th.n{text-align:left;white-space:nowrap}
@@ -351,6 +351,11 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cw-chartlab .cl{font-size:13.5px;font-weight:700;color:var(--navy)}
 .cw-chartlab .cv{font-size:12.5px;color:var(--mut)}
 .cw-chartlab .cv b{color:var(--ink);font-size:14px}
+.cw-leg{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:12.5px;color:var(--mut)}
+.cw-leg .lg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.cw-leg i{display:inline-block;width:20px;height:0;border-top:2.5px solid var(--blue)}
+.cw-leg i.d{border-top:2.5px dashed var(--blue)}
+.cw-leg i.a{border-top-color:var(--amber)}
 .cw-spotrow{display:flex;gap:8px;padding:7px 0;border-bottom:1px solid #f0f4f8;font-size:14px;line-height:1.6}
 .cw-spotrow:last-child{border-bottom:none}
 .cw-spotrow .sd{flex:none;color:var(--mut);font-size:12.5px;width:86px}
@@ -366,7 +371,7 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cw-rbtns{display:flex;gap:6px;margin:10px 0 2px}
 .cw-rbtn{flex:none;font-size:12.5px;color:var(--navy);border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 12px;cursor:pointer;font-family:inherit}
 .cw-rbtn.on{background:var(--blue);color:#fff;font-weight:700;border-color:var(--blue)}
-#cwc1,#cwc2{position:relative;cursor:crosshair}
+#cwc1,#cwc2,#cwc3,#cwc4{position:relative;cursor:crosshair}
 .cw-tip{position:absolute;z-index:5;pointer-events:none;background:var(--navy);color:#fff;border-radius:8px;padding:6px 9px;font-size:12.5px;line-height:1.5;white-space:nowrap;box-shadow:0 2px 8px rgba(11,42,74,.25);display:none}
 .cw-tip b{font-size:13.5px}
 .cw-tip .pos{color:var(--up-lt)}
@@ -543,7 +548,7 @@ zh:{
  cw_cu_t:"铜价走势 · {r}日度",cw_shfe:"沪铜主力连续 · 日收盘（元/吨，含税）",cw_lme:"LME 3M 铜（美元/吨，不含税）",cw_range:"近一年高 {hi} / 低 {lo}",cw_5d:"近 5 交易日",
  cw_fc_t:"机构预测跟踪 · LME 铜均价（美元/吨，不含税）",cw_h_org:"机构",cw_h_view:"核心观点",cw_h_upd:"更新",
  cw_sc_t:"情景研判 · 2027 年上半年 LME 铜（美元/吨，不含税）",cw_cur:"预判基准",
- cw_rf_t:"冷媒长协价走势 · 分牌号（元/吨，含税）",cw_rf_spot:"华东现货 · 早报每日核实",cw_unit_t:"元/吨（含税）",cw_h_grade:"品种",cw_h_trend:"走势",cw_h_ytd:"年初至 Q3",cw_approx:"约 ",
+ cw_rf_t:"冷媒长协价走势 · 分牌号（元/吨，含税）",cw_rf_spot:"华东现货 · 早报每日核实",cw_unit_t:"元/吨（含税）",cw_h_grade:"品种",cw_h_trend:"走势",cw_h_ytd:"年初至 Q3",cw_approx:"约 ",cw_leg_hd:"华东现货",cw_leg_bai:"百川市场均价",cw_bai_t:"百川价格 · 最新",cw_bai_h_prod:"产品",cw_bai_h_price:"最新价（元/吨）",cw_bai_h_date:"日期",cw_bai_h_cal:"口径",cw_bai_cal_mkt:"市场均价",cw_bai_cal_exp:"外贸参考价",cw_bai_src:"数据：百川盈孚 MCP，更新至 {d}；外贸参考价与市场均价口径不同",
  cw_po_t:"政策框架与关键节点",cw_h_region:"地区",cw_h_law:"法规",cw_h_state:"2027 年状态",cw_h_next:"下一节点",en_fb:"英文版每周一至五发布，当前显示 {d} 期英文版。",
  cw_range_r:"区间高 {hi} / 低 {lo}",cw_r_1m:"近 1 月",cw_r_3m:"近 3 月",cw_r_1y:"近 1 年",cw_mt:"更多历史数据：Macrotrends 铜价历史（COMEX，美元/磅）",
  cw_arch_no:"该日期暂无存档（存档自 2026-11-10 起）",
@@ -645,7 +650,7 @@ en:{
  cw_cu_t:"Copper prices · {r} daily",cw_shfe:"SHFE copper, continuous · daily close (CNY/t, VAT incl.)",cw_lme:"LME copper 3M (USD/t, ex-tax)",cw_range:"1Y high {hi} / low {lo}",cw_5d:"5 sessions",
  cw_fc_t:"Institutional forecasts · LME copper average (USD/t, ex-tax)",cw_h_org:"Institution",cw_h_view:"Core view",cw_h_upd:"Updated",
  cw_sc_t:"Scenarios · LME copper, H1 2027 (USD/t, ex-tax)",cw_cur:"Base case",
- cw_rf_t:"Refrigerant contract prices by grade (CNY/t, VAT incl.)",cw_rf_spot:"East China spot · verified daily in the briefing",cw_unit_t:"CNY/t (VAT incl.)",cw_h_grade:"Grade",cw_h_trend:"Trend",cw_h_ytd:"YTD to Q3",cw_approx:"~",
+ cw_rf_t:"Refrigerant contract prices by grade (CNY/t, VAT incl.)",cw_rf_spot:"East China spot · verified daily in the briefing",cw_unit_t:"CNY/t (VAT incl.)",cw_h_grade:"Grade",cw_h_trend:"Trend",cw_h_ytd:"YTD to Q3",cw_approx:"~",cw_leg_hd:"East China spot",cw_leg_bai:"Baichuan market avg",cw_bai_t:"Baichuan prices · latest",cw_bai_h_prod:"Product",cw_bai_h_price:"Latest (CNY/t)",cw_bai_h_date:"Date",cw_bai_h_cal:"Basis",cw_bai_cal_mkt:"Market avg",cw_bai_cal_exp:"Export ref",cw_bai_src:"Source: Baichuan MCP, updated {d}; export reference prices and market averages are different bases",
  cw_po_t:"Policy framework & key dates",cw_h_region:"Region",cw_h_law:"Framework",cw_h_state:"Status in 2027",cw_h_next:"Next milestone",en_fb:"The English edition is published Monday to Friday. Showing the {d} edition.",
  cw_range_r:"Range high {hi} / low {lo}",cw_r_1m:"Past 1M",cw_r_3m:"Past 3M",cw_r_1y:"Past 1Y",cw_mt:"More history: Macrotrends copper prices (COMEX, USD/lb)",
  cw_arch_no:"No archive for this date (archives start 2026-11-10)",
@@ -1425,7 +1430,7 @@ async function paintSituation(date,dayData){
 }
 
 /* ---- 关键指标走势（data/series.json；缺失或点数不足时静默隐藏） ---- */
-let SERIES=null;
+let SERIES=null,BAI=null;
 function sparkSVG(pts){
   const w=260,h=30;
   const vs=pts.map(p=>+p.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),rg=(mx-mn)||1;
@@ -1465,6 +1470,11 @@ async function loadSeries(){
     if(!r.ok)throw 0;
     SERIES=await r.json();
   }catch(e){SERIES=null;}
+  try{
+    const rb=await fetch("data/baichuan-series.json");
+    if(!rb.ok)throw 0;
+    BAI=await rb.json();
+  }catch(e){BAI=null;}
   paintSpark();
   paintCw();
 }
@@ -1476,26 +1486,34 @@ let CW_RANGE="1Y",CW_ARCHIVE=null,CW_ARCH_MSG="";
 const CW_ARCH_START="2026-11-10";
 function cwArchDate(){return (CURDATE&&CURDATE>=CW_ARCH_START)?CURDATE:null;}
 const CW_CH={};
-function cwChart(pts,color,W,hs,cid,unit){
+function cwChart(pts,color,W,hs,cid,unit,pts2){
   const w=Math.max(300,Math.min(1200,Math.round(W||360))),h=Math.round(Math.max(170,Math.min(235,w*0.42))*(hs||1)),L=56,R=54,T=10,B=22;
-  const vs=pts.map(p=>+p.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs);
+  const dual=!!(pts2&&pts2.length);
+  const vs=pts.map(p=>+p.value).concat(dual?pts2.map(p=>+p.value):[]),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs);
   const pad=(mx-mn)*0.06||1,lo=mn-pad,hi=mx+pad,iw=w-L-R,ih=h-T-B;
-  const X=i=>Math.round((L+i*iw/(pts.length-1))*10)/10;
+  const dms=p=>new Date(p.date+"T00:00:00").getTime();
+  let d0=0,d1=0;
+  if(dual){const all=pts.concat(pts2);d0=Math.min.apply(null,all.map(dms));d1=Math.max.apply(null,all.map(dms));}
+  const X=(p,i)=>dual?Math.round((L+(dms(p)-d0)/((d1-d0)||1)*iw)*10)/10:Math.round((L+i*iw/(pts.length-1))*10)/10;
   const Y=v=>Math.round((T+(1-(v-lo)/(hi-lo))*ih)*10)/10;
-  const line=pts.map((p,i)=>X(i)+","+Y(+p.value)).join(" ");
+  const line=pts.map((p,i)=>X(p,i)+","+Y(+p.value)).join(" ");
+  const line2=dual?pts2.map((p,i)=>X(p,i)+","+Y(+p.value)).join(" "):"";
   let grid="";
   [mn,(mn+mx)/2,mx].forEach(v=>{const y=Y(v);grid+=`<line x1="${L}" y1="${y}" x2="${w-R}" y2="${y}" stroke="#e3eaf3" stroke-width="1"/><text x="${L-6}" y="${y+4}" font-size="11" fill="#64748b" text-anchor="end">${Number(v).toLocaleString("en-US")}</text>`;});
-  const starts=[];for(let i=1;i<pts.length;i++){if(pts[i].date.slice(5,7)!==pts[i-1].date.slice(5,7))starts.push(i);}
+  const base=dual?pts2:pts;
+  const starts=[];for(let i=1;i<base.length;i++){if(base[i].date.slice(5,7)!==base[i-1].date.slice(5,7))starts.push(i);}
   let ticks=[0];
-  starts.filter((_,j)=>j%2===0).forEach(i=>{if(X(i)-X(ticks[ticks.length-1])>=46)ticks.push(i);});
-  const li=pts.length-1;
-  if(li>0){if(X(li)-X(ticks[ticks.length-1])<46&&ticks.length>1)ticks.pop();if(ticks[ticks.length-1]!==li)ticks.push(li);}
+  starts.filter((_,j)=>j%2===0).forEach(i=>{if(X(base[i],i)-X(base[ticks[ticks.length-1]],ticks[ticks.length-1])>=46)ticks.push(i);});
+  const li=base.length-1;
+  if(li>0){if(X(base[li],li)-X(base[ticks[ticks.length-1]],ticks[ticks.length-1])<46&&ticks.length>1)ticks.pop();if(ticks[ticks.length-1]!==li)ticks.push(li);}
   let xl="";
-  ticks.forEach(i=>{const anch=i===0?"start":(i===li?"end":"middle");xl+=`<text x="${X(i)}" y="${h-6}" font-size="11" fill="#64748b" text-anchor="${anch}">${pts[i].date.slice(2,4)}/${pts[i].date.slice(5,7)}</text>`;});
-  const last=pts[li];
-  if(cid)CW_CH[cid]={pts:pts,unit:unit||"",w:w,h:h,L:L,R:R,T:T,B:B,lo:lo,hi:hi,iw:iw,ih:ih};
-  const ov=cid?`<rect class="cw-hit" data-cwcid="${cid}" x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent" pointer-events="all" style="touch-action:pan-y;cursor:crosshair"/><line id="cw-x-${cid}" x1="0" x2="0" y1="${T}" y2="${T+ih}" stroke="#2c4a66" stroke-width="1" stroke-dasharray="3 3" style="display:none;pointer-events:none"/><circle id="cw-d-${cid}" r="4" fill="${color}" stroke="#fff" stroke-width="1.5" style="display:none;pointer-events:none"/>`:"";
-  return `<svg viewBox="0 0 ${w} ${h}" width="100%" aria-hidden="true">${grid}${xl}<polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${X(li)}" cy="${Y(+last.value)}" r="3.4" fill="${color}"/><text x="${w-2}" y="${Y(+last.value)+4}" font-size="13" font-weight="700" fill="#2c4a66" text-anchor="end">${Number(last.value).toLocaleString("en-US")}</text>${ov}</svg>`;
+  ticks.forEach(i=>{const anch=i===0?"start":(i===li?"end":"middle");xl+=`<text x="${X(base[i],i)}" y="${h-6}" font-size="11" fill="#64748b" text-anchor="${anch}">${base[i].date.slice(2,4)}/${base[i].date.slice(5,7)}</text>`;});
+  const last=pts[pts.length-1],last2=dual?pts2[pts2.length-1]:null;
+  let yL1=Y(+last.value),yL2=dual?Y(+last2.value):0;
+  if(dual&&Math.abs(yL1-yL2)<14){yL2=yL1+14;if(yL2>h-8)yL2=yL1-14;}
+  if(cid)CW_CH[cid]={pts:pts,pts2:dual?pts2:null,unit:unit||"",w:w,h:h,L:L,R:R,T:T,B:B,lo:lo,hi:hi,iw:iw,ih:ih,d0:d0,d1:d1,dual:dual};
+  const ov=cid?`<rect class="cw-hit" data-cwcid="${cid}" x="${L}" y="${T}" width="${iw}" height="${ih}" fill="transparent" pointer-events="all" style="touch-action:pan-y;cursor:crosshair"/><line id="cw-x-${cid}" x1="0" x2="0" y1="${T}" y2="${T+ih}" stroke="#2c4a66" stroke-width="1" stroke-dasharray="3 3" style="display:none;pointer-events:none"/><circle id="cw-d-${cid}" r="4" fill="${color}" stroke="#fff" stroke-width="1.5" style="display:none;pointer-events:none"/>`+(dual?`<circle id="cw-d2-${cid}" r="4" fill="${color}" stroke="#fff" stroke-width="1.5" style="display:none;pointer-events:none"/>`:""):"";
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" aria-hidden="true">${grid}${xl}<polyline points="${line}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`+(dual?`<polyline points="${line2}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 4"/>`:"")+`<circle cx="${X(last,pts.length-1)}" cy="${Y(+last.value)}" r="3.4" fill="${color}"/>`+(dual?`<circle cx="${X(last2,pts2.length-1)}" cy="${Y(+last2.value)}" r="3.4" fill="${color}"/><text x="${w-2}" y="${yL2+4}" font-size="13" font-weight="700" fill="#2c4a66" text-anchor="end">${Number(last2.value).toLocaleString("en-US")}</text>`:"")+`<text x="${w-2}" y="${yL1+4}" font-size="13" font-weight="700" fill="#2c4a66" text-anchor="end">${Number(last.value).toLocaleString("en-US")}</text>${ov}</svg>`;
 }
 function cwOrg(o){const t1=String(o).match(/^([\u4e00-\u9fff]+)\s+(.+)$/),t2=t1?null:String(o).match(/^(.+?)\s+([\u4e00-\u9fff].*)$/),m=t1||t2;if(!m)return `<b>${esc(o)}</b>`;return `<b>${esc(m[1])}</b><br><span class="oen">${esc(m[2])}</span>`;}
 function cwSpark3(vals){
@@ -1519,10 +1537,13 @@ function cwStatLine(pts,ranged){
 function paintCw(){
   const box=document.getElementById("cwbox");if(!box||!CW)return;
   const cs=cwCutSeries();
-  const shfe=cs.shfe,lme1y=cs.lme1y,r32=cs.r32,r410a=cs.r410a;
+  const shfe=cs.shfe,lme1y=cs.lme1y,r32=cs.r32,r410a=cs.r410a,bai32=cs.bai32,bai410a=cs.bai410a;
   const hasCharts=shfe.length>=5&&lme1y.length>=5;
   const rfL=SERIES?SERIES["refrigerant_spot_latest"]||null:null;
   const hasRf=r32.length>=2&&r410a.length>=2&&!!rfL;
+  const hasBai=bai32.length>=2||bai410a.length>=2;
+  const baiT=BAI&&BAI.series?BAI.series:null;
+  const baiRows=baiT?["R32","R410A","R134a","R125","R22","萤石","氢氟酸","R143a","R404A","R507"].filter(k=>baiT[k]&&baiT[k].points&&baiT[k].points.length):[];
   const rfRange=n=>{const it=rfL?rfL.items.find(x=>x.name===n):null;return it?Number(it.low).toLocaleString("en-US")+"\u2013"+Number(it.high).toLocaleString("en-US")+" "+t("cw_unit_t"):"";};
   const d=CW;
   let h=secttl("专",t("sec")[8],fmt(t("cw_cnt"),{d:d.updated||""}))+guide(t("cw_guide"));
@@ -1549,8 +1570,11 @@ function paintCw(){
     +d.refrigerant.grades.map(g=>`<tr><td><b>${esc(g.name)}</b></td><td class="n">${Number(g.q[0]).toLocaleString("en-US")}</td><td class="n">${Number(g.q[1]).toLocaleString("en-US")}</td><td class="n"><b>${g.approx?t("cw_approx"):""}${Number(g.q[2]).toLocaleString("en-US")}</b></td><td>${cwSpark3(g.q)}</td><td class="n" style="color:#d4695c;font-weight:700">${esc(g.chg)}</td></tr>`).join("")
     +`</tbody></table></div>`
     +(hasRf?`<div class="cw-chartlab"><span class="cl">${t("cw_rf_spot")}</span><span class="cv">${esc((rfL.date||"").slice(5))}${rfL.outlet?" · "+esc(rfL.outlet):""}</span></div>`
-    +`<div class="cw-chartlab"><span class="cl">R32</span><span class="cv">${rfRange("R32")}</span></div><div id="cwc3"></div>`
-    +`<div class="cw-chartlab"><span class="cl">R410A</span><span class="cv">${rfRange("R410A")}</span></div><div id="cwc4"></div>`:"")
+    +`<div class="cw-chartlab"><span class="cl">R32</span><span class="cv">${rfRange("R32")}</span></div>`+(hasBai?`<div class="cw-leg"><span class="lg"><i></i>${esc(t("cw_leg_hd"))}</span><span class="lg"><i class="d"></i>${esc(t("cw_leg_bai"))}</span></div>`:"")+`<div id="cwc3" tabindex="0" role="img" aria-label="R32 ${esc(t("cw_rf_spot"))}"></div>`
+    +`<div class="cw-chartlab"><span class="cl">R410A</span><span class="cv">${rfRange("R410A")}</span></div>`+(hasBai?`<div class="cw-leg"><span class="lg"><i class="a"></i>${esc(t("cw_leg_hd"))}</span><span class="lg"><i class="d a"></i>${esc(t("cw_leg_bai"))}</span></div>`:"")+`<div id="cwc4" tabindex="0" role="img" aria-label="R410A ${esc(t("cw_rf_spot"))}"></div>`:"")
+    +(baiRows.length?`<div class="cw-chartlab"><span class="cl">${t("cw_bai_t")}</span><span class="cv">${esc((BAI.updated||"").slice(5))}</span></div><div class="cw-twrap"><table class="cw-table bai"><colgroup><col style="width:26%"><col style="width:28%"><col style="width:20%"><col style="width:26%"></colgroup><thead><tr><th>${t("cw_bai_h_prod")}</th><th class="n">${t("cw_bai_h_price")}</th><th class="n">${t("cw_bai_h_date")}</th><th>${t("cw_bai_h_cal")}</th></tr></thead><tbody>`
+    +baiRows.map(k=>{const s=baiT[k],last=s.points[s.points.length-1];return `<tr><td><b>${esc(LANG==="en"?(s.short_en||k):k)}</b></td><td class="n"><b>${Number(last.value).toLocaleString("en-US")}</b></td><td class="n">${esc(last.date)}</td><td>${esc(t(s.caliber==="export"?"cw_bai_cal_exp":"cw_bai_cal_mkt"))}</td></tr>`;}).join("")
+    +`</tbody></table></div><div class="src">${fmt(t("cw_bai_src"),{d:(BAI.updated||"")})}</div>`:"")
     +(d.refrigerant.rows||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
     +`<div class="src">${esc(d.refrigerant.src)}</div></div>`;
   h+=`<div class="card cw-card"><h3>${ICO.chart}${t("cw_po_t")}</h3><div class="cw-twrap"><table class="cw-table pl"><colgroup><col style="width:12%"><col style="width:32%"><col style="width:34%"><col style="width:22%"></colgroup><thead><tr><th>${t("cw_h_region")}</th><th>${t("cw_h_law")}</th><th>${t("cw_h_state")}</th><th>${t("cw_h_next")}</th></tr></thead><tbody>`
@@ -1561,8 +1585,8 @@ function paintCw(){
   box.innerHTML=h;
   const c1=document.getElementById("cwc1");if(c1)c1.innerHTML=cwChart(shfe,"#1e86d6",c1.clientWidth,1,"c1",t("cw_u_cny"));
   const c2=document.getElementById("cwc2");if(c2)c2.innerHTML=cwChart(lme1y,"#2c4a66",c2.clientWidth,1,"c2",t("cw_u_usd"));
-  const c3=document.getElementById("cwc3");if(c3)c3.innerHTML=cwChart(r32,"#1e86d6",c3.clientWidth,0.6);
-  const c4=document.getElementById("cwc4");if(c4)c4.innerHTML=cwChart(r410a,"#b3851f",c4.clientWidth,0.6);
+  const c3=document.getElementById("cwc3");if(c3){c3.innerHTML=cwChart(r32,"#1e86d6",c3.clientWidth,0.6,"c3",t("cw_u_cny"),bai32.length>=2?bai32:null);cwTipEl(c3);}
+  const c4=document.getElementById("cwc4");if(c4){c4.innerHTML=cwChart(r410a,"#b3851f",c4.clientWidth,0.6,"c4",t("cw_u_cny"),bai410a.length>=2?bai410a:null);cwTipEl(c4);}
   const c1t=document.getElementById("cwc1");if(c1t)cwTipEl(c1t);
   const c2t=document.getElementById("cwc2");if(c2t)cwTipEl(c2t);
   cwSyncHeads();
@@ -1574,6 +1598,8 @@ function cwCutSeries(applyRange){
   if(applyRange===undefined)applyRange=true;
   const f=k=>(SERIES?(SERIES[k]||[]):[]).filter(p=>p&&isFinite(+p.value));
   const s={shfe:f("copper_shfe_cny_t"),lme1y:f("copper_lme_1y_usd_t"),r32:f("refrigerant_r32_cny_t"),r410a:f("refrigerant_r410a_cny_t")};
+  const fb=k=>(BAI&&BAI.series&&BAI.series[k]&&BAI.series[k].points?BAI.series[k].points:[]).filter(p=>p&&isFinite(+p.value));
+  s.bai32=fb("R32");s.bai410a=fb("R410A");
   const arcD=cwArchDate();if(arcD&&CW_ARCHIVE){for(const k in s)s[k]=s[k].filter(p=>p.date<=arcD);}
   if(applyRange&&CW_RANGE!=="1Y"){
     let mx="";
@@ -1592,23 +1618,52 @@ function cwHideTip(){
   document.querySelectorAll("#cwbox .cw-tip").forEach(e=>{e.style.display="none";});
   document.querySelectorAll('[id^="cw-x-"],[id^="cw-d-"]').forEach(e=>{e.style.display="none";});
 }
-function cwShowTip(cid,i){
+function cwShowTip(cid,i,tmMs){
   const g=CW_CH[cid];if(!g||!g.pts.length)return;
   const ii=Math.max(0,Math.min(g.pts.length-1,i));
   const p=g.pts[ii];
-  const X=g.L+ii*g.iw/(g.pts.length-1);
+  const dms=s=>new Date(s+"T00:00:00").getTime();
+  const dSpan=g.dual?(g.d1-g.d0)||1:0;
+  const pX=g.dual?g.L+(dms(p.date)-g.d0)/dSpan*g.iw:g.L+ii*g.iw/(g.pts.length-1);
+  const X=(g.dual&&tmMs!==undefined)?Math.max(g.L,Math.min(g.L+g.iw,g.L+(tmMs-g.d0)/dSpan*g.iw)):pX;
   const Y=g.T+(1-(+p.value-g.lo)/(g.hi-g.lo))*g.ih;
+  const hoverMs=(g.dual&&tmMs!==undefined)?tmMs:dms(p.date);
+  const hdOk=!g.dual||Math.abs(dms(p.date)-hoverMs)<=7*864e5;
   const line=document.getElementById("cw-x-"+cid),dot=document.getElementById("cw-d-"+cid);
   if(line){line.setAttribute("x1",X);line.setAttribute("x2",X);line.style.display="";}
-  if(dot){dot.setAttribute("cx",X);dot.setAttribute("cy",Y);dot.style.display="";}
+  if(dot){if(hdOk){dot.setAttribute("cx",pX);dot.setAttribute("cy",Y);dot.style.display="";}else dot.style.display="none";}
+  let p2=null,Y2=0;
+  if(g.dual&&g.pts2&&g.pts2.length){
+    let best=null,bd=1e15;
+    for(const q of g.pts2){const dd=Math.abs(dms(q.date)-hoverMs);if(dd<bd){bd=dd;best=q;}}
+    if(best&&bd<=7*864e5)p2=best;
+  }
+  const dot2=document.getElementById("cw-d2-"+cid);
+  if(dot2){
+    if(p2){const X2=g.L+(dms(p2.date)-g.d0)/dSpan*g.iw;Y2=g.T+(1-(+p2.value-g.lo)/(g.hi-g.lo))*g.ih;dot2.setAttribute("cx",X2);dot2.setAttribute("cy",Y2);dot2.style.display="";}
+    else dot2.style.display="none";
+  }
   const svg=line?line.closest("svg"):null;if(!svg)return;
   const box=svg.parentElement,tip=box?box.querySelector(".cw-tip"):null;if(!tip)return;
-  let chg="";
-  if(ii>0){const pc=(+p.value-+g.pts[ii-1].value)/+g.pts[ii-1].value*100;chg=` · <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;}
-  tip.innerHTML=`<b>${Number(p.value).toLocaleString("en-US")} ${esc(g.unit)}</b><br>${esc(p.date)}${chg}`;
+  let html;
+  if(g.dual){
+    html="";
+    if(hdOk){
+      let chg="";
+      if(ii>0){const pc=(+p.value-+g.pts[ii-1].value)/+g.pts[ii-1].value*100;chg=` <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;}
+      html=`<b>${Number(p.value).toLocaleString("en-US")}</b> ${esc(t("cw_leg_hd"))} · ${esc(p.date.slice(5))}${chg}`;
+    }
+    if(p2)html+=(html?"<br>":"")+`<b>${Number(p2.value).toLocaleString("en-US")}</b> ${esc(t("cw_leg_bai"))} · ${esc(p2.date.slice(5))}`;
+  }else{
+    let chg="";
+    if(ii>0){const pc=(+p.value-+g.pts[ii-1].value)/+g.pts[ii-1].value*100;chg=` · <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;}
+    html=`<b>${Number(p.value).toLocaleString("en-US")} ${esc(g.unit)}</b><br>${esc(p.date)}${chg}`;
+  }
+  tip.innerHTML=html;
   const r=svg.getBoundingClientRect();
   tip.style.display="block";
-  const px=X/g.w*r.width,py=Y/g.h*r.height,tw=tip.offsetWidth,th=tip.offsetHeight;
+  const tipY=hdOk?Y:(p2?Y2:Y);
+  const px=X/g.w*r.width,py=tipY/g.h*r.height,tw=tip.offsetWidth,th=tip.offsetHeight;
   let left=px+10;if(left+tw>box.clientWidth-4)left=px-tw-10;if(left<4)left=4;
   let top=py-th-8;if(top<4)top=py+10;
   tip.style.left=left+"px";tip.style.top=top+"px";
@@ -1621,9 +1676,17 @@ function cwOnPoint(e){
   const svg=hit.closest("svg");if(!svg)return false;
   const r=svg.getBoundingClientRect();
   const vx=(e.clientX-r.left)*(g.w/r.width);
-  let i=Math.round((vx-g.L)/g.iw*(g.pts.length-1));
+  let i,tm;
+  if(g.dual&&g.d1>g.d0){
+    tm=g.d0+(vx-g.L)/g.iw*(g.d1-g.d0);
+    let best=0,bd=1e15;
+    g.pts.forEach((p,j)=>{const dd=Math.abs(new Date(p.date+"T00:00:00").getTime()-tm);if(dd<bd){bd=dd;best=j;}});
+    i=best;
+  }else{
+    i=Math.round((vx-g.L)/g.iw*(g.pts.length-1));
+  }
   i=Math.max(0,Math.min(g.pts.length-1,i));
-  cwShowTip(cid,i);
+  cwShowTip(cid,i,tm);
   return true;
 }
 function paintCwCharts(){
@@ -1633,8 +1696,8 @@ function paintCwCharts(){
   const s2=document.getElementById("cwsl2");if(s2)s2.innerHTML=c.lme1y.length>=5?cwStatLine(c.lme1y,CW_RANGE!=="1Y"):"";
   const c1=document.getElementById("cwc1");if(c1){c1.innerHTML=c.shfe.length>=5?cwChart(c.shfe,"#1e86d6",c1.clientWidth,1,"c1",t("cw_u_cny")):"";cwTipEl(c1);}
   const c2=document.getElementById("cwc2");if(c2){c2.innerHTML=c.lme1y.length>=5?cwChart(c.lme1y,"#2c4a66",c2.clientWidth,1,"c2",t("cw_u_usd")):"";cwTipEl(c2);}
-  const c3=document.getElementById("cwc3");if(c3)c3.innerHTML=c.r32.length>=2?cwChart(c.r32,"#1e86d6",c3.clientWidth,0.6):"";
-  const c4=document.getElementById("cwc4");if(c4)c4.innerHTML=c.r410a.length>=2?cwChart(c.r410a,"#b3851f",c4.clientWidth,0.6):"";
+  const c3=document.getElementById("cwc3");if(c3){c3.innerHTML=c.r32.length>=2?cwChart(c.r32,"#1e86d6",c3.clientWidth,0.6,"c3",t("cw_u_cny"),c.bai32.length>=2?c.bai32:null):"";cwTipEl(c3);}
+  const c4=document.getElementById("cwc4");if(c4){c4.innerHTML=c.r410a.length>=2?cwChart(c.r410a,"#b3851f",c4.clientWidth,0.6,"c4",t("cw_u_cny"),c.bai410a.length>=2?c.bai410a:null):"";cwTipEl(c4);}
   document.querySelectorAll(".cw-rbtn[data-r]").forEach(b=>b.classList.toggle("on",b.dataset.r===CW_RANGE));
   cwSyncHeads();
 }
@@ -1695,9 +1758,10 @@ function cwInitUI(){
     if(rb.dataset.r){CW_RANGE=rb.dataset.r;cwHideTip();paintCwCharts();}
   });
   box.addEventListener("keydown",e=>{
-    const c=e.target&&e.target.closest?e.target.closest("#cwc1,#cwc2"):null;
+    if(e.key==="Escape"){cwHideTip();return;}
+    const c=e.target&&e.target.closest?e.target.closest("#cwc1,#cwc2,#cwc3,#cwc4"):null;
     if(!c)return;
-    const cid=c.id==="cwc1"?"c1":"c2",g=CW_CH[cid];
+    const cid={cwc1:"c1",cwc2:"c2",cwc3:"c3",cwc4:"c4"}[c.id],g=CW_CH[cid];
     if(!g||!g.pts.length)return;
     let i=(g._i===undefined)?g.pts.length-1:g._i;
     if(e.key==="ArrowLeft")i=Math.max(0,i-1);
