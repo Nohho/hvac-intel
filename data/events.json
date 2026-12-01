@@ -5255,10 +5255,15 @@
      "date": "2026-11-23",
      "change": "Nucor 热卷 11-23 再 +20 美元至 1,330 美元/短吨、连续第 18 周上调；板材 12 月订单须 11-27 前提交；美国热卷价格创四年高位、AI 数据中心建设推高需求（彭博 11-25）。",
      "text_en": "Nucor raised hot-rolled coil by $20 to $1,330/short ton on 11-23, an 18th straight weekly increase; December plate orders due by 11-27; US hot-rolled coil prices at a four-year high, with AI data-center construction lifting demand (Bloomberg 11-25)."
+    },
+    {
+     "date": "2026-11-30",
+     "change": "Nucor 热卷 11-30 再 +15 美元至 1,345 美元/短吨、连续第 19 周上调；SMU 热卷周均价约 1,395 美元/短吨。",
+     "text_en": "Nucor raised hot-rolled coil by $15 to $1,345/short ton on Nov 30, a 19th straight weekly increase; SMU weekly average around $1,395/short ton."
     }
    ],
-   "title": "Nucor 热卷连续第 18 周上调、板材 12 月订单 11-27 截止",
-   "title_en": "Nucor hot-rolled coil up for an 18th straight week; December plate orders due 11-27"
+   "title": "Nucor 热卷连续第 19 周上调、板材 12 月订单 11-27 截止",
+   "title_en": "Nucor hot-rolled coil up for a 19th straight week; December plate orders due 11-27"
   },
   {
    "id": "evt-eu-heatpump-fgas-exemption-2027",
@@ -5291,6 +5296,11 @@
      "date": "2026-11-25",
      "change": "USTR 就 14 个经济体作出 301 认定并提出加税方案：中国拟加征最高 20%（协商不满意则最高 40%）、越南 35%（达成协议则 20%）、欧盟 15%；半导体与 232 覆盖金属件在豁免之列；仅处征求意见阶段，意见截止 2027-01-05、听证 2027-01-25，未生效；商务部 11-26 回应保留反制权利",
      "text_en": "USTR issued Section 301 findings on 14 economies with proposed tariffs: China up to 20% (up to 40% if talks unsatisfactory), Vietnam 35% (20% with a deal), EU 15%; semiconductors and Section 232-covered metals exempt; comments due Jan 5, 2027, hearings Jan 25, 2027; MOFCOM said Nov 26 it reserves the right to counter"
+    },
+    {
+     "date": "2026-12-01",
+     "change": "拟议税率明细披露：中国最高20%（附条件替代方案最高40%）、越南35%、印度25%、欧盟/日本/韩国/瑞士/台湾15%、东南亚五国18%，232商品豁免不叠加；仍处征求意见阶段，意见截止2027-01-05、听证2027-01-25，未生效。",
+     "text_en": "Proposed rate details disclosed: China up to 20% (up to 40% conditional alternative), Vietnam 35%, India 25%, EU/Japan/Korea/Switzerland/Taiwan 15%, five Southeast Asian economies 18%; Section 232 goods exempt without stacking; still in the comment period, comments due Jan 5, 2027, hearings Jan 25, 2027, not in effect."
     }
    ]
   },
@@ -5356,6 +5366,181 @@
      "text_en": "ACSI notified that Series 1400 power supplies rise from Dec 1, citing a global resin shortage and rising demand for board-level components; other products unchanged (Oct 22 letter)"
     }
    ]
+  },
+  {
+   "id": "evt-samsung-mlcc-apple-refusal",
+   "title": "三星电机拒绝苹果MLCC降价要求、TrendForce研判2027Q1合约价再涨",
+   "title_en": "Samsung Electro-Mechanics refuses Apple MLCC price-cut request; TrendForce sees 1Q27 contract prices rising again",
+   "status": "已通知",
+   "subcategories": [
+    "电容"
+   ],
+   "tags": [
+    "影响BOM",
+    "涨价"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "三星电机拒绝苹果降价要求，卖方市场确认；TrendForce 11-30研判2027Q1合约价再涨、AI级短缺持续至2027上半年；交期已由12周拉至40周，Q4消费级X5R +25%-30%、AI用X6S +10%-20%。",
+     "text_en": "Samsung Electro-Mechanics refused Apple's request for lower MLCC prices, confirming a seller's market; TrendForce's Nov 30 research sees 1Q27 contract prices rising again, with AI-grade shortages lasting into 1H27; lead times have stretched from 12 to 40 weeks, with Q4 consumer X5R up 25%-30% and AI X6S up 10%-20%."
+    }
+   ]
+  },
+  {
+   "id": "evt-shenling-liquid-cooling-base-20bn",
+   "title": "申菱拟投建新一代液冷算力基础设施智造基地（不少于20亿元）",
+   "title_en": "Shenling plans a new-generation liquid-cooling computing infrastructure manufacturing base (at least RMB 2 billion)",
+   "status": "已通知",
+   "subcategories": [
+    "液冷与热管理"
+   ],
+   "tags": [
+    "影响BOM",
+    "产能投资"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "申菱12-01公告拟投建\"新一代液冷算力基础设施智造基地项目\"，总投资不少于20亿元。",
+     "text_en": "Shenling announced on Dec 1 a plan to build a new-generation liquid-cooling computing infrastructure manufacturing base, with total investment of at least RMB 2 billion."
+    }
+   ]
+  },
+  {
+   "id": "evt-mofcom-rare-earth-suspension-58",
+   "title": "商务部第58号公告：6项稀土出口管制暂停延至2027-01-10",
+   "title_en": "MOFCOM Announcement No. 58: suspension of six rare-earth export controls extended to Jan 10, 2027",
+   "status": "已生效",
+   "subcategories": [
+    "Magnets"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-09",
+     "change": "商务部/海关总署第58号公告（11-09）将6项稀土出口管制暂停延至2027-01-10（暂停期自11-11起）；暂停不等于取消，2025年第18号公告（钐/钆/铽/镝/镥/钪/钇等7种中重稀土）仍在执行、出口须逐案许可。",
+     "text_en": "MOFCOM/General Administration of Customs Announcement No. 58 (Nov 9) extended the suspension of six rare-earth export controls to Jan 10, 2027 (suspension runs from Nov 11); suspension is not repeal, and Announcement No. 18 of 2025 (seven medium/heavy rare earths including samarium, gadolinium, terbium, dysprosium, lutetium, scandium and yttrium) remains in force with case-by-case licensing."
+    }
+   ]
+  },
+  {
+   "id": "evt-schneider-veolia-liquid-cooling",
+   "title": "施耐德×威立雅液冷全生命周期服务合作",
+   "title_en": "Schneider Electric and Veolia partner on lifecycle services for liquid-cooled data centers",
+   "status": "已通知",
+   "subcategories": [
+    "液冷与热管理"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "施耐德×威立雅12-01宣布液冷全生命周期服务合作，试点后2027年推广；过半新建数据中心项目预计2030年前采用液冷。",
+     "text_en": "Schneider Electric and Veolia announced on Dec 1 a strategic collaboration on lifecycle services for liquid-cooled data centers, to pilot at customer sites ahead of a wider rollout in 2027; more than half of new data center projects are expected to adopt liquid cooling by 2030."
+    }
+   ]
+  },
+  {
+   "id": "evt-hitachi-urban-innovation",
+   "title": "日立2027-04-01成立Hitachi Urban Innovation",
+   "title_en": "Hitachi to launch Hitachi Urban Innovation on Apr 1, 2027",
+   "status": "已通知",
+   "subcategories": [
+    "液冷与热管理"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "日立宣布2027-04-01成立Hitachi Urban Innovation，整合楼宇系统、电力解决方案与全球生活解决方案三家公司，提供设施一站式运维、覆盖数据中心冷却。",
+     "text_en": "Hitachi announced Hitachi Urban Innovation, launching Apr 1, 2027, integrating Hitachi Building Systems, Hitachi Power Solutions and Hitachi Global Life Solutions to provide one-stop facility operations and maintenance, including data center cooling."
+    }
+   ]
+  },
+  {
+   "id": "evt-nand-spot-correction-2026",
+   "title": "NAND现货加速回落、低于合约价20%以上",
+   "title_en": "NAND spot prices correct sharply, now over 20% below contract prices",
+   "status": "已生效",
+   "subcategories": [
+    "存储器"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "NAND现货512Gb TLC晶圆11月下旬约13.79美元，较3月高点23美元跌约40%、较10月中旬跌26%，已低于合约价20%以上；美银口径512Gb晶圆14.30美元（周-12%）、1Tb 24.90美元（周-19%）；TrendForce研判2027Q1合约价环比-0~5%、Q2起全线下跌。",
+     "text_en": "NAND spot 512Gb TLC wafers were about $13.79 in late November, down about 40% from the March peak of $23 and 26% from mid-October, now over 20% below contract prices; Bank of America puts 512Gb wafers at $14.30 (-12% WoW) and 1Tb at $24.90 (-19% WoW); TrendForce sees 1Q27 contract prices down 0-5% QoQ, falling across categories from Q2."
+    }
+   ]
+  },
+  {
+   "id": "evt-tongfei-sanhe-groundbreaking",
+   "title": "同飞股份液冷温控项目河北三河奠基",
+   "title_en": "Tongfei breaks ground on liquid-cooling temperature-control project in Sanhe, Hebei",
+   "status": "已通知",
+   "subcategories": [
+    "液冷与热管理"
+   ],
+   "tags": [
+    "影响BOM",
+    "产能投资"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "同飞股份液冷温控项目12-01在河北三河经济开发区奠基，继11-16苏州南方总部项目奠基后\"北方总部 + 南方总部\"双总部加速落地。",
+     "text_en": "Tongfei broke ground on its liquid-cooling temperature-control project in the Sanhe Economic Development Zone, Hebei, on Dec 1, accelerating its dual-headquarters layout after the Suzhou southern headquarters project broke ground on Nov 16."
+    }
+   ]
+  },
+  {
+   "id": "evt-goldman-prnd-gap-2027",
+   "title": "高盛上调2027年氧化镨钕供应缺口预测至6,900吨",
+   "title_en": "Goldman Sachs raises 2027 praseodymium-neodymium oxide supply-gap forecast to 6,900 tons",
+   "status": "已通知",
+   "subcategories": [
+    "Magnets"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "高盛上调2027年氧化镨钕供应缺口预测至6,900吨（原约2,400吨），预计2026-2030年连续五年供不应求；12-01 A股稀土永磁板块多股涨停。",
+     "text_en": "Goldman Sachs raised its 2027 praseodymium-neodymium oxide supply-gap forecast to 6,900 tons (from about 2,400 tons), expecting five straight years of undersupply in 2026-2030; several rare-earth magnet stocks hit limit-up on Dec 1."
+    }
+   ]
+  },
+  {
+   "id": "evt-ssab-plate-hike-dec-2026",
+   "title": "SSAB拟将板材基价上调至少60美元/吨",
+   "title_en": "SSAB to raise base plate prices by at least $60 per short ton",
+   "status": "已通知",
+   "subcategories": [
+    "Plate - Steel"
+   ],
+   "tags": [
+    "涨价",
+    "原材料"
+   ],
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "change": "SSAB Americas 11-30致客户函：拟将板材基价上调至少60美元/吨。",
+     "text_en": "SSAB Americas said in a Nov 30 letter to customers it intends to raise base plate prices by at least $60 per short ton."
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -5367,5 +5552,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
