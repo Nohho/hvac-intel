@@ -1576,6 +1576,7 @@ function paintCw(){
     +baiRows.map(k=>{const s=baiT[k],last=s.points[s.points.length-1];return `<tr><td><b>${esc(LANG==="en"?(s.short_en||k):k)}</b></td><td class="n"><b>${Number(last.value).toLocaleString("en-US")}</b></td><td class="n">${esc(last.date)}</td><td>${esc(t(s.caliber==="export"?"cw_bai_cal_exp":"cw_bai_cal_mkt"))}</td></tr>`;}).join("")
     +`</tbody></table></div><div class="src">${fmt(t("cw_bai_src"),{d:(BAI.updated||"")})}</div>`:"")
     +(d.refrigerant.rows||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
+    +(d.refrigerant.supply_signals||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
     +`<div class="src">${esc(d.refrigerant.src)}</div></div>`;
   h+=`<div class="card cw-card"><h3>${ICO.chart}${t("cw_po_t")}</h3><div class="cw-twrap"><table class="cw-table pl"><colgroup><col style="width:12%"><col style="width:32%"><col style="width:34%"><col style="width:22%"></colgroup><thead><tr><th>${t("cw_h_region")}</th><th>${t("cw_h_law")}</th><th>${t("cw_h_state")}</th><th>${t("cw_h_next")}</th></tr></thead><tbody>`
     +d.policy.rows.map(r=>`<tr><td><b>${esc(r.region)}</b></td><td>${esc(r.law)}</td><td>${esc(r.state)}</td><td>${esc(r.next)}</td></tr>`).join("")
