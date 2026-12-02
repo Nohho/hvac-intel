@@ -353,6 +353,11 @@
      "date": "2026-12-01",
      "change": "三星电机截至 Q3 末获长期供货合同预付款逾 1 万亿韩元（约 7.77 亿美元），Q3 MLCC 累计 ASP 同比去年均值 +21.4%（mt.co.kr 11-18）",
      "text_en": "Samsung Electro-Mechanics had received over KRW 1 trillion (about $777M) in advance payments on long-term supply contracts by end-Q3, with Q3 MLCC ASP up 21.4% YoY on average (mt.co.kr Nov 18)"
+    },
+    {
+     "date": "2026-12-02",
+     "change": "TrendForce 11-30通稿：1Q27合约价继续上涨，AI缺口已从GPU主板高容MLCC扩大至CPU周边电源电路及交换机/加速卡/光模块用通信级MLCC，预计持续至2027上半年；日韩大厂2027年几乎无新增产能。",
+     "text_en": "TrendForce Nov 30 brief: 1Q27 contract prices to rise further; AI-related shortage has spread from GPU-board high-capacitance MLCC to CPU power circuits and communications-grade MLCC for switches/accelerator cards/optical modules, expected to last through 1H 2027; Japanese and Korean makers have almost no new capacity in 2027."
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -617,6 +622,11 @@
      "date": "2026-12-01",
      "change": "LME 三个月铜 11-30 收 12,122 美元/吨（-1%），11 月累计跌逾 14%（路透收盘口径，2011 年以来最差单月；此前 startuplanes 的 -17% 为盘中口径，已按路透收盘口径订正）；沪铜主力收 92,620 元/吨（+0.87%）；LME 铜库存 346,175 吨（11-27，+7,850 吨，6 月以来最高）；洋山溢价约 340 美元/吨",
      "text_en": "LME three-month copper closed Nov 30 at $12,122/t (-1%), down more than 14% for November (Reuters close, worst month since 2011; the earlier -17% was an intraday reading, corrected to the Reuters close); SHFE copper closed at RMB 92,620/t (+0.87%); LME copper stocks 346,175 t (Nov 27, +7,850 t, highest since June); Yangshan premium about $340/t"
+    },
+    {
+     "date": "2026-12-02",
+     "change": "LME三个月铜12-02日盘12,378.50美元/吨（+0.9%），连续两日反弹；11月累计约-15%为15年来最差单月；洋山溢价升至405美元/吨；上海现货升水12-01均价2,900元/吨（+500）。",
+     "text_en": "LME 3-month copper $12,378.50/t on Dec 2 (+0.9%), second straight daily rebound; November -15% was the worst month in 15 years; Yangshan premium rose to $405/t; Shanghai spot premium averaged 2,900 yuan/t on Dec 1 (+500)."
     }
    ],
    "title": "铜价历史高位",
@@ -903,6 +913,11 @@
      "date": "2026-12-01",
      "change": "11 月合约价：PC DRAM 固定价 28 美元（环比 +1.8%，连续 8 个月上涨但增速放缓），NAND 28.2 美元（环比 -8.0%，23 个月来首次下跌）；现货 DDR4 1Gx8 43.32 美元（周 -1.61%）、512Gb TLC 晶圆 13.786 美元（周 -3.18%）（DRAMeXchange 经 Aju Press 11-30、TrendForce 11-25）",
      "text_en": "November contract prices: PC DRAM fixed price $28 (+1.8% MoM, eighth straight monthly rise but slowing), NAND $28.2 (-8.0% MoM, first decline in 23 months); spot DDR4 1Gx8 $43.32 (-1.61% WoW), 512Gb TLC wafers $13.786 (-3.18% WoW) (DRAMeXchange via Aju Press Nov 30, TrendForce Nov 25)"
+    },
+    {
+     "date": "2026-12-02",
+     "change": "NAND现货512Gb TLC晶圆截至11-30报12.659美元（周-8.18%，六周累计-31.9%）；DDR4现货42.06美元（-2.66%）；DRAM合约Q4预计+10–15%、1Q27 +3–8%（TrendForce 12-02）。",
+     "text_en": "NAND spot 512Gb TLC wafers $12.659 as of Nov 30 (weekly -8.18%, six-week cumulative -31.9%); DDR4 spot $42.06 (-2.66%); DRAM contract prices expected +10-15% in Q4 and +3-8% in 1Q27 (TrendForce Dec 2)."
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -2089,7 +2104,7 @@
   {
    "id": "evt-trane-cancoil-acquisition",
    "seeded": false,
-   "status": "已通知",
+   "status": "已落地",
    "status_note": "10-21宣布、金额未披露、预计2026年底前交割；加拿大+美国德州工厂、450+员工",
    "subcategories": [
     "Tube & Fin Coils"
@@ -2116,6 +2131,11 @@
      "date": "2026-11-05",
      "change": "11-04达成最终协议收购Cancoil Thermal Corporation（加拿大安大略+得州Jacksonville工厂、450+员工；流体冷却器/风冷冷凝器/翅片管换热器，特灵既有供应商），预计年底前完成，条款未披露。",
      "text_en": "Definitive agreement reached Nov 4 to acquire Cancoil Thermal Corporation (plants in Ontario, Canada and Jacksonville, TX; 450+ staff; fluid coolers / air-cooled condensers / finned-tube heat exchangers; an existing Trane supplier). Expected to close by year-end; terms undisclosed."
+    },
+    {
+     "date": "2026-12-02",
+     "change": "特灵宣布完成收购Cancoil Thermal Corporation，含安大略省与得克萨斯州Jacksonville工厂；Cancoil继续按现有方式服务客户。",
+     "text_en": "Trane announced completion of its acquisition of Cancoil Thermal Corporation, including plants in Ontario and Jacksonville, Texas; Cancoil continues to serve customers as before."
     }
    ]
   },
@@ -4923,6 +4943,11 @@
      "date": "2026-11-27",
      "change": "截至 11-25 报道，英伟达仍未提交截至 10 月 25 日季度的 10-Q；法定截止约 12-04；NVDA 11-27 收 150.49 美元（+0.80%）。",
      "text_en": "As of reports on 11-25, Nvidia had still not filed its 10-Q for the quarter ended Oct 25; statutory deadline about Dec 4; NVDA closed at $150.49 on 11-27 (+0.80%)."
+    },
+    {
+     "date": "2026-12-02",
+     "change": "截至12-02英伟达仍未提交FY2027 Q3 10-Q，CFO称预计按时提交、已深入推进完成；法定截止12-04。",
+     "text_en": "As of Dec 2 Nvidia had still not filed its FY2027 Q3 10-Q; the CFO said it is expected on time and well advanced; statutory deadline Dec 4."
     }
    ]
   },
@@ -5234,6 +5259,11 @@
      "date": "2026-12-01",
      "change": "12-01 听证开场：黄仁勋出席众议院三委员会闭门笔录访谈；原定今日的 GTC 主题演讲改由副总裁 Ian Buck 代讲",
      "text_en": "Hearings opened Dec 1: Huang appeared for closed-door transcribed interviews before three House committees; the Dec 1 GTC keynote was delivered by VP Ian Buck instead"
+    },
+    {
+     "date": "2026-12-02",
+     "change": "总法律顾问Tim Teter出席众议院两委员会闭门访谈，无公开新披露；今日12-03 10:00 ET黄仁勋在参议院银行委员会公开作证（唯一证人）；10-Q仍未提交，法定截止12-04；NVDA 12-02收151.72美元（-3.16%）。",
+     "text_en": "General counsel Tim Teter attended closed-door House committee interviews with no public disclosure; Jensen Huang testifies publicly before the Senate Banking Committee today Dec 3 at 10:00 ET (sole witness); 10-Q still not filed, statutory deadline Dec 4; NVDA closed at $151.72 on Dec 2 (-3.16%)."
     }
    ]
   },
@@ -5539,6 +5569,32 @@
      "date": "2026-11-30",
      "change": "SSAB Americas 11-30致客户函：拟将板材基价上调至少60美元/吨。",
      "text_en": "SSAB Americas said in a Nov 30 letter to customers it intends to raise base plate prices by at least $60 per short ton."
+    }
+   ]
+  },
+  {
+   "id": "evt-jci-sap-switch-delay",
+   "title": "JCI SAP切换或推迟至2027年初（分销商口径）",
+   "title_en": "JCI SAP cutover possibly delayed to early 2027 (distributor account)",
+   "status": "传闻",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "分销商KeepSupply 12-01晚间更新称Frick已将SAP系统切换推迟至2027年初，与同页早间'11-30 13:00 EST截单、12-01–06暂停录入/发货、12-07恢复'的表述矛盾；分销商口径、待JCI官方确认。",
+     "text_en": "Distributor KeepSupply's Dec 1 evening update said Frick had postponed its SAP cutover to early 2027, contradicting the same page's morning statement of an order freeze from Nov 30 13:00 EST through Dec 6 with resumption Dec 7; distributor account, awaiting JCI official confirmation."
+    }
+   ]
+  },
+  {
+   "id": "evt-eu-cbam-downstream-expansion",
+   "title": "欧盟CBAM拟扩围至417种下游产品（2028年起）",
+   "title_en": "EU CBAM set to expand to 417 downstream products (from 2028)",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "欧盟理事会与欧洲议会达成CBAM强化临时协议：自2028-01-01起扩围至417种下游产品（含大量钢铁/铝产品），覆盖进口额预计由1,110亿欧元增至2,650亿欧元；自2028-07-01起所有CBAM覆盖商品的远程销售均须交缴CBAM证书；协议尚须两机构正式通过，产品清单待定。",
+     "text_en": "The Council and Parliament reached a provisional deal to strengthen CBAM: from Jan 1, 2028 it expands to 417 downstream products (including many steel/aluminum goods), with covered import value expected to rise from EUR 111bn to EUR 265bn; from Jul 1, 2028 all distance sales of CBAM-covered goods must surrender CBAM certificates; the deal still needs formal adoption and the product list is pending."
     }
    ]
   }
