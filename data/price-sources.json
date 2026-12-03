@@ -1,0 +1,55 @@
+{
+  "updated": "2026-12-04",
+  "sources": [
+    {
+      "rank": 1,
+      "name": "ChemPriceHub",
+      "name_en": "ChemPriceHub",
+      "country": "中国",
+      "country_en": "China",
+      "cadence": "周报不固定（约 9 周 3 期）",
+      "cadence_en": "Irregular weekly (3 issues in ~9 weeks)",
+      "coverage": "华东周均价 10 商品 + 开工率/产量/长协",
+      "coverage_en": "East China weekly averages, 10 products, plus operating rates, output and contract prices",
+      "access": "免费",
+      "access_en": "Free",
+      "verdict": "第一来源；缺期是常态，表继续显示最新一周",
+      "verdict_en": "Primary source; missed weeks are normal, the table keeps showing the latest week",
+      "url": "https://www.chempricehub.com/"
+    },
+    {
+      "rank": 2,
+      "name": "开源证券《氟化工行业周报》",
+      "name_en": "Open Source Securities Fluorochemical Weekly",
+      "country": "中国",
+      "country_en": "China",
+      "cadence": "每周一期",
+      "cadence_en": "Weekly",
+      "coverage": "R32/R125/R134a/R410A 等全牌号 + 萤石/氢氟酸/长协/产量",
+      "coverage_en": "Full range incl. R32/R125/R134a/R410A, plus fluorite, HF, contract prices and output",
+      "access": "免费（东财研报中心）",
+      "access_en": "Free (Eastmoney research center)",
+      "verdict": "中文平替；二手整合（主引百川）；ChemPriceHub 缺期时备用价表",
+      "verdict_en": "Chinese backup; secondary compilation (mainly cites Baichuan); fallback price table when ChemPriceHub misses a week",
+      "url": "https://data.eastmoney.com/report/",
+      "note": "在研报中心内搜索“氟化工行业周报”",
+      "note_en": "Search for the Fluorochemical Weekly inside the research center"
+    },
+    {
+      "rank": 3,
+      "name": "RefrigerantWatch",
+      "name_en": "RefrigerantWatch",
+      "country": "美国",
+      "country_en": "United States",
+      "cadence": "每周一期（周一）",
+      "cadence_en": "Weekly (Mondays)",
+      "coverage": "美国零售整瓶价 10 牌号 + 中国周评",
+      "coverage_en": "US retail single-cylinder prices, 10 products, plus a China weekly review",
+      "access": "免费",
+      "access_en": "Free",
+      "verdict": "美国价参考；零售整瓶价与华东批发价口径不同，不进华东图",
+      "verdict_en": "US price reference; retail single-cylinder prices use a different basis from East China wholesale prices, not plotted on the East China chart",
+      "url": "https://refrigerantwatch.com/reports"
+    }
+  ]
+}
