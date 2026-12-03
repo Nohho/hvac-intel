@@ -627,6 +627,11 @@
      "date": "2026-12-02",
      "change": "LME三个月铜12-02日盘12,378.50美元/吨（+0.9%），连续两日反弹；11月累计约-15%为15年来最差单月；洋山溢价升至405美元/吨；上海现货升水12-01均价2,900元/吨（+500）。",
      "text_en": "LME 3-month copper $12,378.50/t on Dec 2 (+0.9%), second straight daily rebound; November -15% was the worst month in 15 years; Yangshan premium rose to $405/t; Shanghai spot premium averaged 2,900 yuan/t on Dec 1 (+500)."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "LME三个月铜12-03收12,320美元/吨（+0.3%），盘中最高12,567美元，连续第三日上涨；沪铜主力2701日盘收94,690元/吨（+1.81%）；LME铜库存347,525吨（较12-01减少4,750吨）；洋山溢价405美元/吨持平；全国铜社会库存降至历史新低。",
+     "text_en": "LME 3-month copper closed Dec 3 at $12,320/t (+0.3%), intraday high $12,567, a third straight daily gain; SHFE copper main contract closed at 94,690 yuan/t (+1.81%); LME copper stocks 347,525 t (down 4,750 t from Dec 1); Yangshan premium $405/t, flat; China nationwide copper social inventory fell to a record low."
     }
    ],
    "title": "铜价历史高位",
@@ -1433,6 +1438,11 @@
      "date": "2026-11-30",
      "change": "氧化钕 741,500 元/吨（11-29，Mysteel，与 11-27 持平）；氧化镨钕 731,500 元/吨（-500）；SMM 预测 2027 年氧化镨钕 69–73 万元/吨、镨钕金属 85–88 万元/吨",
      "text_en": "Neodymium oxide RMB 741,500/t (Nov 29, Mysteel, flat vs Nov 27); praseodymium-neodymium oxide RMB 731,500/t (-500); SMM forecasts 2027 praseodymium-neodymium oxide at RMB 690,000-730,000/t and PrNd metal at RMB 850,000-880,000/t"
+    },
+    {
+     "date": "2026-12-03",
+     "change": "氧化镨钕SMM下调500元/吨，绝对价按Mysteel 12-02报价推算约734,500–737,500元/吨；氧化铽下调85,000元/吨、金属铽下调100,000元/吨、氧化镝下调45,000元/吨。",
+     "text_en": "PrNd oxide fell 500 yuan/t per SMM; the absolute price is about 734,500-737,500 yuan/t implied by Mysteel Dec 2 quotes of 735,000-738,000 yuan/t; terbium oxide fell 85,000 yuan/t, terbium metal 100,000 yuan/t and dysprosium oxide 45,000 yuan/t."
     }
    ],
    "title": "稀土精矿 Q4 调价（高位企稳）",
@@ -4948,6 +4958,11 @@
      "date": "2026-12-02",
      "change": "截至12-02英伟达仍未提交FY2027 Q3 10-Q，CFO称预计按时提交、已深入推进完成；法定截止12-04。",
      "text_en": "As of Dec 2 Nvidia had still not filed its FY2027 Q3 10-Q; the CFO said it is expected on time and well advanced; statutory deadline Dec 4."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "司法部已就可能违反出口管制发出传票；证券集体诉讼（Kistenmacher v. NVIDIA）首席原告截止2027-01-08。",
+     "text_en": "The Justice Department has issued subpoenas over possible export-control violations; the lead-plaintiff deadline for the securities class action (Kistenmacher v. NVIDIA) is Jan 8, 2027."
     }
    ]
   },
@@ -5234,7 +5249,7 @@
    "id": "evt-nvidia-congress-hearings",
    "title": "英伟达国会听证（12-01闭门/12-03公开作证）",
    "title_en": "Nvidia congressional hearings (Dec 1 closed-door / Dec 3 public testimony)",
-   "status": "已通知",
+   "status": "已落地",
    "subcategories": [
     "芯片与半导体"
    ],
@@ -5264,6 +5279,11 @@
      "date": "2026-12-02",
      "change": "总法律顾问Tim Teter出席众议院两委员会闭门访谈，无公开新披露；今日12-03 10:00 ET黄仁勋在参议院银行委员会公开作证（唯一证人）；10-Q仍未提交，法定截止12-04；NVDA 12-02收151.72美元（-3.16%）。",
      "text_en": "General counsel Tim Teter attended closed-door House committee interviews with no public disclosure; Jensen Huang testifies publicly before the Senate Banking Committee today Dec 3 at 10:00 ET (sole witness); 10-Q still not filed, statutory deadline Dec 4; NVDA closed at $151.72 on Dec 2 (-3.16%)."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "12-03参议院银行委员会公开听证（3小时以上）：黄仁勋首次在宣誓下承认“确实相信装有英伟达芯片的电脑正被走私进中国”，与此前“无任何走私证据”表态反转，归咎于供应链“泄漏”；两党议员称不排除传唤整个董事会，参议院正考虑对董事会展开调查；NVDA收150.49美元（-0.81%）；10-Q法定截止12-04，截至发稿仍未提交。",
+     "text_en": "Dec 3 Senate Banking Committee public hearing (3+ hours): Huang admitted under oath for the first time that he \"does believe computers with Nvidia chips are being smuggled into China\", reversing his earlier \"no evidence of smuggling\" stance and blaming supply-chain \"leakage\"; senators from both parties said subpoenaing the full board was not ruled out and the Senate is considering an investigation of the board; NVDA closed at $150.49 (-0.81%); 10-Q statutory deadline is Dec 4 and no filing had been verified as of publication."
     }
    ]
   },
@@ -5290,6 +5310,11 @@
      "date": "2026-11-30",
      "change": "Nucor 热卷 11-30 再 +15 美元至 1,345 美元/短吨、连续第 19 周上调；SMU 热卷周均价约 1,395 美元/短吨。",
      "text_en": "Nucor raised hot-rolled coil by $15 to $1,345/short ton on Nov 30, a 19th straight weekly increase; SMU weekly average around $1,395/short ton."
+    },
+    {
+     "date": "2026-12-01",
+     "change": "SMU热轧均价12-01报1,405美元/短吨（周+10美元），为2022年5月初以来首次逾1,400美元；Nucor本周无新价，下次公布为下周一。",
+     "text_en": "SMU hot-rolled average was $1,405/short ton on Dec 1 (+$10 w/w), the first reading above $1,400 since early May 2022; Nucor issued no new price this week, next announcement due Monday."
     }
    ],
    "title": "Nucor 热卷连续第 19 周上调、板材 12 月订单 11-27 截止",
@@ -5331,6 +5356,11 @@
      "date": "2026-12-01",
      "change": "拟议税率明细披露：中国最高20%（附条件替代方案最高40%）、越南35%、印度25%、欧盟/日本/韩国/瑞士/台湾15%、东南亚五国18%，232商品豁免不叠加；仍处征求意见阶段，意见截止2027-01-05、听证2027-01-25，未生效。",
      "text_en": "Proposed rate details disclosed: China up to 20% (up to 40% conditional alternative), Vietnam 35%, India 25%, EU/Japan/Korea/Switzerland/Taiwan 15%, five Southeast Asian economies 18%; Section 232 goods exempt without stacking; still in the comment period, comments due Jan 5, 2027, hearings Jan 25, 2027, not in effect."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "14份联邦公报通知刊登，书面意见与听证申请截止2027-01-05、听证2027-01-25开始；仍处征求意见阶段，未生效。",
+     "text_en": "Fourteen Federal Register notices were published; written comments and hearing requests are due Jan 5, 2027, with hearings starting Jan 25, 2027; still in the comment period, not in effect."
     }
    ]
   },
@@ -5414,6 +5444,11 @@
      "date": "2026-12-01",
      "change": "三星电机拒绝苹果降价要求，卖方市场确认；TrendForce 11-30研判2027Q1合约价再涨、AI级短缺持续至2027上半年；交期已由12周拉至40周，Q4消费级X5R +25%-30%、AI用X6S +10%-20%。",
      "text_en": "Samsung Electro-Mechanics refused Apple's request for lower MLCC prices, confirming a seller's market; TrendForce's Nov 30 research sees 1Q27 contract prices rising again, with AI-grade shortages lasting into 1H27; lead times have stretched from 12 to 40 weeks, with Q4 consumer X5R up 25%-30% and AI X6S up 10%-20%."
+    },
+    {
+     "date": "2026-12-02",
+     "change": "三星电机拒绝降价传言后，台股被动元件大涨：华新科涨停251.5新台币、国巨盘中+6%逼近400新台币；TrendForce口径MLCC交期已拉至约40周。",
+     "text_en": "After reports that Samsung Electro-Mechanics refused a price cut, Taiwan passive-component stocks surged: Walsin hit the daily limit at NT$251.5 and Yageo rose ~6% intraday toward NT$400; TrendForce put MLCC lead times at about 40 weeks."
     }
    ]
   },
@@ -5595,6 +5630,58 @@
      "date": "2026-12-01",
      "change": "欧盟理事会与欧洲议会达成CBAM强化临时协议：自2028-01-01起扩围至417种下游产品（含大量钢铁/铝产品），覆盖进口额预计由1,110亿欧元增至2,650亿欧元；自2028-07-01起所有CBAM覆盖商品的远程销售均须交缴CBAM证书；协议尚须两机构正式通过，产品清单待定。",
      "text_en": "The Council and Parliament reached a provisional deal to strengthen CBAM: from Jan 1, 2028 it expands to 417 downstream products (including many steel/aluminum goods), with covered import value expected to rise from EUR 111bn to EUR 265bn; from Jul 1, 2028 all distance sales of CBAM-covered goods must surrender CBAM certificates; the deal still needs formal adoption and the product list is pending."
+    }
+   ]
+  },
+  {
+   "id": "evt-danfoss-mt-eol-2026",
+   "title": "丹佛斯MT22~MT160压缩机停产（MTZ替代，最后下单2026-12-30）",
+   "title_en": "Danfoss MT22-MT160 compressors discontinued (replaced by MTZ; last order Dec 30, 2026)",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-11-30",
+     "change": "丹佛斯11月版Tech Insider宣布MT22~MT160（电机代码6/7）停产，由MTZ替代，最后下单日2026-12-30。",
+     "text_en": "Danfoss November Tech Insider announced the MT22-MT160 range (motor codes 6/7) is discontinued, replaced by MTZ, with last orders due Dec 30, 2026."
+    }
+   ]
+  },
+  {
+   "id": "evt-lg-gs-neotek-liquid-cooling",
+   "title": "LG与GS Neotek签AI数据中心液冷MOU",
+   "title_en": "LG signs AI data-center liquid-cooling MOU with GS Neotek",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "LG 12-01与GS Neotek签AI数据中心液冷MOU，LG供冷水机/CDU与控制技术、GS Neotek负责安装施工；同日LG将CTO旗下HS先行研究所扩编、主攻浸没式冷却与下一代冷媒。",
+     "text_en": "On Dec 1 LG signed an AI data-center liquid-cooling MOU with GS Neotek (LG supplies chillers/CDUs and controls, GS Neotek handles installation); the same day LG expanded its HS advanced research unit under the CTO to focus on immersion cooling and next-generation refrigerants."
+    }
+   ]
+  },
+  {
+   "id": "evt-samsung-flaktgroup-4mw-cdu",
+   "title": "三星FläktGroup 4MW CDU明年量产、瞄准英伟达Vera Rubin",
+   "title_en": "Samsung FläktGroup 4MW CDU to mass-produce next year, targeting Nvidia Vera Rubin",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "FläktGroup在研4MW CDU目标明年量产、瞄准英伟达Vera Rubin，较10月量产的2.5MW提升60%；三星12-01起将家电与空调业务分拆为两个团队。",
+     "text_en": "FläktGroup is developing a 4MW CDU for mass production next year targeting Nvidia Vera Rubin, up 60% from the 2.5MW unit mass-produced in October; Samsung split its home-appliance and air-conditioning businesses into two teams from Dec 1."
+    }
+   ]
+  },
+  {
+   "id": "evt-fiberglass-copperfoil-hike-dec-2026",
+   "title": "玻纤布12月再涨、铜箔年内第三涨",
+   "title_en": "Electronic fabric prices rise again in December; copper foil up for the third time this year",
+   "status": "已生效",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "7628厚布12月每米涨1~1.5元（预计升至约16元/米），2116/1080薄布每米涨2.5~3元，缺货潮或延至2028年才逐步缓解；三井金属11月发价函，12月出货起超薄铜箔+30%、其他厚度+15%，为年内第三次涨价。",
+     "text_en": "December electronic-fabric prices rose again: 7628 thick fabric +1-1.5 yuan/m (expected to reach ~16 yuan/m) and 2116/1080 thin fabric +2.5-3 yuan/m, with the shortage expected to ease only gradually toward 2028; Mitsui Kinzoku raised prices in November, with ultra-thin copper foil +30% and other gauges +15% from December shipments, its third increase this year."
     }
    ]
   }
