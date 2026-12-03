@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 6% in a week (SHFE main contract: 87,950 on Nov 25 to 93,470 CNY/t on Dec 2), while the spot premium is 2,900 CNY/t, down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-03"
+      "sub": "Futures rose about 6% in a week (SHFE main contract: 87,950 on Nov 25 to 93,470 CNY/t on Dec 2), while the spot premium is 2,900 CNY/t, down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-04"
     },
     {
       "light": "y",
       "title": "Copper · 2027",
       "big": "Wide range at high levels",
-      "sub": "Institutional 2027 average forecasts span 11,750–15,400 USD/t and the gap has widened (Goldman Sachs 15,400 vs J.P. Morgan 11,750); spot at 11,790.50 USD/t sits near the bottom of the range. Refined output is in small surplus while the mine side stays tight — not a trending decline. Weekly review · 2026-11-27"
+      "sub": "Institutional 2027 average forecasts span 11,750–15,400 USD/t and the gap has widened (Goldman Sachs 15,400 vs J.P. Morgan 11,750); spot at 12,378.50 USD/t (Dec 2, day session) is back above the bottom of the range. Refined output is in small surplus while the mine side stays tight — not a trending decline. Weekly review · 2026-12-04"
     },
     {
       "light": "g",
       "title": "Refrigerants · Policy",
       "big": "2027 supply rigidity unchanged",
-      "sub": "China's 2027 HFC quota total matches 2026 (production quota 1.853bn tCO2e); the first cut lands in 2029. New R22 multi-split units are banned from production from 2027-01-01, so sellers keep pricing power. Weekly review · 2026-11-27"
+      "sub": "China's 2027 HFC quota total matches 2026 (production quota 1.853bn tCO2e); the first cut lands in 2029. New R22 multi-split units are banned from production from 2027-01-01, so sellers keep pricing power. Weekly review · 2026-12-04"
     },
     {
       "light": "r",
       "title": "Refrigerants · Prices",
       "big": "Contract prices at record highs",
-      "sub": "2026 contract prices rose quarter by quarter — Q3 R32 about 66,600 CNY/t and R134a about 68,400 CNY/t; Q4 reference prices unchanged (R32 65,600, R410A 60,500 CNY/t). Spot R32 was quoted at 65,500 CNY/t on Nov 25, with mainstream spot around 65,000 CNY/t at a ten-year high; 2027 is likely flat to slightly higher. Weekly review · 2026-11-27"
+      "sub": "2026 contract prices rose quarter by quarter — Q3 R32 about 66,600 CNY/t and R134a about 68,400 CNY/t; Q4 reference prices unchanged (R32 65,600, R410A 60,500 CNY/t). Spot R32 mainstream was 65,500 CNY/t on Dec 2 (Fluonline, 3/3 quotes), with mainstream spot around 65,000 CNY/t at a ten-year high; 2027 is likely flat to slightly higher. Weekly review · 2026-12-04"
     }
   ],
   "copper": {
@@ -31,7 +31,7 @@
       {
         "d": "Spot",
         "head": "SHFE spot premium 2,900 CNY/t · Yangshan premium $405/t",
-        "body": "SHFE inventory 30,846 t (2026-11-25)."
+        "body": "SHFE inventory 35,477 t (week of Nov 27; SMM/Reuters Dec 2)."
       },
       {
         "d": "Basis",
@@ -154,9 +154,9 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-01)",
-    "now_body": "LME 3M $12,310/t (Dec 1), already in the downside band; SHFE main contract 93,470 CNY/t, spot premium 2,900 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
-    "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-11-27. Not trading advice."
+    "now_head": "Where we are now (2026-12-02)",
+    "now_body": "LME 3M $12,378.50/t (Dec 2, day-session value, Reuters), already in the downside band; SHFE main contract 93,470 CNY/t, spot premium 2,900 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-04. Not trading advice."
   },
   "refrigerant": {
     "grades": [
@@ -219,8 +219,8 @@
       },
       {
         "d": "Latest spot",
-        "head": "R32 East China 63,500–64,500 CNY/t · R410A 57,000–59,500 CNY/t",
-        "body": "East China spot, verified 2026-11-20. (Longzhong / Mysteel)"
+        "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,000–56,000 CNY/t",
+        "body": "East China spot, verified 2026-11-25. (OilChem)"
       },
       {
         "d": "Outlook",
@@ -231,13 +231,13 @@
     "supply_signals": [
       {
         "d": "Supply",
-        "head": "R125 operating rate ~40% (11-13) · R32 operating rate 43% (11-05, -5pp MoM)",
-        "body": "Longzhong weekly/morning reports (via openthermalai)."
+        "head": "R32 operating rate 40.0% · R134a operating rate 51.0% · R22 operating rate 66.0% (Nov 13–19)",
+        "body": "ChemPriceHub refrigerant weekly (Nov 13–19 week, published Nov 19)."
       },
       {
         "d": "Output",
-        "head": "R32 weekly output 0.367 kt (11-05, -0.044 kt MoM)",
-        "body": "Nov home AC production plan 12.23M units (11-12, +18.97% MoM). Longzhong weekly review."
+        "head": "R32 weekly output 3.4 kt · R134a weekly output 3.5 kt · R22 weekly output 15.2 kt (Nov 13–19)",
+        "body": "Nov home AC production plan 12.23M units (+18.97% MoM). ChemPriceHub weekly (Nov 13–19 week)."
       }
     ],
     "src": "Sources: contract prices are tax-inclusive major-maker contract averages from public market compilations (research report, 2026-11-20); dealer spot usually runs 2,000–4,000 CNY/t higher. Verify against Sci99 / Baiinfo or supplier quotes before decisions; price sources are paid databases with no public links."
@@ -291,7 +291,7 @@
         "body": "China's first quota cut meets the US step-down to 30% of baseline; quota front-running is possible into 2029 and structural high prices persist."
       }
     ],
-    "src": "Sources: MEE 2027 HFC quota plan (2026-10-15), US EPA AIM Act notices, EU F-gas regulation (compiled in the research report; weekly review · 2026-11-27). These dates also feed Section 6 anchors and the calendar subscription.",
+    "src": "Sources: MEE 2027 HFC quota plan (2026-10-15), US EPA AIM Act notices, EU F-gas regulation (compiled in the research report; weekly review · 2026-12-04). These dates also feed Section 6 anchors and the calendar subscription.",
     "links": [
       {
         "label": "MEE · 2027 HFC quota plan (PDF, Chinese)",
