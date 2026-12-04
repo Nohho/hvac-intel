@@ -358,6 +358,11 @@
      "date": "2026-12-02",
      "change": "TrendForce 11-30通稿：1Q27合约价继续上涨，AI缺口已从GPU主板高容MLCC扩大至CPU周边电源电路及交换机/加速卡/光模块用通信级MLCC，预计持续至2027上半年；日韩大厂2027年几乎无新增产能。",
      "text_en": "TrendForce Nov 30 brief: 1Q27 contract prices to rise further; AI-related shortage has spread from GPU-board high-capacitance MLCC to CPU power circuits and communications-grade MLCC for switches/accelerator cards/optical modules, expected to last through 1H 2027; Japanese and Korean makers have almost no new capacity in 2027."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "三星电机拒绝苹果MLCC降价要求（12-02报道）；MLCC交期约40周（常规12周的三倍多）；TrendForce：消费级MLCC Q4 +25–30%、AI服务器用+10–20%，2027Q1合约价继续上涨。",
+     "text_en": "Samsung Electro-Mechanics rejected Apple's request for MLCC price cuts (reported Dec 2); MLCC lead times are about 40 weeks, more than triple the usual 12 weeks; TrendForce: consumer MLCC +25-30% in Q4 and AI-server MLCC +10-20%, with 1Q27 contract prices rising further."
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -632,6 +637,11 @@
      "date": "2026-12-03",
      "change": "LME三个月铜12-03收12,320美元/吨（+0.3%），盘中最高12,567美元，连续第三日上涨；沪铜主力2701日盘收94,690元/吨（+1.81%）；LME铜库存347,525吨（较12-01减少4,750吨）；洋山溢价405美元/吨持平；全国铜社会库存降至历史新低。",
      "text_en": "LME 3-month copper closed Dec 3 at $12,320/t (+0.3%), intraday high $12,567, a third straight daily gain; SHFE copper main contract closed at 94,690 yuan/t (+1.81%); LME copper stocks 347,525 t (down 4,750 t from Dec 1); Yangshan premium $405/t, flat; China nationwide copper social inventory fell to a record low."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "LME三个月铜12-04收12,342.50美元/吨（-0.7%），盘中最低12,015美元（-3.3%，11-27以来最低），四连涨终结；沪铜主力2701日盘收91,540元/吨（-2.73%）；上期所铜周库存30,003吨（周-15.4%）；全国铜社会库存约5万吨、仍处SMM有记录以来最低；上海现货升水12-04午盘回落至约2,200元/吨。",
+     "text_en": "LME three-month copper closed Dec 4 at $12,342.50/t (-0.7%), with an intraday low of $12,015 (-3.3%, lowest since Nov 27), ending a four-session rally; SHFE copper 2701 day session closed at 91,540 yuan/t (-2.73%); SHFE weekly copper stocks were 30,003 t (-15.4% WoW); China's copper social inventory was about 50,000 t, still the lowest in SMM's series; Shanghai spot premiums eased to about 2,200 yuan/t by midday Dec 4."
     }
    ],
    "title": "铜价历史高位",
@@ -923,6 +933,11 @@
      "date": "2026-12-02",
      "change": "NAND现货512Gb TLC晶圆截至11-30报12.659美元（周-8.18%，六周累计-31.9%）；DDR4现货42.06美元（-2.66%）；DRAM合约Q4预计+10–15%、1Q27 +3–8%（TrendForce 12-02）。",
      "text_en": "NAND spot 512Gb TLC wafers $12.659 as of Nov 30 (weekly -8.18%, six-week cumulative -31.9%); DDR4 spot $42.06 (-2.66%); DRAM contract prices expected +10-15% in Q4 and +3-8% in 1Q27 (TrendForce Dec 2)."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "美光CEO 12-01在UBS会议称DRAM短缺持续至2028年，2027年供应已售出逾75%，26份供应协议、320亿美元定金/承诺；NAND合约1Q27预计-0~5%（首次转跌）；SK海力士子公司Solidigm放弃约450亿美元纽约NAND工厂计划，期权12-03终止。",
+     "text_en": "Micron's CEO said Dec 1 at UBS that the DRAM shortage will last into 2028, with over 75% of 2027 supply already sold under 26 supply agreements worth $32B in deposits/commitments; NAND contract prices are expected to fall 0-5% in 1Q27, the first decline; SK hynix subsidiary Solidigm abandoned its roughly $45B New York NAND fab plan, terminating the option Dec 3."
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1227,6 +1242,11 @@
      "date": "2026-11-23",
      "change": "玻纤薄布 11 月再涨：1080 薄布 20.8 元/米（环比 +13~14%）、年初至今 +316%，2116 薄布 20.2 元/米（环比 +13~14%）、年初至今 +312%；花旗研判 2027 年供应仍紧。",
      "text_en": "Glass-fiber cloth rose again in November: 1080 cloth at 20.8 yuan/m (+13~14% MoM, +316% YTD), 2116 cloth at 20.2 yuan/m (+13~14% MoM, +312% YTD); Citi expects supply to stay tight in 2027."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "SEMI 12-03首次供应链调查：100%的PCB采购方反馈板子交期较上季拉长，89%的被动/频率器件供应商交期拉长、无一家缩短；华正新材H2/H3级CCL交期由2025年初9天拉至33天。",
+     "text_en": "SEMI's first supply-chain survey, Dec 3: 100% of PCB buyers reported longer board lead times than the prior quarter, and 89% of passive/frequency suppliers reported longer lead times, none shorter; Huazheng New Material's H2/H3-grade CCL lead time lengthened from 9 days in early 2025 to 33 days."
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -2262,6 +2282,11 @@
      "date": "2026-11-12",
      "change": "联想全球首发两款第六代 AMD EPYC 问天服务器 WR6215 G6 与 WR5225 G6，第六代问天海神液冷散热极限提升 50% 以上，三款新品兼容风冷并提供温水液冷可选方案。",
      "text_en": "Lenovo globally launched two sixth-generation AMD EPYC ThinkSystem servers, WR6215 G6 and WR5225 G6; sixth-generation Neptune liquid cooling raises the heat-dissipation limit by over 50%, and all three new models support air cooling with warm-water liquid cooling as an option."
+    },
+    {
+     "date": "2026-12-02",
+     "change": "联想12-02在英伟达GTC展示第六代Neptune液冷：8-GPU AI服务器（ThinkSystem SR780a V3，GPU总计8kW）+4个服务节点经行间CDU冷却；AI服务器在手订单逾800亿美元。",
+     "text_en": "Lenovo showcased sixth-generation Neptune liquid cooling at Nvidia GTC on Dec 2: an 8-GPU AI server (ThinkSystem SR780a V3, 8 kW of GPUs) plus four service nodes cooled via an in-row CDU; AI server backlog exceeds $80B."
     }
    ]
   },
@@ -4727,6 +4752,11 @@
      "date": "2026-11-30",
      "change": "英伟达 11-26 通知戴尔、超微暂停向马来西亚、新加坡、泰国、印尼发运 AI 服务器，已下单客户暂收不到货、恢复时间未定（外媒 11-26/27 报道）",
      "text_en": "Nvidia told Dell and Supermicro on Nov 26 to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia; ordered customers temporarily cannot receive goods, with no resumption date given"
+    },
+    {
+     "date": "2026-12-04",
+     "change": "12-01 FAQ明确在途出货须12-21前完成，90天过渡期仅适用于既有远程算力数据中心；台湾组装厂Compal、华硕已暂停向东南亚交付英伟达AI服务器，英伟达已要求暂时停止向东南亚发运AI服务器待审批。",
+     "text_en": "Dec 1 FAQ clarified in-transit shipments must complete by Dec 21, and the 90-day grace period applies only to pre-existing remote-compute data centers; Taiwanese assemblers Compal and AsusTek have halted Nvidia AI server deliveries to Southeast Asia, and Nvidia has asked for a temporary halt to AI server shipments to the region pending approval."
     }
    ],
    "title": "美国 BIS 新规：管制先进芯片远程算力接入（11-19 生效）",
@@ -4963,6 +4993,11 @@
      "date": "2026-12-03",
      "change": "司法部已就可能违反出口管制发出传票；证券集体诉讼（Kistenmacher v. NVIDIA）首席原告截止2027-01-08。",
      "text_en": "The Justice Department has issued subpoenas over possible export-control violations; the lead-plaintiff deadline for the securities class action (Kistenmacher v. NVIDIA) is Jan 8, 2027."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "Semafor 12-04称英伟达预计错过FY2027 Q3 10-Q法定截止（17:30 ET）；须12-07前提交NT 10-Q、12-09前提交10-Q方可视为按时；NVDA 12-04收138.81美元（-7.81%，年内第三差单日）。",
+     "text_en": "Semafor reported Dec 4 that Nvidia was expected to miss the statutory deadline (5:30 p.m. ET) for its fiscal Q3 FY2027 10-Q; an NT 10-Q is due by Dec 7 and the 10-Q by Dec 9 to remain timely; NVDA closed Dec 4 at $138.81 (-7.81%, third-worst session of 2026)."
     }
    ]
   },
@@ -5284,6 +5319,11 @@
      "date": "2026-12-03",
      "change": "12-03参议院银行委员会公开听证（3小时以上）：黄仁勋首次在宣誓下承认“确实相信装有英伟达芯片的电脑正被走私进中国”，与此前“无任何走私证据”表态反转，归咎于供应链“泄漏”；两党议员称不排除传唤整个董事会，参议院正考虑对董事会展开调查；NVDA收150.49美元（-0.81%）；10-Q法定截止12-04，截至发稿仍未提交。",
      "text_en": "Dec 3 Senate Banking Committee public hearing (3+ hours): Huang admitted under oath for the first time that he \"does believe computers with Nvidia chips are being smuggled into China\", reversing his earlier \"no evidence of smuggling\" stance and blaming supply-chain \"leakage\"; senators from both parties said subpoenaing the full board was not ruled out and the Senate is considering an investigation of the board; NVDA closed at $150.49 (-0.81%); 10-Q statutory deadline is Dec 4 and no filing had been verified as of publication."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "参议院12-03授权：若商务部长Lutnick缺席12-17听证会将发出传票；传唤整个董事会的提议仅停留在提议阶段、未投票；10-Q错过12-04法定截止（见evt-nvidia-sec-accounting-probe）。",
+     "text_en": "On Dec 3 the Senate authorized a subpoena for Commerce Secretary Lutnick if he skips the Dec 17 hearing; the proposal to subpoena the entire board remains only a proposal and was not voted; the 10-Q missed its Dec 4 statutory deadline (see evt-nvidia-sec-accounting-probe)."
     }
    ]
   },
@@ -5469,6 +5509,11 @@
      "date": "2026-12-01",
      "change": "申菱12-01公告拟投建\"新一代液冷算力基础设施智造基地项目\"，总投资不少于20亿元。",
      "text_en": "Shenling announced on Dec 1 a plan to build a new-generation liquid-cooling computing infrastructure manufacturing base, with total investment of at least RMB 2 billion."
+    },
+    {
+     "date": "2026-12-02",
+     "change": "12-02披露：拟与顺德陈村签约投建新一代液冷算力基础设施智造基地，占地约260.97亩，交付后24个月内开工、72个月内竣工，3年税收承诺不少于3.1335亿元。",
+     "text_en": "Disclosed Dec 2: plans to sign with Chencun, Shunde to build a next-generation liquid-cooling computing infrastructure manufacturing base on about 260.97 mu, starting within 24 months of land delivery and completing within 72 months, with a three-year tax commitment of at least 313.35 million yuan."
     }
    ]
   },
@@ -5682,6 +5727,76 @@
      "date": "2026-12-02",
      "change": "7628厚布12月每米涨1~1.5元（预计升至约16元/米），2116/1080薄布每米涨2.5~3元，缺货潮或延至2028年才逐步缓解；三井金属11月发价函，12月出货起超薄铜箔+30%、其他厚度+15%，为年内第三次涨价。",
      "text_en": "December electronic-fabric prices rose again: 7628 thick fabric +1-1.5 yuan/m (expected to reach ~16 yuan/m) and 2116/1080 thin fabric +2.5-3 yuan/m, with the shortage expected to ease only gradually toward 2028; Mitsui Kinzoku raised prices in November, with ultra-thin copper foil +30% and other gauges +15% from December shipments, its third increase this year."
+    },
+    {
+     "date": "2026-12-03",
+     "change": "电子级玻纤布12月价格环比+7–13%、连续第12个月上涨，7628厚布约14.6元/米（同比约+220%）；花旗预计薄布CCL再涨逾10%。",
+     "text_en": "Electronic-grade glass fabric prices rose 7-13% MoM in December, the 12th consecutive monthly increase, with 7628 thick fabric at about 14.6 yuan/m (about +220% YoY); Citi expects thin-fabric CCL prices to rise more than 10%."
+    }
+   ]
+  },
+  {
+   "id": "evt-vertiv-dow-patriot-si-factory",
+   "title": "Vertiv为美国战争部Patriot SI Factory提供供电与液冷",
+   "title_en": "Vertiv supplies power and cooling for the U.S. Department of War's Patriot SI Factory",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-01",
+     "change": "Vertiv为美国战争部Patriot SI Factory提供供电与液冷（Hammerspace主导，部署于DEVCOM陆军研究实验室，160块英伟达Hopper + 48块RTX PRO 6000 GPU），12-01宣布。",
+     "text_en": "Vertiv supplies power and cooling for the U.S. Department of War's Patriot SI Factory (led by Hammerspace, deployed at the DEVCOM Army Research Lab, with 160 Nvidia Hopper and 48 RTX PRO 6000 GPUs), announced Dec 1."
+    }
+   ]
+  },
+  {
+   "id": "evt-google-georgia-dc-17bn",
+   "title": "谷歌佐治亚州170亿美元数据中心园区",
+   "title_en": "Google's $17B data center campus in Georgia",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "谷歌12-02宣布佐治亚州哥伦比亚县170亿美元数据中心园区，谷歌承担全部相关能源成本。",
+     "text_en": "Google announced Dec 2 a $17B data center campus in Columbia County, Georgia, with Google paying all associated energy costs."
+    }
+   ]
+  },
+  {
+   "id": "evt-panasonic-public-bank-6000-ac",
+   "title": "松下为马来西亚Public Bank 264家分行更换6,000余台空调",
+   "title_en": "Panasonic to replace 6,000+ air conditioners at Public Bank's 264 Malaysian branches",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "松下马来西亚与Public Bank签MOU，为264家分行更换6,000余台R32变频空调，2027-01起 rollout、2029-12完成。",
+     "text_en": "Panasonic Malaysia signed an MOU with Public Bank to replace more than 6,000 R32 inverter air conditioners across 264 branches, with rollout from January 2027 and completion by December 2029."
+    }
+   ]
+  },
+  {
+   "id": "evt-infineon-ai-power-shortage-2027",
+   "title": "英飞凌：AI数据中心功率半导体紧张延续至2027年",
+   "title_en": "Infineon: AI data-center power-chip shortage to persist into 2027",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "英飞凌CEO 12-02在东京OktoberTech称AI数据中心功率半导体供应紧张将延续至2027年；FY2026 AI数据中心电源收入逾倍增至17亿欧元，FY2027数据中心电源总收入预计约40亿欧元，多年期供货/产能预留协议超100亿欧元。",
+     "text_en": "Infineon CEO said Dec 2 at OktoberTech Tokyo that power-semiconductor supply constraints for AI data centers will persist into 2027; FY2026 AI data-center power revenue more than doubled to 1.7B euros, total data-center power revenue is expected at about 4B euros in FY2027, and long-term supply/capacity-reservation agreements exceed 10B euros."
+    }
+   ]
+  },
+  {
+   "id": "evt-trendforce-ai-server-growth-cut",
+   "title": "TrendForce下调AI服务器出货增速预期（2027年36%→30%）",
+   "title_en": "TrendForce cuts AI server shipment growth forecast (2027: 36% to ~30%)",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "change": "TrendForce 12-04下调AI服务器出货增速：2027年由36%下调至约30%、2028年约10%，主因BIS新规、州级数据中心监管风险与CSP资本开支降温；前九大CSP 2027年资本开支仍约1.46万亿美元（+55%）。",
+     "text_en": "TrendForce cut its AI server shipment growth forecast Dec 4: 2027 growth from 36% to about 30% and 2028 to about 10%, citing the new BIS rules, state-level data-center regulation risk and cooling CSP capex; the top-nine CSPs' 2027 capex is still about $1.46T (+55%)."
     }
    ]
   }
