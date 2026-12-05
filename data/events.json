@@ -4115,6 +4115,11 @@
      "date": "2026-11-26",
      "change": "韩媒称三星拟收购美国 Modin Manufacturing（据悉正在推进，未获官方确认），此前已完成 15 亿欧元收购 FlaktGroup；计划向光州工厂投资 2400 亿韩元建 HVAC 产线。",
      "text_en": "Korean media reported Samsung plans to acquire US-based Modin Manufacturing (reportedly in progress, unconfirmed by officials), after completing the EUR 1.5 billion FlaktGroup acquisition; Samsung plans a KRW 240 billion HVAC line investment at its Gwangju plant."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "彭博12-04称三星正就约150亿美元全现金收购Modexus Solutions（原Modine Manufacturing，上月更名并剥离汽车业务）进行最后谈判，最早下周宣布、尚未最终决定，谈判仍可能破裂；若成行将是韩国企业史上最大海外收购；Modexus 12-04盘后一度+65%。",
+     "text_en": "Bloomberg reported Dec 4 that Samsung is in final talks to acquire Modexus Solutions (formerly Modine Manufacturing, renamed last month after spinning off its automotive business) for about $15B in cash, with an announcement possible as early as next week; no final decision has been made and the talks could still fall apart; if completed it would be the largest overseas acquisition ever by a South Korean company; Modexus surged about 65% at one point in after-hours trading on Dec 4."
     }
    ],
    "title": "三星洽购美国数据中心制冷商 Modine（彭博爆料，在谈未证实）",
@@ -4998,6 +5003,11 @@
      "date": "2026-12-04",
      "change": "Semafor 12-04称英伟达预计错过FY2027 Q3 10-Q法定截止（17:30 ET）；须12-07前提交NT 10-Q、12-09前提交10-Q方可视为按时；NVDA 12-04收138.81美元（-7.81%，年内第三差单日）。",
      "text_en": "Semafor reported Dec 4 that Nvidia was expected to miss the statutory deadline (5:30 p.m. ET) for its fiscal Q3 FY2027 10-Q; an NT 10-Q is due by Dec 7 and the 10-Q by Dec 9 to remain timely; NVDA closed Dec 4 at $138.81 (-7.81%, third-worst session of 2026)."
+    },
+    {
+     "date": "2026-12-04",
+     "change": "英伟达12-04盘后提交NT 10-Q，确认错过法定截止，承认财务报告内部控制存在重大缺陷（董事会11-08启动调查：高管未按利益冲突政策申报关系）；10-Q须12-09前提交方视为按时。",
+     "text_en": "Nvidia filed an NT 10-Q after the close on Dec 4, confirming it missed the statutory deadline and disclosing material weaknesses in internal control over financial reporting (board investigation launched Nov 8: executives failed to report relationships as required by the conflict-of-interest policy); the 10-Q must be filed by Dec 9 to remain timely."
     }
    ]
   },
@@ -5797,6 +5807,32 @@
      "date": "2026-12-04",
      "change": "TrendForce 12-04下调AI服务器出货增速：2027年由36%下调至约30%、2028年约10%，主因BIS新规、州级数据中心监管风险与CSP资本开支降温；前九大CSP 2027年资本开支仍约1.46万亿美元（+55%）。",
      "text_en": "TrendForce cut its AI server shipment growth forecast Dec 4: 2027 growth from 36% to about 30% and 2028 to about 10%, citing the new BIS rules, state-level data-center regulation risk and cooling CSP capex; the top-nine CSPs' 2027 capex is still about $1.46T (+55%)."
+    }
+   ]
+  },
+  {
+   "id": "evt-vertiv-purgerite-close",
+   "title": "Vertiv完成约10亿美元收购PurgeRite（液冷流体管理服务）",
+   "title_en": "Vertiv completes ~$1.0B acquisition of PurgeRite (liquid-cooling fluid management services)",
+   "status": "已落地",
+   "timeline": [
+    {
+     "date": "2026-12-04",
+     "change": "Vertiv 12-04宣布完成收购PurgeRite（11-03宣布意向），约10亿美元现金+最高2.5亿美元2026年业绩或有对价；PurgeRite提供数据中心机械冲洗、排气与过滤服务，总部休斯顿，客户覆盖超大规模与Tier 1托管商。",
+     "text_en": "Vertiv announced Dec 4 it completed the acquisition of PurgeRite (intent announced Nov 3) for about $1.0B in cash plus up to $250M in contingent consideration tied to 2026 performance; PurgeRite provides mechanical flushing, purging and filtration services for data centers, is headquartered in Houston and serves hyperscalers and Tier 1 colocation providers."
+    }
+   ]
+  },
+  {
+   "id": "evt-trane-stellar-energy-digital",
+   "title": "特灵收购Stellar Energy Digital业务（数据中心液冷到芯片）",
+   "title_en": "Trane to acquire Stellar Energy Digital business (data-center liquid-to-chip cooling)",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-02",
+     "change": "特灵12-02签约收购Stellar Energy Digital业务：液冷到芯片模块化冷却系统，含杰克逊维尔两处组装业务与约700名员工；交易价未披露。",
+     "text_en": "Trane signed a definitive agreement Dec 2 to acquire the Stellar Energy Digital business: liquid-to-chip modular cooling systems, including two assembly operations in Jacksonville, Florida and about 700 employees; price undisclosed."
     }
    ]
   }
