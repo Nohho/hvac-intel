@@ -1,0 +1,1071 @@
+{
+ "meta": {
+  "date": "2026-12-06",
+  "schema_version": "v0.6",
+  "source_briefing": "briefs/2026-12-06-hvac-cdu-morning-briefing.md",
+  "note": "Sunday briefing. Three top stories: Samsung is in final-stage talks to acquire Modexus for about $15 billion; Nvidia confirmed it missed the 10-Q statutory deadline and admitted a material weakness in internal controls; November nonfarm payrolls unexpectedly fell by 6,000 while a 25bp December rate hike remains nearly locked in. Event library: 2 timeline entries added (Samsung/Modexus, Nvidia NT 10-Q) + 2 new events created (Vertiv completed its PurgeRite acquisition, Trane acquired Stellar Energy Digital). Tier B batch 7: 1 of 11 subcategories with a hit (Fuses: BLS switchgear PPI up 13.5% year on year). Refrigerant spot: no new verified prices this issue, refrigerant_spot omitted per rule (Fuwuzaixian had no new quotes on Saturday Dec 5; East China ranges still the OilChem Nov 25 table)."
+ },
+ "daily_report": {
+  "title": "HVAC / Liquid-Cooling CDU Industry Intelligence Briefing (2026-12-06 · Sunday)",
+  "date": "2026-12-06",
+  "body_file": "briefs/2026-12-06-hvac-cdu-morning-briefing.md",
+  "headlines": [
+   "Samsung in final-stage talks to acquire Modexus for about $15 billion: Bloomberg reported Dec 4 it could be announced as early as next week, not yet final; if it closes it would be the largest overseas acquisition in Korean corporate history",
+   "Nvidia confirmed it missed the 10-Q statutory deadline and admitted a material weakness in internal controls: NT 10-Q filed after hours Dec 4, the 10-Q must be filed by Dec 9; NVDA closed Dec 4 at $138.81 (-7.81%)",
+   "November nonfarm payrolls unexpectedly fell by 6,000, a 25bp December rate hike still nearly locked in: CME FedWatch Dec 4 about 94.6%–96.9%; FOMC decision Dec 9"
+  ]
+ },
+ "hotspot_events": [
+  {
+   "id": "evt-20261206-01",
+   "title": "Samsung in Final-Stage Talks to Acquire Modexus for About $15 Billion",
+   "heat": 88,
+   "heat_reason": "Bloomberg reported Samsung is in final talks on an about-$15 billion all-cash acquisition of U.S. data-center cooling company Modexus; if it closes it would be the largest overseas acquisition in Korean corporate history, and combined with FläktGroup it would form a U.S.–Europe dual platform, directly reshaping the data-center cooling landscape",
+   "tags": [
+    "影响BOM",
+    "并购"
+   ],
+   "date": "2026-12-04",
+   "event_id": "evt-samsung-modine-talks",
+   "severity": "中",
+   "section": "头条事件",
+   "sources": [
+    {
+     "outlet": "Seoul Economic Daily",
+     "date": "2026-12-05",
+     "url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal",
+     "first_party": false
+    },
+    {
+     "outlet": "The Hindu BusinessLine",
+     "date": "2026-12-05",
+     "url": "https://www.thehindubusinessline.com/companies/samsung-nears-15-billion-deal-for-modexus-solutions/article71780018.ece",
+     "first_party": false
+    }
+   ],
+   "summary": "Bloomberg reported Dec 4 that Samsung is in final talks on an about-$15 billion all-cash acquisition of Modexus Solutions (formerly Modine Manufacturing, renamed last month after divesting its automotive business), with an announcement possible as early as next week but no final decision yet and talks still able to break down; Modexus jumped as much as 65% after hours on Dec 4 (regular session -3.66%); if it closes it would be the largest overseas acquisition in Korean corporate history, and combined with FläktGroup (€1.5 billion) it would form a U.S.–Europe dual platform, benchmarking against Daikin, LG and Vertiv.",
+   "numbers": [
+    "about $15 billion",
+    "as much as +65% after hours",
+    "€1.5 billion"
+   ],
+   "related_warnings": [
+    "warn-20261206-20"
+   ]
+  },
+  {
+   "id": "evt-20261206-02",
+   "title": "Nvidia Confirmed It Missed the 10-Q Statutory Deadline and Admitted a Material Weakness in Internal Controls",
+   "heat": 90,
+   "heat_reason": "Nvidia filed an NT 10-Q after hours confirming it missed the statutory deadline and admitting a material weakness in internal control over financial reporting; combined with Jensen Huang's first admission at a Senate hearing that chips are being smuggled, regulatory and reporting risk spills directly into AI compute and liquid-cooling demand expectations",
+   "tags": [
+    "影响BOM"
+   ],
+   "date": "2026-12-04",
+   "event_id": "evt-nvidia-sec-accounting-probe",
+   "severity": "中",
+   "section": "头条事件",
+   "sources": [
+    {
+     "outlet": "AInvest",
+     "date": "2026-12-05",
+     "url": "https://www.ainvest.com/news/nvidia-lost-280-billion-on-a-late-filing-the-delay-is-not-the-point-2612/",
+     "first_party": false
+    },
+    {
+     "outlet": "Associated Press",
+     "date": "2026-12-03",
+     "url": "https://www.barchart.com/story/news/9128423/takeaways-from-a-combative-senate-hearing-for-nvidia-ceo-jensen-huang",
+     "first_party": false
+    }
+   ],
+   "summary": "Nvidia filed an NT 10-Q after hours on Dec 4, confirming it missed the statutory deadline for its FY2027 Q3 10-Q and admitting a material weakness in internal control over financial reporting (the board launched an investigation on Nov 8: executives failed to disclose relationships under the conflict-of-interest policy); the 10-Q must be filed by Dec 9 to be deemed timely. NVDA closed Dec 4 at $138.81 (-7.81%, its third-worst single day of the year), wiping out about $281 billion in market value; on Dec 3 Jensen Huang testified for over three hours before the Senate Banking Committee, admitting for the first time that computers containing Nvidia chips are being smuggled into China; the Senate authorized a subpoena if Commerce Secretary Lutnick skips the Dec 17 hearing.",
+   "numbers": [
+    "-7.81%",
+    "$138.81",
+    "about $281 billion"
+   ],
+   "related_warnings": [
+    "warn-20261206-04"
+   ]
+  },
+  {
+   "id": "evt-20261206-03",
+   "title": "November Nonfarm Payrolls Unexpectedly Fell by 6,000; 25bp December Rate Hike Still Nearly Locked In",
+   "heat": 70,
+   "heat_reason": "November nonfarm payrolls unexpectedly turned negative, yet a 25bp December rate hike remains nearly locked in; with the FOMC decision due Dec 9, it directly shapes commodity and project-financing cost expectations",
+   "tags": [],
+   "date": "2026-12-04",
+   "event_id": "",
+   "severity": "中",
+   "section": "头条事件",
+   "sources": [
+    {
+     "outlet": "TheStreet",
+     "date": "2026-12-05",
+     "url": "https://www.thestreet.com/fed/december-fed-rate-hike-2027-forecast-november-jobs",
+     "first_party": false
+    },
+    {
+     "outlet": "CME Group",
+     "date": "2026-12-04",
+     "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html",
+     "first_party": true
+    }
+   ],
+   "summary": "U.S. November nonfarm payrolls fell by 6,000 (vs. +86,000 expected), with September–October combined revised down by 78,000; the unemployment rate moved from 4.1% to 4.0% (driven by labor-force contraction); CME FedWatch Dec 4: about 94.6%–96.9% probability of a 25bp December hike, about 67.8% probability of a further cumulative hike by January; FOMC meeting Dec 8–9, decision Dec 9.",
+   "numbers": [
+    "-6,000",
+    "94.6%–96.9%",
+    "67.8%"
+   ],
+   "related_warnings": [
+    "warn-20261206-05"
+   ]
+  }
+ ],
+ "industry_updates": [
+  {
+   "title": "Samsung in Final-Stage Talks to Acquire Modexus for About $15 Billion",
+   "detail": "Bloomberg reported Dec 4 that Samsung is in final talks on an about-$15 billion all-cash acquisition of U.S. data-center cooling company Modexus Solutions (formerly Modine Manufacturing, renamed last month after divesting its automotive business), with an announcement possible as early as next week but no final decision yet; if it closes it would be the largest overseas acquisition in Korean corporate history; Samsung previously completed the €1.5 billion acquisition of FläktGroup (Bloomberg Dec 4, via Seoul Economic Daily / The Hindu BusinessLine)",
+   "event_id": "evt-samsung-modine-talks",
+   "first_party": false,
+   "source": "Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/05/samsung-in-talks-for-15-billion-us-data-center-cooling-deal"
+  },
+  {
+   "title": "Trane Signed to Acquire Stellar Energy Digital Business",
+   "detail": "Signed Dec 2 to acquire the liquid-to-chip modular cooling systems business, including two assembly operations in Jacksonville and about 700 employees, strengthening its data-center thermal management footprint; deal price undisclosed (Trane SEC 8-K Dec 2, ACHR News Dec 3)",
+   "event_id": "evt-trane-stellar-energy-digital",
+   "first_party": false,
+   "source": "ACHR News",
+   "url": "https://www.achrnews.com/articles/topic/4965-news.jjj39qqq?%3Fpage=38&a=jjj47qqq&page=23"
+  },
+  {
+   "title": "Vertiv Completed Its About-$1 Billion Acquisition of PurgeRite",
+   "detail": "Announced Dec 4 the completed acquisition: liquid-cooling fluid management services (mechanical flushing, venting, filtration), headquartered in Houston, serving hyperscale and Tier 1 colocation customers; plus up to $250 million in 2026 performance-based contingent consideration (Vertiv website, Dec 4)",
+   "event_id": "evt-vertiv-purgerite-close",
+   "first_party": true,
+   "source": "Vertiv website",
+   "url": "https://www.vertiv.com/en-us/about/news-and-events/corporate-news/vertiv-completes-acquisition-of-purgerite-expanding-leadership-in-liquid-cooling-services/"
+  },
+  {
+   "title": "Gree / Midea / Haier Stepped Up Liquid-Cooling Investments in Concert (Nov 30 Backfill)",
+   "detail": "Gree Group and Guanghuan New Network set up a joint venture in Kunshan to move into liquid cooling and compute infrastructure; Midea is investing over CNY 1 billion in a liquid-cooling smart-manufacturing base in Shunde, planning 12 specialized production lines; Haier is building data-center thermal equipment manufacturing in Rayong, Thailand; CICC forecasts the global intelligent-computing-center liquid-cooling market at CNY 114.7 billion in 2026, up 273% year on year (Pedaily, Nov 30)",
+   "event_id": "",
+   "first_party": false,
+   "source": "Pedaily",
+   "url": "https://news.pedaily.cn/202611/572369.shtml"
+  },
+  {
+   "title": "Power-Device Shortage Spread to Conventional Silicon, Lead Times Lengthened Across the Board",
+   "detail": "Future Electronics' November report (reported Dec 2–3): Infineon IGBT lead times 14–52 weeks, onsemi 15–52 weeks or more, low- and high-voltage MOSFETs 8–52 weeks, prices rising across the board; ST-related products 30–52 weeks or more, Infineon smart power switches 30–52 weeks; 8-inch wafer capacity -0.3% in 2025 and an expected -2.4% in 2026, Samsung plans to exit 8-inch foundry by end-2030; onsemi AI data-center Q3 revenue $180 million, nearly 3x year on year (Future Electronics November report / Asia Photonics Expo, Dec 3)",
+   "event_id": "evt-infineon-ai-power-shortage-2027",
+   "first_party": false,
+   "source": "Asia Photonics Expo",
+   "url": "https://www.asiaphotonicsexpo.com/media-centre/6314.html"
+  },
+  {
+   "title": "Tariff Policy Check: No New Final Decisions in the Window",
+   "detail": "USTR Section 301 proposed rates for 14 economies remain in comment (comments due 2027-01-05, hearing 2027-01-25, not in effect); the 15% refined-copper tariff still has no presidential proclamation as of Dec 4 (Commerce recommended 15% from 2027-01-01 and 30% in 2028; the president has not decided); the CBAM expansion to 417 downstream products remains a Dec 1 provisional political agreement, pending formal adoption by both institutions (USTR / skillings.net / Troutman, Dec 1–4)",
+   "event_id": "",
+   "first_party": false,
+   "source": "skillings.net",
+   "url": "https://www.skillings.net/copper-tariff/"
+  }
+ ],
+ "siphon_effects": [
+  {
+   "material": "Liquid Cooling & Thermal Management",
+   "event_id": "evt-samsung-flaktgroup-4mw-cdu",
+   "detail": "CDU power race escalated: Samsung's FläktGroup 4MW CDU enters mass production next year (2.5MW in mass production in October, +60%), LG plans to obtain 4MW certification this month and mass-produce next year; Carrier's 5MW CDU is rumored for year-end launch (not officially confirmed); data-center HVAC top-five market shares: Vertiv 18.1%, Schneider 16.3%, Johnson Controls 10.4%, Trane 8.9%, Carrier 4.9% (Seoul Economic Daily, Dec 2)",
+   "source": "Seoul Economic Daily",
+   "tags": [
+    "影响BOM"
+   ]
+  },
+  {
+   "material": "Passive Components & Connectors",
+   "event_id": "evt-samsung-mlcc-apple-refusal",
+   "detail": "MLCC: cloud vendors are bypassing system makers to order directly from component suppliers to lock in 2027 supply; Samsung Electro-Mechanics' exclusive AI-server MLCC supply contracts for September–October totaled about KRW 2.2371 trillion; TrendForce Nov 30: lead times about 40 weeks (about 35 weeks a month ago), high-end shortages lasting into H1 2027, 1Q27 contract prices rising further, with the gap now spreading to CPU-power and communications-grade MLCC; consumer ODM orders down 20–25% quarter on quarter in Q4 (TrendForce Nov 30, Money Today Dec 2)",
+   "source": "TrendForce",
+   "tags": [
+    "影响BOM"
+   ]
+  },
+  {
+   "material": "Chips & Semiconductors",
+   "event_id": "evt-infineon-ai-power-shortage-2027",
+   "detail": "Power semiconductors: Infineon IGBT lead times 14–52 weeks, onsemi 15–52 weeks or more, prices rising across the board; ST-related products 30–52 weeks or more; onsemi AI data-center Q3 revenue $180 million (nearly 3x year on year); Infineon expects FY2027 data-center power revenue of about €4 billion (Future Electronics / Asia Photonics Expo, Dec 3)",
+   "source": "Future Electronics",
+   "tags": [
+    "影响BOM"
+   ]
+  },
+  {
+   "material": "Liquid Cooling & Thermal Management",
+   "event_id": "evt-vertiv-purgerite-close",
+   "detail": "Vertiv completed the PurgeRite acquisition and Trane acquired Stellar Energy Digital, as liquid-cooling M&A extends from hardware into 'hardware + fluid services' (see Section 1, items 2–3)",
+   "source": "Vertiv website",
+   "tags": [
+    "影响BOM"
+   ]
+  },
+  {
+   "material": "Memory",
+   "event_id": "",
+   "detail": "Server-component lead times (TrendForce Nov 30): DRAM 18 weeks (balanced: 8 weeks), HDD 50 weeks, ABF substrates 48–56 weeks (balanced: 12 weeks), CPU 25–30 weeks; DRAM, HDD, ABF substrates and MLCC all rated 'very tight', GPUs 'tightening' (TrendForce Nov 30)",
+   "source": "TrendForce",
+   "tags": [
+    "影响BOM"
+   ]
+  },
+  {
+   "material": "Liquid Cooling & Thermal Management",
+   "event_id": "evt-trendforce-ai-server-growth-cut",
+   "detail": "AI server shipment growth expectations cut (TrendForce Dec 4) — no new additions in the window; Google's $17 billion Georgia data-center campus already reported (Dec 2)",
+   "source": "TrendForce",
+   "tags": [
+    "影响BOM"
+   ]
+  }
+ ],
+ "cross_industry": [
+  {
+   "industry": "Power Grids & Data-Center Construction",
+   "event_id": "",
+   "detail": "Power grids and data-center construction are competing for the same factory capacity: medium-voltage switchgear lead times 52–80 weeks, large transformer bushings 130 weeks (the longest), commercial chillers 11–42 weeks, PLCs and drives 12–40 weeks; data-center and grid buildouts are drawing capacity from the same plants that make switchgear, control equipment and chillers (ASC Global MRO Market Report, December issue)",
+   "source": "ASC Global"
+  },
+  {
+   "industry": "Semiconductor Export Controls",
+   "event_id": "evt-bis-remote-access-chip-rule",
+   "detail": "BIS remote-access rule: no new licenses and no new Chinese countermeasures in the window; in-transit shipments must complete by Dec 21 (continuing)",
+   "source": "Covington"
+  },
+  {
+   "industry": "Steel",
+   "event_id": "evt-ssab-plate-hike-dec-2026",
+   "detail": "U.S. hot-rolled coil: no new prices in the window; Nucor's next announcement is next Monday, Dec 7; SMU hot-rolled average Dec 1 was $1,405/short ton, already reported (continuing)",
+   "source": "SMU"
+  },
+  {
+   "industry": "Rare Earths",
+   "event_id": "evt-rare-earth-q4-price",
+   "detail": "Rare earths: no new developments in the window; praseodymium-neodymium oxide CNY 737,000–739,000/t (SMM Dec 3 weekly review), continuing (SMM Dec 3)",
+   "source": "SMM"
+  },
+  {
+   "industry": "Aluminum",
+   "event_id": "",
+   "detail": "Aluminum: no new closes over the weekend; LME aluminum closed Dec 3 at $2,839/t, SHFE aluminum closed Dec 4 at CNY 20,975/t (-1.29%), continuing (Reuters / SMM, Dec 3–4)",
+   "source": "Reuters / SMM"
+  }
+ ],
+ "supplier_updates": [
+  {
+   "category": "Copper",
+   "company": "",
+   "detail": "No new closes over the weekend; continuing the Dec 4 picture: LME 3-month copper $12,342.50/t (-0.7%), intraday low $12,015 (-3.3%); SHFE 2701 contract CNY 91,540/t in daytime trading (-2.73%); LME copper inventories 343,825 t (Dec 4, down 3,700 t); SHFE copper weekly inventories 30,003 t (down 15.4% week on week); Yangshan premium $405/t (Dec 3, flat); Shanghai spot premium about CNY 2,200/t at midday on Dec 4 (Reuters / SMM, Dec 4)",
+   "event_id": "evt-copper-high",
+   "subcategories": [
+    "Copper & Silver"
+   ],
+   "tags": [
+    "影响BOM",
+    "原材料"
+   ],
+   "type": "价格"
+  },
+  {
+   "category": "Aluminum",
+   "company": "",
+   "detail": "No new closes over the weekend; LME aluminum closed Dec 3 at $2,839/t, SHFE aluminum closed Dec 4 at CNY 20,975/t (-1.29%); LME aluminum inventories 211,600 t (Dec 4, down 225 t); SHFE aluminum weekly inventories 81,527 t (down 25,793 t week on week) (SMM, Dec 4)",
+   "event_id": "",
+   "subcategories": [
+    "Aluminum Fin Stock"
+   ],
+   "tags": [
+    "影响BOM",
+    "原材料"
+   ],
+   "type": "价格"
+  },
+  {
+   "category": "Refrigerants",
+   "company": "",
+   "detail": "Fuwuzaixian had no new quotes on Dec 5 (Saturday); latest still Dec 4: R32 mainstream CNY 65,500/t (n=3/3, flat vs. Dec 3), R134a CNY 67,500/t (n=2, thin sample), R125 CNY 60,000/t (n=2, thin sample), R22 single-quote CNY 17,000/t excluded; electronic-grade hydrofluoric acid CNY 9,500/t (n=4); East China ranges still the OilChem Nov 25 table (R32 CNY 63,500–64,500/t, R410A CNY 55,000–56,000/t); ChemPriceHub has no new week, latest still Nov 13–19; Juhua / Dongyue / Sanmei / Yonghe had no new price-adjustment letters in the window (Fuwuzaixian Dec 4, ChemPriceHub, OilChem Nov 25)",
+   "event_id": "",
+   "subcategories": [
+    "Refrigerant"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "价格"
+  },
+  {
+   "category": "Low-voltage electricals",
+   "company": "",
+   "detail": "Jan 1, 2027 price-hike cluster: Eaton B-Line +4–9% by category (average) from 2027-01-03; Thermo Manufacturing Thermopan Signature and HVAC accessories +10% (2027-01-01); UEi selected test instruments +5% (2027-01-01); Rockwell plans another increase in December (scope undisclosed); Hubbell already pulled its 2027 increases forward to November; the proposed 15% refined-copper tariff remains undecided as of Dec 4 (ASC Global MRO Market Report, December issue)",
+   "event_id": "",
+   "subcategories": [
+    "Circuit Breakers",
+    "Contactors",
+    "Relay",
+    "Transformers (Large)",
+    "Transformers (Small)"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Complete units (North America)",
+   "company": "",
+   "detail": "Two more names on the North American HVAC December price-hike list: Mill-Rose +5–6% (effective Dec 1), Dayus Register & Grille +6% on average (effective Dec 14); others per the Dec 5 issue: Aspen +4–6%, Mars +5%, Nu-Calgon +3% on average, RectorSeal 0–6%, Seal-Tite +8% on average, Southwark +8% (all effective Dec 1); A.O. Smith water heaters +9.5% (Dec 7), ICP residential equipment up to +7.5% (Dec 14), Wilo pumps +7.5% (Dec 15) (ACHR News, Dec 2)",
+   "event_id": "",
+   "subcategories": [
+    "Uncategorized Branded HVAC & IR Equip"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Power Semiconductors",
+   "company": "",
+   "detail": "Future Electronics' November report (reported Dec 2–3): Infineon IGBT lead times 14–52 weeks, onsemi 15–52 weeks or more, low- and high-voltage MOSFETs 8–52 weeks, prices rising across the board; ST-related products 30–52 weeks or more; Infineon's CEO said AI data-center power-chip tightness extends into 2027; ST's fourth price round from 2027-01-01, magnitude undecided (Dec 4 market brief restating TrendForce's Nov 12 report, not a new letter) (Future Electronics / TrendForce, Dec 3)",
+   "event_id": "evt-infineon-ai-power-shortage-2027",
+   "subcategories": [
+    "IGBT Modules"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Passive Components",
+   "company": "",
+   "detail": "MLCC — see Section 3, item 2: cloud vendors are bypassing system makers to order directly from component suppliers to lock in 2027 supply; Samsung Electro-Mechanics' exclusive September–October supply contracts totaled about KRW 2.2371 trillion; lead times about 40 weeks, high-end shortages lasting into H1 2027, 1Q27 contract prices rising further; Yageo / Murata / Taiyo Yuden / Sinocera had no new price-hike letters in the window (continuing); tantalum and aluminum electrolytic lead times continuing (KEMET second round +20–30%, effective Nov 1; Panasonic polymer tantalum lead times 84 weeks) (TrendForce, Nov 30)",
+   "event_id": "evt-mlcc-price-hike",
+   "subcategories": [
+    "电容"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Memory",
+   "company": "",
+   "detail": "Server-component lead times (TrendForce Nov 30): DRAM 18 weeks (balanced: 8 weeks), HDD 50 weeks, ABF substrates 48–56 weeks (balanced: 12 weeks); DRAM, HDD, ABF substrates and MLCC all rated 'very tight'; Micron said the DRAM shortage lasts into 2028 (Dec 1 update) (TrendForce Nov 30, Micron Dec 1)",
+   "event_id": "",
+   "subcategories": [
+    "存储器"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "价格"
+  },
+  {
+   "category": "PCB/CCL",
+   "company": "",
+   "detail": "No new additions in the window; glass-fiber cloth prices up again in December, copper foil's third increase of the year — see the Dec 5 issue; Panasonic's Hukou plant still has no resumption news in the window (continuing); Unimicron / Shengyi / Kingboard had no new price adjustments in the window (SEMI Dec 3, China Securities Journal Dec 2)",
+   "event_id": "evt-fiberglass-copperfoil-hike-dec-2026",
+   "subcategories": [
+    "PCB Boards"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Rare Earths / NdFeB",
+   "company": "",
+   "detail": "No new developments in the window; praseodymium-neodymium oxide CNY 737,000–739,000/t (SMM Dec 3 weekly review), continuing; terbium / dysprosium oxides eased (SMM / Mysteel, Dec 3)",
+   "event_id": "evt-rare-earth-q4-price",
+   "subcategories": [
+    "Magnets"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "价格"
+  },
+  {
+   "category": "Steel Products",
+   "company": "",
+   "detail": "No new prices in the window; Nucor's next announcement is next Monday, Dec 7; SMU hot-rolled average Dec 1 was $1,405/short ton, already reported (continuing); SSAB plans to raise plate base prices by at least $60/t, for orders shipped from 2027-01-03 (SMU Nov 30 / Dec 1)",
+   "event_id": "evt-ssab-plate-hike-dec-2026",
+   "subcategories": [
+    "Hot Roll Steel, Coil & Sheet",
+    "Plate - Steel"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "涨价"
+  },
+  {
+   "category": "Tier B rotation",
+   "company": "",
+   "detail": "Batch 7 rotation: 1 of 11 subcategories with a hit — Fuses: BLS October PPI for the switchgear and switchboard industry +95.5% vs. the 2019 average, +13.5% year on year (that industry definition includes fuse manufacturers); power and distribution transformer PPI +99.8% over the same period; the other 10 checks showed no anomalies (Belts & Chains, Compression Molding Plastics, Fabricated Bus Bars, Iron Castings - Large - >100 Lbs, Oil Pumps, Resistors (Large), Structural, Bar And Profile, Uncategorized Electrical, Wire Form & Guards, Sheet Metal & Structural Parts) (U.S. Bureau of Labor Statistics October PPI, preliminary, compiled by DENCO Fuses)",
+   "event_id": "",
+   "subcategories": [
+    "Belts & Chains",
+    "Compression Molding Plastics",
+    "Fabricated Bus Bars",
+    "Fuses",
+    "Iron Castings - Large - >100 Lbs",
+    "Oil Pumps",
+    "Resistors (Large)",
+    "Structural, Bar And Profile",
+    "Uncategorized Electrical",
+    "Wire Form & Guards",
+    "钣金与结构件"
+   ],
+   "tags": [],
+   "type": "涨价"
+  },
+  {
+   "category": "Compressors",
+   "company": "",
+   "detail": "No new developments in the window; Danfoss MT22–MT160 discontinuation, last orders by 2026-12-30 (continuing, see Section 6, item 36)",
+   "event_id": "evt-danfoss-mt-eol-2026",
+   "subcategories": [
+    "Reciprocating Compressors"
+   ],
+   "tags": [
+    "影响BOM"
+   ],
+   "type": "公司动态"
+  },
+  {
+   "category": "Refrigerants / refrigeration oil",
+   "company": "",
+   "detail": "No new developments in the window; checks found no anomalies",
+   "event_id": "",
+   "subcategories": [
+    "Refrigerant Oil"
+   ],
+   "tags": [],
+   "type": "排查无异常"
+  },
+  {
+   "category": "Motors / Fans / Pumps and Heat Sinks",
+   "company": "",
+   "detail": "No new developments in the window; Wilo pumps +7.5% effective Dec 15 — see Section 5, item 5 above; no other anomalies found in checks",
+   "event_id": "",
+   "subcategories": [
+    "Small Motors: Fan Motors",
+    "Axial Fans",
+    "Water Pumps"
+   ],
+   "tags": [],
+   "type": "排查无异常"
+  },
+  {
+   "category": "Valves & Heat Exchangers",
+   "company": "",
+   "detail": "No new developments in the window; checks found no anomalies",
+   "event_id": "",
+   "subcategories": [
+    "Control Valves",
+    "Microchannel",
+    "Tube & Fin Coils",
+    "Shell & Tube"
+   ],
+   "tags": [],
+   "type": "排查无异常"
+  }
+ ],
+ "warnings": [
+  {
+   "id": "warn-20261206-01",
+   "title": "Copper's Four-Day Rally Ended, SHFE Copper Down 2.73% in a Single Day",
+   "urgency": "中",
+   "impact": "Copper / Silver",
+   "action": "A one-day pullback is not a trend reversal; lock prices in tranches for near-month volumes and lengthen the lock window; keep watching LME inventories and import arrival pace.",
+   "trigger": "Reuters Dec 4 closing report",
+   "deadline": "2026-12-04",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-02",
+   "title": "onsemi Power-Device Lead Times Over 50 Weeks, Allocation Only About 70%",
+   "urgency": "高",
+   "impact": "Chips & Semiconductors",
+   "action": "Check onsemi / ST / Infineon / TI part-number lead times and allocation, complete price-lock negotiations before Q1 2027, and start second-source and alternative qualification.",
+   "trigger": "Future Electronics November report, reported Dec 3, + Infineon CEO remarks Dec 2",
+   "deadline": "2026-12-02",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-03",
+   "title": "Memory Contract Prices Diverging, Micron Says Shortage Lasts Into 2028",
+   "urgency": "高",
+   "impact": "Memory",
+   "action": "Lock long-term server DRAM agreements as usual, hold off chasing consumer DRAM and NAND higher, negotiate quarterly, and check DDR4 / DDR5 alternative part numbers and inventory coverage.",
+   "trigger": "TrendForce Dec 2 spot-price update + Micron Dec 1 UBS conference + Solidigm Dec 3 option termination",
+   "deadline": "2026-12-02",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-04",
+   "title": "Nvidia Confirmed It Missed the 10-Q Deadline and Admitted a Material Weakness in Internal Controls",
+   "urgency": "中",
+   "impact": "Chips & Semiconductors / Liquid Cooling & Thermal Management",
+   "action": "Track whether the NT 10-Q on Dec 7 and the 10-Q on Dec 9 are filed on time, and the Dec 17 Lutnick hearing; keep CDU / liquid-cooling order scheduling buffered for diverging AI demand and do not adjust long-term capacity plans on a single day's moves.",
+   "trigger": "AInvest / SEC Dec 4 NT 10-Q + Associated Press Dec 3 hearing",
+   "deadline": "2026-12-09",
+   "related_events": [
+    "evt-20261206-02"
+   ]
+  },
+  {
+   "id": "warn-20261206-05",
+   "title": "25bp December Rate Hike Still Nearly Locked In, November Nonfarm Payrolls Unexpectedly Turned Negative",
+   "urgency": "中",
+   "impact": "Commodities & project financing",
+   "action": "Budget large purchases and project financing on a 25bp December hike, and watch the Dec 8–9 FOMC meeting and dot plot.",
+   "trigger": "U.S. Bureau of Labor Statistics Dec 4 payrolls report + CME FedWatch Dec 4 snapshot",
+   "deadline": "2026-12-09",
+   "related_events": [
+    "evt-20261206-03"
+   ]
+  },
+  {
+   "id": "warn-20261206-06",
+   "title": "Aluminum Prices Pulled Back, Inventories at Low Levels",
+   "urgency": "中",
+   "impact": "Aluminum",
+   "action": "Check inventory coverage and long-term agreements for aluminum used in fins / heat exchangers, and lock prices in tranches for near-month volumes.",
+   "trigger": "Reuters Dec 3 LME close + SMM Dec 4",
+   "deadline": "2026-12-04",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-07",
+   "title": "ST / NXP / Renesas Price Hikes From 2027-01-01 Confirmed",
+   "urgency": "中",
+   "impact": "Chips & Semiconductors",
+   "action": "Complete price-lock negotiations with all three suppliers and distributors before year-end, and check Q1 2027 part-number coverage and alternatives.",
+   "trigger": "TrendForce Nov 24 confirming ST's fourth price round + HTX Nov 15 lead-time data",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-08",
+   "title": "High-End MLCC Shortage Continues, Lead Times Stretched to About 40 Weeks",
+   "urgency": "高",
+   "impact": "Passive Components & Connectors",
+   "action": "Lock 2027 allocations for high-capacitance MLCC and check Murata's discontinuation list.",
+   "trigger": "TrendForce Nov 30 report + Money Today Dec 2",
+   "deadline": "2028-03-31",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-09",
+   "title": "Panasonic Fire Hits High-End CCL, Glass-Fiber Cloth Prices Up Again in December",
+   "urgency": "高",
+   "impact": "PCB / CCL",
+   "action": "Check in-transit MEGTRON part numbers and inventory coverage, ask Taiwanese CCL makers about alternative part numbers and start requalification; extend glass-fiber cloth and prepreg long-term coverage into H1 2027.",
+   "trigger": "SEMI Dec 3 supply-chain survey + China Securities Journal Dec 2 glass-fiber cloth price hike",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-10",
+   "title": "Transformer / Switchgear Lead Times Extremely Long, Grid Is the Top Bottleneck",
+   "urgency": "高",
+   "impact": "Transformers / Switchgear / Power Distribution Equipment",
+   "action": "Lock power-distribution equipment capacity for data-center and HVAC projects 12+ months ahead.",
+   "trigger": "UAnalyze Nov 27 transformer segment easing assessment",
+   "deadline": "2026-11-27",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-11",
+   "title": "Steel Plate, Insulation, Valves and Coatings December Price-Hike Wave",
+   "urgency": "中",
+   "impact": "Steel plate / structural parts, insulation, pipe / valves, coatings",
+   "action": "Check inventory coverage for structural steel / sheet metal, insulation and pipe / valve part numbers, and confirm December plate orders have been placed.",
+   "trigger": "Steel Market Update Nov 30 Nucor price adjustment + Dec 1 SMU survey",
+   "deadline": "2027-01-03",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-12",
+   "title": "JCI SAP Switch May Have Slipped to Early 2027",
+   "urgency": "低",
+   "impact": "JCI spare parts (Frick / Sabroe / York)",
+   "action": "Treat the switch as postponed for now; December spare parts can still be ordered through normal channels, but confirm in-transit order status and the new switch timetable with JCI; withdraw this warning if JCI officially confirms the postponement.",
+   "trigger": "KeepSupply Dec 1 update",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-13",
+   "title": "R32 / R410A Spot-Price Basis and R22 Phase-Out Milestones",
+   "urgency": "低",
+   "impact": "Refrigerants",
+   "action": "Use the Nov 25 ranges as the basis for spot inquiries and verify order by order; confirm replacement plans for R22-model spare parts early; schedule European heat-pump part numbers around the exemption window.",
+   "trigger": "Fuwuzaixian Dec 4 enterprise quotes",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-14",
+   "title": "Gallium / Germanium / Antimony Suspension Extended to 2027-01-27",
+   "urgency": "低",
+   "impact": "GaN power devices, RF devices, antimony flame retardants, germanium for infrared optics",
+   "action": "Schedule gallium / germanium / antimony part-number procurement against the new window (through 2027-01-27), still verify license status and inventory coverage with suppliers; watch for new announcements around 2027-01-27.",
+   "trigger": "Announcement No. 59 of 2026, published Nov 24",
+   "deadline": "2027-01-27",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-15",
+   "title": "EU Provisional Hybrid-Vehicle Quota Now in Effect",
+   "urgency": "低",
+   "impact": "Automotive thermal management / compressor export demand",
+   "action": "Check on-hand orders and quota pacing for Europe-bound automotive thermal-management part numbers, and assess the localization production window.",
+   "trigger": "Regulation (EU) 2026/2614, published Nov 24, effective Dec 1",
+   "deadline": "2026-12-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-16",
+   "title": "Section 301 Exclusion Extension Only Two Months, Proposed Rate Details Disclosed",
+   "urgency": "中",
+   "impact": "Complete-unit / equipment import logistics",
+   "action": "Work backward from the 2027-01-09 deadline for ocean booking and arrival pacing; track the Section 301 new-determination comment process and assess 2027 landed costs.",
+   "trigger": "Federal Register Nov 10 formal publication confirming + USTR Nov 25 determination + Troutman Dec 1 analysis + Dec 3 Federal Register notice",
+   "deadline": "2027-01-09",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-17",
+   "title": "BIS Remote-Access Rule in Effect, Southeast Asian Compute Hubs Under Pressure",
+   "urgency": "中",
+   "impact": "Chips & Semiconductors / Data Center Construction",
+   "action": "Check end use and customer qualifications for advanced-chip / server deliveries to the five countries above, keep Southeast Asian data-center project scheduling buffered for license lead times, and complete existing-customer licensing within the 90-day transition.",
+   "trigger": "Covington Dec 1 FAQ + TrendForce Dec 4",
+   "deadline": "2026-12-21",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-18",
+   "title": "EU Dual-Use List Update Effective Nov 20",
+   "urgency": "中",
+   "impact": "Chips & Semiconductors / Power Device Export Compliance",
+   "action": "Check license status and end-use documentation for Europe-bound part numbers (high-voltage power semiconductors, data-center chips and manufacturing equipment) and re-review compliance under the new list.",
+   "trigger": "Regulation (EU) 2026/2288, effective Nov 20",
+   "deadline": "2026-11-20",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-19",
+   "title": "Fiber Shortage Continues Into 2028",
+   "urgency": "中",
+   "impact": "Data Center Interconnect Cable / Fiber",
+   "action": "Lock 2027 allocations for data-center project fiber-optic cable part numbers early, and check in-transit orders and second sources.",
+   "trigger": "TrendForce Oct 19 fiber-shortage report (still corroborated by Nov 10 updates)",
+   "deadline": "2028-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-20",
+   "title": "Samsung in Final-Stage Talks to Acquire Modexus for About $15 Billion",
+   "urgency": "低",
+   "impact": "Liquid Cooling & Thermal Management",
+   "action": "Track the talks and whether an announcement comes next week, and watch Modexus's follow-up response; do not adjust procurement strategy for now.",
+   "trigger": "Bloomberg Dec 4 report (via Seoul Economic Daily / The Hindu BusinessLine)",
+   "deadline": "2026-12-04",
+   "related_events": [
+    "evt-20261206-01"
+   ]
+  },
+  {
+   "id": "warn-20261206-21",
+   "title": "Formosa PE Force Majeure + PE Resin Prices Up Again in November",
+   "urgency": "中",
+   "impact": "PE resin for injection-molded parts / packaging",
+   "action": "Check PE resin part-number inventory coverage and second sources, and confirm the affected grade list with suppliers.",
+   "trigger": "HanPak Nov 4 PE resin November price hike",
+   "deadline": "2026-11-04",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-22",
+   "title": "Foundry Price-Hike Wave, Effective Q1 2027",
+   "urgency": "中",
+   "impact": "Chips & Semiconductors (MCU / analog / power IC cost pass-through)",
+   "action": "Confirm Q1 2027 price-hike coverage and magnitude with MCU / analog chip suppliers, and check long-term price-lock windows.",
+   "trigger": "TechSpot Nov 21 report",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-23",
+   "title": "Siemens List-Price Adjustment Effective Nov 1",
+   "urgency": "中",
+   "impact": "Low-voltage electricals & power distribution",
+   "action": "Check pickup arrangements for in-transit Siemens industrial-control / power-distribution orders, and complete pickup of uncollected orders by Dec 31.",
+   "trigger": "Distributor-forwarded notice verified Nov 24",
+   "deadline": "2026-12-31",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-24",
+   "title": "ABB Low-Voltage Electricals Price Hike Planned for 2027-02-01",
+   "urgency": "低",
+   "impact": "Low-voltage electricals & power distribution",
+   "action": "Verify with ABB China whether the 2027 pricing policy applies in sync, and lock Q1 2027 quote validity early.",
+   "trigger": "elektrogrosshandel.ch November update",
+   "deadline": "2027-02-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-25",
+   "title": "Rare-Earth Prices Retreating From Highs",
+   "urgency": "中",
+   "impact": "NdFeB permanent magnets / magnet steel",
+   "action": "Check rare-earth inventory coverage for magnet steel / motors, and lock prices in tranches for near-month volumes.",
+   "trigger": "SMM Dec 3 weekly review + Goldman Dec 1 gap forecast",
+   "deadline": "2026-12-03",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-26",
+   "title": "Connector Price Index Expected Up 9.3% Month on Month in November",
+   "urgency": "中",
+   "impact": "Passive Components & Connectors",
+   "action": "Check inventory coverage for connector / harness part numbers, lock Q1 2027 quote validity before year-end, and assess second sources.",
+   "trigger": "Supplyframe Nov 11–12 releases",
+   "deadline": "2026-11-30",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-27",
+   "title": "Large-Motor Price Benchmark Up 32.3% Year on Year, Japanese Motor Lead Times Lengthening",
+   "urgency": "中",
+   "impact": "Motors, Fans & Sensor Controls",
+   "action": "Check inventory coverage and lead times for Japanese motor part numbers, and assess second sources and domestic substitution windows.",
+   "trigger": "Stockatomics benchmark update Nov 24",
+   "deadline": "2026-11-24",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-28",
+   "title": "Parker Hannifin HVAC Filter Price Hike Effective Nov 16",
+   "urgency": "低",
+   "impact": "Air filters / ductwork",
+   "action": "Check prices for in-transit filter and duct part numbers, and verify new unit prices for orders after Nov 16.",
+   "trigger": "ACHR News Nov 4 price-hike list",
+   "deadline": "2026-11-16",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-29",
+   "title": "Tantalum and Aluminum Electrolytic Lead Times Lengthening",
+   "urgency": "高",
+   "impact": "Passive Components & Connectors",
+   "action": "Check inventory coverage and 2027 allocations for tantalum and high-voltage aluminum electrolytic part numbers, lock quote validity before year-end, and start alternative part-number qualification.",
+   "trigger": "PCBA procurement industry rollup, November",
+   "deadline": "2026-11-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-30",
+   "title": "Bearing 2027 Price-Hike Letters Landed",
+   "urgency": "中",
+   "impact": "Bearings — mechanical structures & auxiliary materials",
+   "action": "Check bearing part-number inventory coverage, and lock Q1 2027 quote validity with Schaeffler / Timken before year-end.",
+   "trigger": "lager-techniek.eu November price-hike letter rollup",
+   "deadline": "2027-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-31",
+   "title": "Diode Lead Times Stretched Past 40 Weeks",
+   "urgency": "中",
+   "impact": "Diodes / discrete devices — Chips & Semiconductors",
+   "action": "Check diode and discrete-device part-number lead times and inventory coverage, complete price-lock negotiations before Q1 2027, and start second sources.",
+   "trigger": "Future Electronics November market report",
+   "deadline": "2026-11-30",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-32",
+   "title": "ACSI Series 1400 Power Supplies Priced Up From Dec 1",
+   "urgency": "低",
+   "impact": "Electrical power — Low-voltage electricals & power distribution",
+   "action": "Check new unit prices for in-transit Series 1400 power-supply orders, and assess alternative power supplies.",
+   "trigger": "ACSI Oct 22 notice",
+   "deadline": "2026-12-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-33",
+   "title": "CBAM Deduction Rules in Effect, Iceland and Norway Join in 2027",
+   "urgency": "低",
+   "impact": "Aluminum / steel metal parts export compliance",
+   "action": "Check overseas carbon-price payment certificates for Europe-bound aluminum / steel parts, and prepare deduction documentation under the new rules.",
+   "trigger": "Regulation (EU) 2026/2498, effective Nov 19",
+   "deadline": "2026-11-19",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-34",
+   "title": "Rare-Earth Export-Control Suspension Extended to 2027-01-10",
+   "urgency": "低",
+   "impact": "NdFeB permanent magnets / magnet steel",
+   "action": "Schedule rare-earth part-number procurement against the 2027-01-10 window, still verify license status and inventory coverage with suppliers; watch for new announcements around 2027-01-10.",
+   "trigger": "MOFCOM Announcement No. 58, published Nov 9",
+   "deadline": "2027-01-10",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-35",
+   "title": "EU CBAM Expansion to 417 Downstream Products Proposed, Effective 2028",
+   "urgency": "低",
+   "impact": "Aluminum / steel metal parts export compliance",
+   "action": "Reserve compliance costs for Europe-bound metal parts in line with the 2028 expansion, track formal adoption and publication of the product list, and check overseas carbon-price payment certificates.",
+   "trigger": "Consilium Dec 1 provisional agreement",
+   "deadline": "2028-01-01",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-36",
+   "title": "Danfoss MT-Series Compressors Discontinued, Last Orders by 2026-12-30",
+   "urgency": "中",
+   "impact": "Compressors",
+   "action": "Check inventory and in-transit orders for MT22–MT160 part numbers in use, place final orders by 2026-12-30, and start MTZ alternative qualification.",
+   "trigger": "Danfoss website, Tech Insider November 2026 edition",
+   "deadline": "2026-12-30",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-37",
+   "title": "North American HVAC December Price-Hike List: 13 Makers Taking Effect in a Cluster",
+   "urgency": "中",
+   "impact": "Liquid Cooling & Thermal Management",
+   "action": "Check new unit prices for in-transit North American equipment and accessory orders, and confirm price locks ahead of the three effective dates (Dec 7 / Dec 14 / Dec 15).",
+   "trigger": "ACHR News Dec 2 list update",
+   "deadline": "2026-12-07",
+   "related_events": []
+  },
+  {
+   "id": "warn-20261206-38",
+   "title": "AI Server Shipment Growth Expectations Cut, CDU Scheduling Diverging",
+   "urgency": "低",
+   "impact": "Liquid Cooling & Thermal Management",
+   "action": "Schedule CDU orders by customer tier, watch actual 2027 CSP capex delivery and BIS licensing progress, and do not adjust long-term capacity plans on a single week's growth-expectation cut.",
+   "trigger": "TrendForce Dec 4",
+   "deadline": "2026-12-04",
+   "related_events": []
+  }
+ ],
+ "company_checklist": [
+  {
+   "company": "江森自控",
+   "status": "无实质动态",
+   "note": "Dec 3 local-media recap of FY25 results (US$15 billion order backlog) is routine; the SAP switch postponement awaits JCI official confirmation, with resumption imminent on Dec 7 — see Section 6, item 12"
+  },
+  {
+   "company": "开利",
+   "status": "无实质动态",
+   "note": "No new official developments; Korean media Dec 2 said its 5MW CDU launches by year-end — not officially confirmed, not adopted"
+  },
+  {
+   "company": "特灵",
+   "status": "有实质动态",
+   "note": "Signed Dec 2 to acquire the Stellar Energy Digital business (liquid-to-chip, about 700 employees)"
+  },
+  {
+   "company": "大金",
+   "status": "无实质动态",
+   "note": "No substantive news in the window; the Dec 9 applied R&D lab is a future date, not adopted"
+  },
+  {
+   "company": "美的",
+   "status": "有实质动态",
+   "note": "Pedaily Nov 30: liquid-cooling smart-manufacturing base in Shunde with over CNY 1 billion invested, 12 production lines (backfill)"
+  },
+  {
+   "company": "格力",
+   "status": "有实质动态",
+   "note": "Pedaily Nov 30: Gree Group joint venture with Guanghuan New Network in Kunshan moves into liquid cooling (backfill)"
+  },
+  {
+   "company": "海尔",
+   "status": "有实质动态",
+   "note": "Pedaily Nov 30: data-center thermal equipment manufacturing in Rayong, Thailand (backfill)"
+  },
+  {
+   "company": "日立",
+   "status": "无实质动态",
+   "note": "No substantive news in the window"
+  },
+  {
+   "company": "松下",
+   "status": "无实质动态",
+   "note": "No new additions in the window; Hukou plant still has no resumption news"
+  },
+  {
+   "company": "LG",
+   "status": "无实质动态",
+   "note": "No standalone developments; plans to obtain 4MW CDU certification this month and mass-produce next year — see Section 3, item 1"
+  },
+  {
+   "company": "三星",
+   "status": "有实质动态",
+   "note": "Bloomberg Dec 4: final-stage talks to acquire Modexus for about $15 billion"
+  },
+  {
+   "company": "Vertiv",
+   "status": "有实质动态",
+   "note": "Completed the about-$1 billion PurgeRite acquisition on Dec 4 (liquid-cooling fluid management services)"
+  },
+  {
+   "company": "英维克",
+   "status": "无实质动态",
+   "note": "No substantive news in the window"
+  },
+  {
+   "company": "申菱",
+   "status": "有实质动态",
+   "note": "No new additions in the window; the CNY 2 billion smart-manufacturing base disclosed Dec 2 was already reported"
+  },
+  {
+   "company": "高澜股份",
+   "status": "无实质动态",
+   "note": "No substantive news in the window"
+  },
+  {
+   "company": "同飞股份",
+   "status": "无实质动态",
+   "note": "No substantive news in the window"
+  },
+  {
+   "company": "浪潮信息",
+   "status": "无实质动态",
+   "note": "No substantive news in the window"
+  },
+  {
+   "company": "联想",
+   "status": "无实质动态",
+   "note": "No new additions in the window; Lenovo's Neptune liquid cooling at GTC on Dec 1 was already reported"
+  }
+ ],
+ "time_anchors": [
+  {
+   "date": "2026-12-06",
+   "label": "JCI SAP switch ends"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "JCI resumes normal ordering / shipping"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "A.O. Smith water heaters +9.5% effective"
+  },
+  {
+   "date": "2026-12-07",
+   "label": "Nvidia NT 10-Q filing deadline"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "FOMC decision"
+  },
+  {
+   "date": "2026-12-09",
+   "label": "Nvidia 10-Q filing deadline (must be timely to avoid a violation)"
+  },
+  {
+   "date": "2026-12-14",
+   "label": "ICP residential equipment up to +7.5% effective"
+  },
+  {
+   "date": "2026-12-15",
+   "label": "Wilo pumps +7.5% effective"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "Commerce Secretary Lutnick appears before the Senate Banking Committee (subpoena if absent)"
+  },
+  {
+   "date": "2026-12-17",
+   "label": "Vertiv dividend payment"
+  },
+  {
+   "date": "2026-12-21",
+   "label": "Deadline to complete in-transit chip shipments under BIS rules"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Last orders for Danfoss MT-series compressors"
+  },
+  {
+   "date": "2026-12-31",
+   "label": "Deadline to pick up uncollected Siemens orders"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "ST / NXP / Renesas price hikes effective; R22 ban on new multi-split production; Panasonic CCL +200% planned; Schaeffler bearing hikes up to 6% effective"
+  },
+  {
+   "date": "2027-01-03",
+   "label": "SSAB plate base price up at least $60/short ton effective (new spot orders)"
+  },
+  {
+   "date": "2027-01-05",
+   "label": "USTR Section 301 new-determination comment deadline"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Deadline for lead-plaintiff applications in the Nvidia securities class action"
+  },
+  {
+   "date": "2027-01-09",
+   "label": "Section 301 exclusions expire"
+  },
+  {
+   "date": "2027-01-10",
+   "label": "Rare-earth export-control suspension expires (MOFCOM Announcement No. 58)"
+  },
+  {
+   "date": "2027-01-25",
+   "label": "USTR Section 301 new-determination hearing"
+  },
+  {
+   "date": "2027-01-27",
+   "label": "Gallium / germanium / antimony suspension expires"
+  },
+  {
+   "date": "2027-02-01",
+   "label": "ABB low-voltage electricals planned price hike (Swiss basis); Timken bearings +2.8% on average effective"
+  },
+  {
+   "date": "2028-03-31",
+   "label": "Murata discontinuation list last orders"
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Thermo Thermopan +10%, UEi selected +5% effective"
+  },
+  {
+   "date": "2027-01-03",
+   "label": "Eaton B-Line +4–9% by category effective"
+  }
+ ]
+}
