@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "window_days": 30,
   "items": [
     {
       "name": "电容",
-      "score": 91,
+      "score": 92,
       "hits": 36,
-      "sample": "MLCC见第3节第2条：云厂商绕过整机厂直接向元器件商下单锁定2027年供应；三星电机9–10月独家供货合同合计约2.2371万亿韩元；交期约40周、高端短缺持续至2027上半年、"
+      "sample": "MLCC窗口内无新增；三星电机拒绝苹果降价要求（12-02报道），2027Q1正式调涨在即；国巨Q4产能利用率>95%，2027年MLCC/钽电容产能扩10–15%；KEMET第二"
     },
     {
       "name": "IGBT Modules",
       "score": 66,
       "hits": 25,
-      "sample": "Future Electronics 11月报告（12-02–03转述）：英飞凌IGBT交期14–52周、安森美15–52周以上，低压与高压MOSFET 8–52周，价格全线上行；"
+      "sample": "窗口内无新增涨价函/交期公告；最近动态仍为11月报告重述（英飞凌IGBT 14–52周、安森美15–52周以上、ST 30–52周以上，价格全线上行；ST 2027-01-01第四"
     },
     {
       "name": "PCB Boards",
-      "score": 59,
-      "hits": 29,
-      "sample": "窗口内无新增；玻纤布12月再涨、铜箔年内第三涨见12-05期；松下湖口厂窗口内仍无复工消息（延续）；台光电/生益/建滔窗口内无新调价（SEMI 12-03、中证报12-02）"
+      "score": 62,
+      "hits": 30,
+      "sample": "松下湖口厂截至12-03仍无复产时间表（松下11-30第三次更新：A栋全毁、B/C栋评估中；湖口约占MEGTRON全球产能20%、全球高端CCL约4%；苏州一期2026-12量产、"
     },
     {
       "name": "Hot Roll Steel, Coil & Sheet",
-      "score": 46,
+      "score": 48,
       "hits": 30,
-      "sample": "窗口内无新价，Nucor下次公布为下周一12-07；SMU热轧均价12-01为1,405美元/短吨已报（延续）；SSAB拟将板材基价上调至少60美元/吨，适用于2027-01-03"
+      "sample": "SMU热轧均价1,549美元/吨（约合1,405美元/短吨，与上周持平）；Nucor本周CSP截至发稿未公布（美东周日夜间，须日内补查）；沙钢12-01热卷-200至3,530元/"
     },
     {
       "name": "Plate - Steel",
-      "score": 46,
+      "score": 48,
       "hits": 30,
-      "sample": "窗口内无新价，Nucor下次公布为下周一12-07；SMU热轧均价12-01为1,405美元/短吨已报（延续）；SSAB拟将板材基价上调至少60美元/吨，适用于2027-01-03"
+      "sample": "SMU热轧均价1,549美元/吨（约合1,405美元/短吨，与上周持平）；Nucor本周CSP截至发稿未公布（美东周日夜间，须日内补查）；沙钢12-01热卷-200至3,530元/"
     },
     {
       "name": "Circuit Breakers",
-      "score": 43,
-      "hits": 15,
-      "sample": "2027-01-01涨价簇：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；Thermo Manufacturing Thermopan Signatur"
+      "score": 46,
+      "hits": 16,
+      "sample": "2027年1月调价簇（新增）：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；ABB Installation Products定于2027-01-04调"
     },
     {
       "name": "Contactors",
-      "score": 43,
-      "hits": 15,
-      "sample": "2027-01-01涨价簇：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；Thermo Manufacturing Thermopan Signatur"
+      "score": 46,
+      "hits": 16,
+      "sample": "2027年1月调价簇（新增）：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；ABB Installation Products定于2027-01-04调"
     },
     {
       "name": "Relay",
-      "score": 43,
-      "hits": 15,
-      "sample": "2027-01-01涨价簇：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；Thermo Manufacturing Thermopan Signatur"
+      "score": 46,
+      "hits": 16,
+      "sample": "2027年1月调价簇（新增）：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；ABB Installation Products定于2027-01-04调"
     },
     {
       "name": "模拟与电源 IC / MCU",
@@ -58,39 +58,39 @@
     },
     {
       "name": "存储器",
-      "score": 34,
-      "hits": 26,
-      "sample": "服务器组件交期（TrendForce 11-30）：DRAM 18周（平衡8周）、HDD 50周、ABF基板48–56周（平衡12周）；DRAM、HDD、ABF基板、MLCC均列“"
+      "score": 35,
+      "hits": 27,
+      "sample": "DDR4主流现货1Gx8 3200MT/s 12-04续跌至41.107美元（12-02为42.06美元，周-2.66%）；512Gb TLC晶圆现货截至11-30报12.659美"
     },
     {
       "name": "Copper & Silver",
       "score": 31,
       "hits": 31,
-      "sample": "周末无新收盘；延续12-04口径：LME三个月铜12,342.50美元/吨（-0.7%），盘中最低12,015美元（-3.3%）；沪铜主力2701日盘91,540元/吨（-2.73"
+      "sample": "LME三个月铜12-04官方结算12,175.00美元/吨（较12-03的12,322.00下跌1.19%），盘中最低12,015美元（-3.3%，11-27以来最低），非农数据后"
+    },
+    {
+      "name": "Transformers (Large)",
+      "score": 31,
+      "hits": 16,
+      "sample": "2027年1月调价簇（新增）：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；ABB Installation Products定于2027-01-04调"
+    },
+    {
+      "name": "Transformers (Small)",
+      "score": 31,
+      "hits": 16,
+      "sample": "2027年1月调价簇（新增）：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；ABB Installation Products定于2027-01-04调"
     },
     {
       "name": "Aluminum Fin Stock",
       "score": 30,
       "hits": 30,
-      "sample": "周末无新收盘；LME铝12-03收2,839美元/吨、沪铝12-04收20,975元/吨（-1.29%）；LME铝库存211,600吨（12-04，-225吨）；上期所铝周库存81"
+      "sample": "LME三个月铝12-04官方结算2,842美元/吨（+0.1%）；沪铝主力2701日盘收20,975元/吨（12-04，-1.29%）；Mysteel A00现货12-03报22,"
     },
     {
       "name": "Refrigerant",
       "score": 30,
       "hits": 30,
-      "sample": "氟务在线12-05（周六）无新报价，最新仍为12-04：R32主流65,500元/吨（n=3/3，与12-03持平）、R134a 67,500元/吨（n=2，样本薄）、R125 6"
-    },
-    {
-      "name": "Magnets",
-      "score": 30,
-      "hits": 30,
-      "sample": "窗口内无新动态；氧化镨钕737,000–739,000元/吨（SMM 12-03周评）延续；氧化铽/镝系回落（SMM/Mysteel 12-03）"
-    },
-    {
-      "name": "Transformers (Large)",
-      "score": 28,
-      "hits": 15,
-      "sample": "2027-01-01涨价簇：Eaton B-Line自2027-01-03起按品类+4–9%（平均）；Thermo Manufacturing Thermopan Signatur"
+      "sample": "ChemPriceHub新一周到货（11-27～12-03周报）：R32华东周均64,500元/吨（持平），市场报价63,500–64,500元/吨；R410A周均55,500元/"
     }
   ]
 }
