@@ -671,6 +671,11 @@
       "date": "2026-12-04",
       "value": 6.705,
       "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 6.7073,
+      "src": "chinamoney"
     }
   ],
   "silver_usd_oz": [
@@ -897,6 +902,11 @@
     {
       "date": "2026-12-04",
       "value": 43.01,
+      "src": "conv"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 44.77,
       "src": "conv"
     }
   ],
@@ -2104,6 +2114,11 @@
     {
       "date": "2026-12-04",
       "value": 91540,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 93580,
       "src": "sina"
     }
   ],
@@ -3425,6 +3440,13 @@
       "low": 63500,
       "high": 64500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 64000,
+      "low": 63500,
+      "high": 64500,
+      "src": "brief"
     }
   ],
   "refrigerant_r410a_cny_t": [
@@ -3476,10 +3498,17 @@
       "low": 55500,
       "high": 55500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-04",
+      "value": 55500,
+      "low": 55500,
+      "high": 55500,
+      "src": "brief"
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "region": "华东",
     "outlet": "ChemPriceHub",
     "items": [
