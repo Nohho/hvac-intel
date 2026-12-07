@@ -363,6 +363,11 @@
           "date": "2026-12-04",
           "change": "三星电机拒绝苹果MLCC降价要求（12-02报道）；MLCC交期约40周（常规12周的三倍多）；TrendForce：消费级MLCC Q4 +25–30%、AI服务器用+10–20%，2027Q1合约价继续上涨。",
           "text_en": "Samsung Electro-Mechanics rejected Apple's request for MLCC price cuts (reported Dec 2); MLCC lead times are about 40 weeks, more than triple the usual 12 weeks; TrendForce: consumer MLCC +25-30% in Q4 and AI-server MLCC +10-20%, with 1Q27 contract prices rising further."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "国巨、华新科12月调涨通用型MLCC，华新科0603部分最高+93%、0402涨三到五成，多款高容值产品限制接单",
+          "text_en": "Yageo and Walsin raise general-purpose MLCC prices in December; Walsin 0603 parts up as much as 93% and 0402 parts up 30-50%, with order limits on several high-capacitance parts"
         }
       ],
       "title": "MLCC 涨价潮（三环/三星电机）",
@@ -642,6 +647,11 @@
           "date": "2026-12-04",
           "change": "LME三个月铜12-04收12,342.50美元/吨（-0.7%），盘中最低12,015美元（-3.3%，11-27以来最低），四连涨终结；沪铜主力2701日盘收91,540元/吨（-2.73%）；上期所铜周库存30,003吨（周-15.4%）；全国铜社会库存约5万吨、仍处SMM有记录以来最低；上海现货升水12-04午盘回落至约2,200元/吨。",
           "text_en": "LME three-month copper closed Dec 4 at $12,342.50/t (-0.7%), with an intraday low of $12,015 (-3.3%, lowest since Nov 27), ending a four-session rally; SHFE copper 2701 day session closed at 91,540 yuan/t (-2.73%); SHFE weekly copper stocks were 30,003 t (-15.4% WoW); China's copper social inventory was about 50,000 t, still the lowest in SMM's series; Shanghai spot premiums eased to about 2,200 yuan/t by midday Dec 4."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "LME三个月铜盘中约12,270美元/吨；沪铜主力93,580元/吨；上海1#现货100,430元/吨；上期所12月/2月价差扩大至8,510元/吨，近月供应仍紧",
+          "text_en": "LME three-month copper around $12,270/t intraday; SHFE copper 93,580 yuan/t; Shanghai #1 spot 100,430 yuan/t; SHFE Dec/Feb spread widens to 8,510 yuan/t, near-term supply still tight"
         }
       ],
       "title": "铜价历史高位",
@@ -938,6 +948,11 @@
           "date": "2026-12-04",
           "change": "美光CEO 12-01在UBS会议称DRAM短缺持续至2028年，2027年供应已售出逾75%，26份供应协议、320亿美元定金/承诺；NAND合约1Q27预计-0~5%（首次转跌）；SK海力士子公司Solidigm放弃约450亿美元纽约NAND工厂计划，期权12-03终止。",
           "text_en": "Micron's CEO said Dec 1 at UBS that the DRAM shortage will last into 2028, with over 75% of 2027 supply already sold under 26 supply agreements worth $32B in deposits/commitments; NAND contract prices are expected to fall 0-5% in 1Q27, the first decline; SK hynix subsidiary Solidigm abandoned its roughly $45B New York NAND fab plan, terminating the option Dec 3."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "三星Q4 DRAM再涨约20%（全年累计约3.74倍）；Bernstein下调美光评级、目标价1,300→760美元；高盛称2027年DRAM供应缺口约5.1%、为15年来最紧",
+          "text_en": "Samsung raises Q4 DRAM prices by about 20% (about 3.74x cumulative for the year); Bernstein downgrades Micron and cuts its target to $760 from $1,300; Goldman says the 2027 DRAM supply gap of about 5.1% is the tightest in 15 years"
         }
       ],
       "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1247,6 +1262,11 @@
           "date": "2026-12-03",
           "change": "SEMI 12-03首次供应链调查：100%的PCB采购方反馈板子交期较上季拉长，89%的被动/频率器件供应商交期拉长、无一家缩短；华正新材H2/H3级CCL交期由2025年初9天拉至33天。",
           "text_en": "SEMI's first supply-chain survey, Dec 3: 100% of PCB buyers reported longer board lead times than the prior quarter, and 89% of passive/frequency suppliers reported longer lead times, none shorter; Huazheng New Material's H2/H3-grade CCL lead time lengthened from 9 days in early 2025 to 33 days."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "IPC将预警由'涨价'升级为'缺货'；松下通知部分一般多层板用CCL自2027-01出货起+200%",
+          "text_en": "IPC upgrades its warning from 'price increases' to 'shortage'; Panasonic notifies customers of a 200% increase on some general multilayer-board CCL starting with January 2027 shipments"
         }
       ],
       "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -4135,6 +4155,11 @@
           "date": "2026-12-04",
           "change": "彭博12-04称三星正就约150亿美元全现金收购Modexus Solutions（原Modine Manufacturing，上月更名并剥离汽车业务）进行最后谈判，最早下周宣布、尚未最终决定，谈判仍可能破裂；若成行将是韩国企业史上最大海外收购；Modexus 12-04盘后一度+65%。",
           "text_en": "Bloomberg reported Dec 4 that Samsung is in final talks to acquire Modexus Solutions (formerly Modine Manufacturing, renamed last month after spinning off its automotive business) for about $15B in cash, with an announcement possible as early as next week; no final decision has been made and the talks could still fall apart; if completed it would be the largest overseas acquisition ever by a South Korean company; Modexus surged about 65% at one point in after-hours trading on Dec 4."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "截至12-07无官宣、无新进展；彭博称最早本周宣布，谈判仍可能破裂",
+          "text_en": "No official announcement and no new progress as of Dec 7; Bloomberg said an announcement could come as early as this week, and talks could still fall apart"
         }
       ],
       "title": "三星洽购美国数据中心制冷商 Modine（彭博爆料，在谈未证实）",
@@ -5028,6 +5053,11 @@
           "date": "2026-12-06",
           "change": "截至12-06英伟达仍未提交正式10-Q（须12-09前补交）；参议员沃伦称黄仁勋向国会作虚假陈述、将推动向司法部刑事移送；特朗普称未见证词有犯罪行为、应留任CEO；参议院银行委员会已授权传唤商务部长Lutnick（12-17作证）并拟传唤董事会。",
           "text_en": "As of Dec 6 Nvidia had still not filed the formal 10-Q (due by Dec 9); Senator Warren said Huang made false statements to Congress and will push for a criminal referral to the DOJ; Trump said he saw no crime in the testimony and Huang should stay as CEO; the Senate Banking Committee authorized subpoenaing Commerce Secretary Lutnick (testifying Dec 17) and plans to subpoena the board."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "截至12-07仍未提交正式10-Q，须12-09前补交方视为按时",
+          "text_en": "Formal 10-Q still not filed as of Dec 7; it must be filed by Dec 9 to count as timely"
         }
       ]
     },
@@ -5625,6 +5655,11 @@
           "date": "2026-12-01",
           "change": "NAND现货512Gb TLC晶圆11月下旬约13.79美元，较3月高点23美元跌约40%、较10月中旬跌26%，已低于合约价20%以上；美银口径512Gb晶圆14.30美元（周-12%）、1Tb 24.90美元（周-19%）；TrendForce研判2027Q1合约价环比-0~5%、Q2起全线下跌。",
           "text_en": "NAND spot 512Gb TLC wafers were about $13.79 in late November, down about 40% from the March peak of $23 and 26% from mid-October, now over 20% below contract prices; Bank of America puts 512Gb wafers at $14.30 (-12% WoW) and 1Tb at $24.90 (-19% WoW); TrendForce sees 1Q27 contract prices down 0-5% QoQ, falling across categories from Q2."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "TrendForce将Q4 NAND合约价涨幅预测由+15～20%下修至+8～13%，预计NAND均价2027Q1起转跌",
+          "text_en": "TrendForce cuts its Q4 NAND contract-price forecast to +8-13% from +15-20% and expects NAND average prices to turn down from Q1 2027"
         }
       ]
     },
@@ -5938,6 +5973,24 @@
           "date": "2026-12-06",
           "change": "Rockwell年中调价12-06生效：维修备件约34%的50万个件号涨价、平均+1.87%，存储/半导体成本驱动。",
           "text_en": "Rockwell mid-year price increase took effect Dec 6: about 34% of 500,000 repair-part SKUs rose, averaging +1.87%, driven by memory/semiconductor costs."
+        }
+      ]
+    },
+    {
+      "id": "evt-lg-es-cyberattack-2026",
+      "title": "LG Energy Solution 遭网络攻击致全球停产、12-07 部分复产",
+      "title_en": "LG Energy Solution halts global production after cyberattack, partially resumes on Dec 7",
+      "status": "已生效",
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "change": "LGES遭网络攻击后全球电池生产停摆",
+          "text_en": "LGES halts battery production worldwide after a cyberattack"
+        },
+        {
+          "date": "2026-12-07",
+          "change": "美国7家工厂（共15家）恢复生产；储能电池日收入损失预估约440亿韩元（三星证券分析师口径）",
+          "text_en": "Seven of its 15 US plants resume production; estimated daily revenue loss for storage batteries about KRW 44 billion (Samsung Securities analyst estimate)"
         }
       ]
     }
