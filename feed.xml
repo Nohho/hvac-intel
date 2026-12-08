@@ -3,7 +3,10 @@
 <channel>
 <title>HVAC 供应链情报</title><link>https://nohho.github.io/hvac-intel/</link>
 <description>HVAC / 液冷 CDU 供应链每日情报：行业动态、头条事件、AI 虹吸、跨行业传导、供应商动态、预警与建议</description>
-<language>zh-CN</language><lastBuildDate>Mon, 07 Dec 2026 21:21:17 GMT</lastBuildDate>
+<language>zh-CN</language><lastBuildDate>Tue, 08 Dec 2026 21:21:28 GMT</lastBuildDate>
+<item><title>HVAC 供应链情报早报 2026-12-09</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-09</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-09</guid><pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate><description>• 英伟达 10-Q 延期截止日就是今天
+• MLCC 涨价扩围至 TDK
+• LGES 网攻 13/15 复产、目标今晨 100% 恢复</description></item>
 <item><title>HVAC 供应链情报早报 2026-12-08</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-08</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-08</guid><pubDate>Mon, 07 Dec 2026 16:00:00 GMT</pubDate><description>• LG Energy Solution 遭网络攻击全球停产、12-07 部分复产
 • 三星 DRAM Q4 再涨约 20%、全年累计约 3.74 倍
 • IPC 将 PCB 预警升级为"缺货"、松下 CCL 拟 +200%</description></item>
@@ -91,8 +94,5 @@
 <item><title>HVAC 供应链情报早报 2026-11-10</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-10</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-10</guid><pubDate>Mon, 09 Nov 2026 16:00:00 GMT</pubDate><description>• 商务部宣布稀土出口管制暂停延至 2027-01-10
 • 铜价周一反弹、现货再创纪录紧
 • Section 301 排除延期今日起适用</description></item>
-<item><title>HVAC 供应链情报早报 2026-11-09</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-09</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-09</guid><pubDate>Sun, 08 Nov 2026 16:00:00 GMT</pubDate><description>• USTR 11-06连发两通知：178项301排除与海事费用暂停双双延至2027-01-09
-• 稀土出口管制暂停11-10到期（剩1天），续期无明确法律文本
-• 铜价再探7月以来最低收盘、现货更紧</description></item>
 </channel>
 </rss>
