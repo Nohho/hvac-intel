@@ -368,6 +368,11 @@
           "date": "2026-12-07",
           "change": "国巨、华新科12月调涨通用型MLCC，华新科0603部分最高+93%、0402涨三到五成，多款高容值产品限制接单",
           "text_en": "Yageo and Walsin raise general-purpose MLCC prices in December; Walsin 0603 parts up as much as 93% and 0402 parts up 30-50%, with order limits on several high-capacitance parts"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "TDK 加入 12 月通用型 MLCC 调涨行列；整体交期拉至约 40 周（常态约 12 周），三星电机全线 52 周；TrendForce：高段短缺最严重在 2027Q1–Q2。",
+          "text_en": "TDK joins the December general-purpose MLCC price hikes; overall lead times stretch to about 40 weeks (normal about 12 weeks), Samsung Electro-Mechanics at 52 weeks across the board; TrendForce: high-end shortage worst in 2027 Q1-Q2."
         }
       ],
       "title": "MLCC 涨价潮（三环/三星电机）",
@@ -652,6 +657,11 @@
           "date": "2026-12-07",
           "change": "LME三个月铜盘中约12,270美元/吨；沪铜主力93,580元/吨；上海1#现货100,430元/吨；上期所12月/2月价差扩大至8,510元/吨，近月供应仍紧",
           "text_en": "LME three-month copper around $12,270/t intraday; SHFE copper 93,580 yuan/t; Shanghai #1 spot 100,430 yuan/t; SHFE Dec/Feb spread widens to 8,510 yuan/t, near-term supply still tight"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "LME 三个月铜报 12,165.5 美元/吨（+0.6%）；中国 11 月铜进口 50.3 万吨（环比 +11%）；洋山溢价升至 435 美元/吨（+10）；国内现货库存 6.24 万吨。",
+          "text_en": "LME three-month copper at $12,165.50/t (+0.6%); China November copper imports 503,000 t (+11% MoM); Yangshan premium up to $435/t (+$10); domestic spot inventory 62,400 t."
         }
       ],
       "title": "铜价历史高位",
@@ -953,6 +963,11 @@
           "date": "2026-12-07",
           "change": "三星Q4 DRAM再涨约20%（全年累计约3.74倍）；Bernstein下调美光评级、目标价1,300→760美元；高盛称2027年DRAM供应缺口约5.1%、为15年来最紧",
           "text_en": "Samsung raises Q4 DRAM prices by about 20% (about 3.74x cumulative for the year); Bernstein downgrades Micron and cuts its target to $760 from $1,300; Goldman says the 2027 DRAM supply gap of about 5.1% is the tightest in 15 years"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "三星 Q4 DRAM 再涨约 20%（ETNews 确认）；128Gb MLC NAND 合约价 11 月 -8.0% 至 28.20 美元、23 个月来首度转跌；TrendForce 将 Q4 NAND 合约价涨幅预测由 15–20% 下修至 8–13%、预计 2027Q1 为 0 至 -5%；Bernstein：NAND 或在 6 个月内见顶、DRAM 在 12 个月内见顶。",
+          "text_en": "Samsung raises Q4 DRAM prices about 20% again (ETNews confirms); 128Gb MLC NAND contract price falls 8.0% in November to $28.20, the first decline in 23 months; TrendForce cuts its Q4 NAND contract-price rise forecast to 8-13% from 15-20% and sees 0 to -5% in 2027 Q1; Bernstein: NAND may peak within 6 months, DRAM within 12 months."
         }
       ],
       "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -3867,6 +3882,11 @@
           "date": "2026-11-11",
           "change": "本期确认：复工需数月以上，松下正协调日本/中国/泰国基地替代供应；台系 CCL 股 11-05 反跌停（台光电、台燿、联茂、腾辉齐跌停）",
           "text_en": "Confirmed this issue: restart will take months; Panasonic is coordinating alternative supply from its Japan/China/Thailand bases; Taiwan CCL stocks hit limit-down on Nov 5 (EMC, TUC, ITEQ, Ventec all down)"
+        },
+        {
+          "date": "2026-12-03",
+          "change": "松下湖口厂截至 12-03 仍无复产时间表（官方 11-30 第三次更新未给重启日期与产能损失数字）；玻纤布 12 月再涨价：7628 布 +1–1.5 元/米、薄布 +2.5–3 元/米。",
+          "text_en": "Panasonic Hukou plant still has no restart timetable as of Dec 3 (the official Nov 30 third update gives no restart date or capacity-loss figure); fiberglass cloth prices rise again in December: 7628 cloth +1-1.5 yuan/m, thin cloths +2.5-3 yuan/m."
         }
       ],
       "subcategories": [
@@ -4160,6 +4180,11 @@
           "date": "2026-12-07",
           "change": "截至12-07无官宣、无新进展；彭博称最早本周宣布，谈判仍可能破裂",
           "text_en": "No official announcement and no new progress as of Dec 7; Bloomberg said an announcement could come as early as this week, and talks could still fall apart"
+        },
+        {
+          "date": "2026-12-07",
+          "change": "三星回复韩国交易所问询称\"尚未最终决定\"，有定论或 2027-01-06 前披露；Modexus 12-07 收 189.06 美元（+32.59%），12-08 再涨 8.6% 至 205.34 美元。",
+          "text_en": "Samsung replies to a Korea Exchange inquiry that \"no final decision\" has been made and it will disclose when settled or by Jan 6, 2027; Modexus closed Dec 7 at $189.06 (+32.59%) and rose another 8.6% on Dec 8 to $205.34."
         }
       ],
       "title": "三星洽购美国数据中心制冷商 Modine（彭博爆料，在谈未证实）",
@@ -5058,6 +5083,11 @@
           "date": "2026-12-07",
           "change": "截至12-07仍未提交正式10-Q，须12-09前补交方视为按时",
           "text_en": "Formal 10-Q still not filed as of Dec 7; it must be filed by Dec 9 to count as timely"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "正式 10-Q 截至 12-08 仍未提交，延期截止日 2026-12-09；Semafor：部分董事倾向进一步延期，财务团队仍预期今日提交但文件未定稿；NVDA 两日累计 -13.1%；Polymarket 押注今日内提交概率 66%。",
+          "text_en": "The formal 10-Q remains unfiled as of Dec 8, with the extended deadline on Dec 9; Semafor: some directors lean toward further delay while the finance team still expects to file today though documents are not final; NVDA is down 13.1% over two sessions; Polymarket puts the odds of filing today at 66%."
         }
       ]
     },
@@ -5973,6 +6003,11 @@
           "date": "2026-12-06",
           "change": "Rockwell年中调价12-06生效：维修备件约34%的50万个件号涨价、平均+1.87%，存储/半导体成本驱动。",
           "text_en": "Rockwell mid-year price increase took effect Dec 6: about 34% of 500,000 repair-part SKUs rose, averaging +1.87%, driven by memory/semiconductor costs."
+        },
+        {
+          "date": "2026-12-07",
+          "change": "Fromm Electric 更新：ABB 安装产品 2027-01-04 调价（Steel City 线盒 7–11%、Kindorf/SuperStrut 支架 18–21%、其他商用 3–7%）；Eaton 电气美洲 2027-01-03 平均 +4–9%；nVent 电气连接 2027-01-01、Hoffman/数据方案 2027-02-01 平均 +6%；Lutron 全线 2027-01-31 平均 +5.5%。",
+          "text_en": "Fromm Electric update: ABB Installation Products reprices Jan 4, 2027 (Steel City boxes +7-11%, Kindorf/SuperStrut +18-21%, other commercial +3-7%); Eaton Electrical Americas averages +4-9% from Jan 3, 2027; nVent electrical connections Jan 1, 2027 and Hoffman/data solutions Feb 1, 2027 average +6%; Lutron averages +5.5% across the board from Jan 31, 2027."
         }
       ]
     },
@@ -5991,8 +6026,34 @@
           "date": "2026-12-07",
           "change": "美国7家工厂（共15家）恢复生产；储能电池日收入损失预估约440亿韩元（三星证券分析师口径）",
           "text_en": "Seven of its 15 US plants resume production; estimated daily revenue loss for storage batteries about KRW 44 billion (Samsung Securities analyst estimate)"
+        },
+        {
+          "date": "2026-12-08",
+          "change": "截至 08:00 KST，15 家工厂中 13 家复产；剩余印尼 Karawang（现代合资）与南京二厂分阶段重启、无明确时间表；公司目标 12-09 上午 100% 恢复；LGES 股价 12-08 上涨 7.95%。",
+          "text_en": "As of 08:00 KST, 13 of 15 plants have resumed; the remaining Karawang plant in Indonesia (Hyundai JV) and Nanjing Plant 2 restart in phases with no firm timetable; company targets 100% recovery by the morning of Dec 9; LGES shares rose 7.95% on Dec 8."
         }
       ]
+    },
+    {
+      "id": "evt-vertiv-uae-plant-2026",
+      "seeded": false,
+      "status": "已落地",
+      "status_note": "",
+      "subcategories": [
+        "液冷与热管理"
+      ],
+      "tags": [
+        "影响BOM"
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-07",
+          "change": "阿联酋 Ras Al Khaimah 第二工厂揭幕投产，生产最长 7.3 米 PowerBar 模块化母线系统，区域产能 +120%，服务 AI/云/超大规模数据中心。",
+          "text_en": "Second manufacturing facility in Ras Al Khaimah, UAE, inaugurated and in production, making PowerBar modular busbar systems up to 7.3 m long; regional capacity +120%, serving AI, cloud and hyperscale data centers."
+        }
+      ],
+      "title": "Vertiv 阿联酋 Ras Al Khaimah 第二工厂投产",
+      "title_en": "Vertiv opens second UAE manufacturing facility in Ras Al Khaimah"
     }
   ],
   "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6004,5 +6065,5 @@
     "已落地",
     "已失效"
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-09"
 }
