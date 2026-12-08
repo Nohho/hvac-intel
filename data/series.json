@@ -232,6 +232,16 @@
       "value": 12175,
       "src": "westmetall",
       "brief_value": 12342.5
+    },
+    {
+      "date": "2026-12-07",
+      "value": 12145,
+      "src": "westmetall"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 12165.5,
+      "src": "brief"
     }
   ],
   "aluminium_lme_usd_t": [
@@ -459,6 +469,11 @@
       "date": "2026-12-04",
       "value": 2842,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 2816.5,
+      "src": "westmetall"
     }
   ],
   "usdcny": [
@@ -675,6 +690,11 @@
     {
       "date": "2026-12-07",
       "value": 6.7073,
+      "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 6.7062,
       "src": "chinamoney"
     }
   ],
@@ -907,6 +927,11 @@
     {
       "date": "2026-12-07",
       "value": 44.77,
+      "src": "conv"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 44.99,
       "src": "conv"
     }
   ],
@@ -2119,6 +2144,11 @@
     {
       "date": "2026-12-07",
       "value": 93580,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-08",
+      "value": 94220,
       "src": "sina"
     }
   ],
@@ -3382,6 +3412,11 @@
       "date": "2026-12-04",
       "value": 12175,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-07",
+      "value": 12145,
+      "src": "westmetall"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -3502,8 +3537,8 @@
     {
       "date": "2026-12-04",
       "value": 55500,
-      "low": 55500,
-      "high": 55500,
+      "low": 55000,
+      "high": 56000,
       "src": "brief"
     }
   ],
