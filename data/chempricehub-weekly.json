@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-12-03",
  "source": "ChemPriceHub 制冷剂周报",
  "unit": "元/吨",
  "caliber": "华东周均价（萤石为全国均价）",
@@ -10,7 +10,7 @@
   "萤石": "Fluorite",
   "氢氟酸": "AHF"
  },
- "note": "周报约每周四发布；共 3 期（2026-09-25–30 至 2026-11-13–19），缺期以周报原文为准。",
+ "note": "周报约每周四发布；共 4 期（2026-09-25–30 至 2026-11-27–12-03），缺期以周报原文为准。",
  "weeks": [
   {
    "week": "2026-09-25–30",
@@ -167,6 +167,58 @@
    "ac_plan_10k": 1223,
    "exports_r32_t": 4400.0,
    "url": "https://www.chempricehub.com/news/detail-weekly-review-of-refrigerants-quotations-for-fluorinated-refrigerants-remain-firm-market-trades-side-1r5easqh.html"
+  },
+  {
+   "week": "2026-11-27–12-03",
+   "published": "2026-12-03",
+   "prices": {
+    "R32": 64500,
+    "R410A": 55500,
+    "R134a": 64000,
+    "R125": 52500,
+    "R22": 17000,
+    "萤石": 3444,
+    "氢氟酸": 14990,
+    "R143a": 52000,
+    "R404A": 52500,
+    "R507": 53000
+   },
+   "chg": {
+    "R32": 0,
+    "R410A": 0,
+    "R134a": 0,
+    "R125": 0,
+    "R22": 0,
+    "萤石": 4,
+    "氢氟酸": -543,
+    "R143a": 0,
+    "R404A": 0,
+    "R507": 0
+   },
+   "operating": {
+    "R22": {
+     "rate": 66.0,
+     "output_kt": 15.2,
+     "approx": false
+    },
+    "R32": {
+     "rate": 40.0,
+     "output_kt": 3.43,
+     "approx": true
+    },
+    "R134a": {
+     "rate": 39.0,
+     "output_kt": 2.7,
+     "approx": true
+    }
+   },
+   "contracts": {
+    "R32": 65600,
+    "R410A": 60500
+   },
+   "ac_plan_10k": 1456,
+   "exports_r32_t": 4500.0,
+   "url": "https://www.chempricehub.com/news/detail-refrigerant-weekly-review-quotation-for-fluorinated-refrigerants-remains-firm-market-consolidates-we-c9za2973.html"
   }
  ]
 }
