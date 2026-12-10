@@ -366,8 +366,8 @@
     },
     {
      "date": "2026-12-07",
-     "change": "国巨、华新科12月调涨通用型MLCC，华新科0603部分最高+93%、0402涨三到五成，多款高容值产品限制接单",
-     "text_en": "Yageo and Walsin raise general-purpose MLCC prices in December; Walsin 0603 parts up as much as 93% and 0402 parts up 30-50%, with order limits on several high-capacitance parts"
+     "change": "国巨、华新科12月调涨通用型MLCC，华新科0603部分最高+93%、0402涨三到五成，多款高容值产品限制接单三星电机拒绝大客户降价要求，卖方市场确认；华新科计划今年下半年与明年各扩产 10%，国巨明年 MLCC/钽电容扩产 10–15%（Q2 投产）；交期约 40 周，三星电机全线 52 周。",
+     "text_en": "Yageo and Walsin raise general-purpose MLCC prices in December; Walsin 0603 parts up as much as 93% and 0402 parts up 30-50%, with order limits on several high-capacitance parts Samsung Electro-Mechanics refused major customers' price-cut requests, confirming a seller's market; Walsin plans 10% capacity expansion in each of H2 2026 and 2027, Yageo plans 10-15% MLCC/tantalum capacity expansion in 2027 (online in Q2); lead times about 40 weeks, Samsung Electro-Mechanics 52 weeks across the board."
     },
     {
      "date": "2026-12-08",
@@ -672,6 +672,11 @@
      "date": "2026-12-09",
      "change": "LME 三个月铜收 12,284 美元/吨（+1.0%），盘中一度 12,305.5 美元/吨；SHFE 铜主力夜盘收 93,650 元/吨（-0.60%）；上海现货升水回落至平水附近；洋山溢价 425 美元/吨（12-08）。",
      "text_en": "LME three-month copper closes at $12,284/t (+1.0%), touching $12,305.50 intraday; SHFE copper closes the night session at 93,650 yuan/t (-0.60%); Shanghai spot premiums fall back to near parity; Yangshan premium $425/t (Dec 8)."
+    },
+    {
+     "date": "2026-12-10",
+     "change": "LME 三个月铜 12-10 收约 12,116 美元/吨（较 12-09 的 12,284 跌约 1.4%），盘中一度跌超 2% 至 12,109 美元/吨；FOMC 鹰派点阵图后美元走强；LME 铜库存单日 -5,450 吨。",
+     "text_en": "LME three-month copper closed at about $12,116/t on Dec 10 (about -1.4% vs $12,284 on Dec 9), intraday down over 2% to $12,109/t as the dollar firmed after the Fed's hawkish dot plot; LME copper stocks fell 5,450 tons in a day."
     }
    ],
    "title": "铜价历史高位",
@@ -983,6 +988,11 @@
      "date": "2026-12-09",
      "change": "SK 海力士称 DRAM/HBM 供应实际已售罄至 2029 年；Gartner 预计 2026 年 DRAM 价格上涨 237%；三星 HBM4 均价拟同比涨约 150%（KB 证券 12-01）。",
      "text_en": "SK Hynix says DRAM and HBM supply is effectively sold out through 2029; Gartner expects DRAM prices to rise 237% in 2026; Samsung plans HBM4 average prices up about 150% YoY (KB Securities, Dec 1)."
+    },
+    {
+     "date": "2026-12-09",
+     "change": "合约与现货背离加剧：三星 Q4 DRAM 合约价再涨约 20%（全年累计约 3.74 倍），但 DDR5 16Gb 现货 12-07 报 57.10 美元（周 -4.8%），服务器 DDR5 32GB RDIMM 现货较 10-12 高点跌 37.5%；通用 NAND 合约价 11 月环比 -8%（23 个月首降）。",
+     "text_en": "Contract and spot prices diverged further: Samsung's Q4 DRAM contract prices rose about 20% (about 3.74x cumulative for the year), while DDR5 16Gb spot fell to $57.10 on Dec 7 (-4.8% w/w) and server DDR5 32GB RDIMM spot was down 37.5% from its Oct 12 high; general-purpose NAND contract prices fell 8% m/m in November (first decline in 23 months)."
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -3316,8 +3326,8 @@
     },
     {
      "date": "2026-12-10",
-     "change": "氟务在线 12-09：R32 主流 65,500 元/吨（n=4，持平）；国信证券 12-07：2027 年二代/三代制冷剂配额制度延续、主流三代制冷剂供需紧平衡。",
-     "text_en": "Fuwuzaixian Dec 9: R32 mainstream price 65,500 yuan/t (n=4, flat); Guosen Securities Dec 7: the 2027 quota system for second/third-generation refrigerants continues, with mainstream third-generation refrigerants in a tight supply-demand balance."
+     "change": "氟务在线 12-09：R32 主流 65,500 元/吨（n=4，持平）；国信证券 12-07：2027 年二代/三代制冷剂配额制度延续、主流三代制冷剂供需紧平衡。R32 华东主流市场 63,500–64,500 元/吨（ChemPriceHub 12-09 日报核实，持平）；氟务在线 12-10：R32 主流 65,500 元/吨（n=4/4）、R134a 65,000 元/吨、电子级氢氟酸 7,900 元/吨；ChemPriceHub 12-04–12-10 周截至 12-11 04:30 仍未发布。",
+     "text_en": "Fuwuzaixian Dec 9: R32 mainstream price 65,500 yuan/t (n=4, flat); Guosen Securities Dec 7: the 2027 quota system for second/third-generation refrigerants continues, with mainstream third-generation refrigerants in a tight supply-demand balance. R32 East China mainstream market at 63,500-64,500 yuan/t (verified in ChemPriceHub's Dec 9 daily, flat); Fuwuzaixian Dec 10: R32 mainstream 65,500 yuan/t (n=4/4), R134a 65,000 yuan/t, electronic-grade HF 7,900 yuan/t; ChemPriceHub's Dec 4-10 week still unpublished as of 04:30 on Dec 11."
     }
    ]
   },
@@ -6036,8 +6046,8 @@
     },
     {
      "date": "2026-12-07",
-     "change": "Fromm Electric 更新：ABB 安装产品 2027-01-04 调价（Steel City 线盒 7–11%、Kindorf/SuperStrut 支架 18–21%、其他商用 3–7%）；Eaton 电气美洲 2027-01-03 平均 +4–9%；nVent 电气连接 2027-01-01、Hoffman/数据方案 2027-02-01 平均 +6%；Lutron 全线 2027-01-31 平均 +5.5%。",
-     "text_en": "Fromm Electric update: ABB Installation Products reprices Jan 4, 2027 (Steel City boxes +7-11%, Kindorf/SuperStrut +18-21%, other commercial +3-7%); Eaton Electrical Americas averages +4-9% from Jan 3, 2027; nVent electrical connections Jan 1, 2027 and Hoffman/data solutions Feb 1, 2027 average +6%; Lutron averages +5.5% across the board from Jan 31, 2027."
+     "change": "Fromm Electric 更新：ABB 安装产品 2027-01-04 调价（Steel City 线盒 7–11%、Kindorf/SuperStrut 支架 18–21%、其他商用 3–7%）；Eaton 电气美洲 2027-01-03 平均 +4–9%；nVent 电气连接 2027-01-01、Hoffman/数据方案 2027-02-01 平均 +6%；Lutron 全线 2027-01-31 平均 +5.5%。新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价（幅度未披露）。",
+     "text_en": "Fromm Electric update: ABB Installation Products reprices Jan 4, 2027 (Steel City boxes +7-11%, Kindorf/SuperStrut +18-21%, other commercial +3-7%); Eaton Electrical Americas averages +4-9% from Jan 3, 2027; nVent electrical connections Jan 1, 2027 and Hoffman/data solutions Feb 1, 2027 average +6%; Lutron averages +5.5% across the board from Jan 31, 2027. Also added: Brady's full line up an average 7% from Jan 4, 2027, and NSI's price adjustment from Feb 8, 2027 (magnitude undisclosed)."
     }
    ]
   },
@@ -6119,7 +6129,7 @@
   {
    "id": "evt-nvidia-10q-delay-fy2027q3",
    "seeded": false,
-   "status": "已通知",
+   "status": "已落地",
    "status_note": "",
    "subcategories": [
     "芯片与半导体"
@@ -6137,8 +6147,49 @@
     },
     {
      "date": "2026-12-09",
-     "change": "截至 12-09 上午 EDGAR 仍无新 10-Q 提交；EDGAR 截止时点为美东 17:30（北京时间 12-10 06:30），逾期纳斯达克将发缺陷通知、60 天内提交合规计划；1,500 亿美元回购计划受威胁；司法部芯片转运案新增被告、涉案 25 亿美元。",
-     "text_en": "As of the morning of Dec 9, no new 10-Q has appeared on EDGAR; the EDGAR cutoff is 17:30 ET (06:30 Beijing, Dec 10), after which Nasdaq would issue a deficiency notice with 60 days to file a compliance plan; the $150bn buyback is at risk; the DOJ chip-diversion case adds a defendant, involving $2.5bn."
+     "change": "英伟达 12-09 美东 16:41 压线提交 FY2027 Q3 10-Q（截止前 49 分钟），营收 1,158.4 亿美元、数据中心 1,076 亿美元，无财务重述；两项内控重大缺陷未修复，CEO/CFO 认定披露控制无效；黄仁勋基本工资降至 1 美元；SEC、司法部、商务部及多州调查 Megaspeed 相关事项；供应承诺 3,900 亿美元、担保 1,180 亿美元。",
+     "text_en": "Nvidia filed its FY2027 Q3 10-Q at 16:41 ET on Dec 9 (49 minutes before the deadline), reporting revenue of $115.84B and data center revenue of $107.6B, with no restatement; two material weaknesses in internal control remain unremediated, and the CEO/CFO concluded disclosure controls were ineffective; Jensen Huang's base salary cut to $1; the SEC, DOJ, Commerce Department and several states are investigating Megaspeed-related matters; supply commitments of $390B and guarantees of $118B."
+    }
+   ]
+  },
+  {
+   "id": "evt-vertiv-megamod-hdx-2026",
+   "seeded": false,
+   "status": "已通知",
+   "status_note": "",
+   "subcategories": [
+    "液冷与热管理"
+   ],
+   "tags": [
+    "新品"
+   ],
+   "title": "Vertiv 推出 MegaMod HDX 液冷系统与 PowerNexus MV 中压 UPS",
+   "title_en": "Vertiv launches MegaMod HDX liquid cooling systems and PowerNexus MV medium-voltage UPS",
+   "timeline": [
+    {
+     "date": "2026-12-05",
+     "change": "Vertiv 推出 MegaMod HDX 高密度液冷系统与 PowerNexus MV 中压 UPS，面向高功率密度 AI 数据中心与大型数据中心电网集成；King Environmental 收购已于 10-26 完成交割（非 12-05 新闻）；阿联酋 Ras Al Khaimah 第二工厂 12-07 揭幕投产。",
+     "text_en": "Vertiv launched MegaMod HDX high-density liquid cooling systems and the PowerNexus MV medium-voltage UPS for high-density AI data centers and large data center grid integration; the King Environmental acquisition had already closed on Oct 26 (not a Dec 5 news item); the second UAE factory in Ras Al Khaimah was unveiled and started production on Dec 7."
+    }
+   ]
+  },
+  {
+   "id": "evt-texas-dc-audit-2026",
+   "seeded": false,
+   "status": "已通知",
+   "status_note": "",
+   "subcategories": [],
+   "tags": [
+    "数据中心",
+    "政策"
+   ],
+   "title": "得州结束数据中心环评许可冻结、ERCOT 审计报告递交 PUCT",
+   "title_en": "Texas ends data center environmental permit freeze; ERCOT files audit reports with PUCT",
+   "timeline": [
+    {
+     "date": "2026-12-10",
+     "change": "TCEQ 解除 9-21 以来数据中心环评许可冻结；ERCOT 两份审计报告（Batch Zero 资格核查、社区影响评估）递交 PUCT，12-17 公开会议讨论；75MW 以上新负荷并网暂停仍未解除；ERCOT 拟快速放行 9 个数据中心（约 5GW）。",
+     "text_en": "TCEQ lifted the data center environmental permitting freeze in place since Sep 21; ERCOT filed two audit reports (Batch Zero eligibility verification and community impact review) with the PUCT for discussion at its Dec 17 open meeting; the energization pause for loads of 75MW and above remains; ERCOT seeks to fast-track nine data centers (about 5GW)."
     }
    ]
   }
@@ -6152,5 +6203,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-09"
+ "updated": "2026-12-11"
 }
