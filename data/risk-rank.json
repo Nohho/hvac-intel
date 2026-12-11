@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "window_days": 30,
   "items": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "name": "IGBT Modules",
-      "score": 74,
-      "hits": 27,
+      "score": 77,
+      "hits": 28,
       "sample": "富昌电子 11 月报告：英飞凌 IGBT 交期 14–52 周、安森美 15–52 周以上，价格全面上行；AI 数据中心高压供电架构落地是新增需求主因（富昌电子/OFweek 12"
     },
     {
@@ -24,19 +24,19 @@
       "name": "Circuit Breakers",
       "score": 58,
       "hits": 20,
-      "sample": "Fromm 12-07 更新新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价；nVent Hoffman/数据方案 2027-02-0"
+      "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Contactors",
       "score": 58,
       "hits": 20,
-      "sample": "Fromm 12-07 更新新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价；nVent Hoffman/数据方案 2027-02-0"
+      "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Relay",
       "score": 58,
       "hits": 20,
-      "sample": "Fromm 12-07 更新新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价；nVent Hoffman/数据方案 2027-02-0"
+      "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Hot Roll Steel, Coil & Sheet",
@@ -52,45 +52,45 @@
     },
     {
       "name": "Transformers (Large)",
-      "score": 43,
+      "score": 44,
       "hits": 20,
-      "sample": "Fromm 12-07 更新新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价；nVent Hoffman/数据方案 2027-02-0"
+      "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Transformers (Small)",
-      "score": 43,
+      "score": 44,
       "hits": 20,
-      "sample": "Fromm 12-07 更新新增 Brady 全线 2027-01-04 平均 +7%、NSI 2027-02-08 调价；nVent Hoffman/数据方案 2027-02-0"
+      "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "模拟与电源 IC / MCU",
-      "score": 42,
-      "hits": 14,
+      "score": 39,
+      "hits": 13,
       "sample": "ST 第四轮调价确认：TrendForce 11-24 报道，11-04 客户函称部分产品自 2027-01-01 起涨价（幅度与料号未公开），前三轮分别于 4-26、6-28、8"
     },
     {
       "name": "存储器",
-      "score": 35,
+      "score": 33,
       "hits": 27,
-      "sample": "三星 Q4 DRAM 合约价再涨约 20%（全年累计约 3.74 倍），但现货 DDR5 16Gb 12-07 报 57.10 美元（周 -4.8%），服务器 DDR5 32GB "
+      "sample": "三星 Q4 DRAM 合约价再涨约 20%（全年累计约 3.74 倍），但现货 DDR5 16Gb 12-11 报 55.00 美元（-1.49%，30 日 -8.7%），服务器 "
     },
     {
       "name": "Copper & Silver",
       "score": 31,
       "hits": 31,
-      "sample": "LME 三个月铜 12-10 收约 12,116 美元/吨（较 12-09 的 12,284 跌约 1.4%，金十数据），盘中一度跌超 2% 至 12,109 美元/吨；LME 铜"
+      "sample": "LME 三个月铜 12-11 盘中跌破 12,000 美元至 11,931 美元（-1.52%），尾盘回升至约 12,028–12,054 美元（较 12-10 的 12,112 "
     },
     {
       "name": "Aluminum Fin Stock",
       "score": 30,
       "hits": 30,
-      "sample": "LME 三个月铝 12-10 收 2,755 美元/吨（-58 美元）；沪铝主力 12-10 日盘跌 1.65%；铝锭社会库存 44.5 万吨（截至 12-07，连续三周回升）（路"
+      "sample": "LME 三个月铝 12-11 约 2,724 美元/吨（-1.1%）；沪铝主力 12-11 收 19,225 元/吨（-2.9%），周跌 8.3%，为 2021 年 10 月以来最"
     },
     {
       "name": "Refrigerant",
       "score": 30,
       "hits": 30,
-      "sample": "R32 华东主流市场 63,500–64,500 元/吨（ChemPriceHub 12-09 日报，持平）、大厂参考价 65,500 元/吨，R32 开工率约 40%；氟务在线 "
+      "sample": "ChemPriceHub 12-04–12-10 周报（12-10 发布）：R32 华东主流 63,500–64,500 元/吨（持平）、大厂出厂 65,500 元/吨，开工率约 "
     }
   ]
 }
