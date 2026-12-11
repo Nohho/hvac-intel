@@ -1,0 +1,1231 @@
+{
+  "meta": {
+    "date": "2026-12-12",
+    "schema_version": "v0.6",
+    "source_briefing": "briefs/2026-12-12-hvac-cdu-morning-briefing.md",
+    "note": "周六早报。头条三件：英伟达 10-Q 后续（新增 8 起诉讼、黄仁勋国会听证承认芯片转运）；美联储加息后市场抛售、铜铝回落；Nscale 暂停 450 亿美元 Anthropic 项目、ERCOT 审计出炉。关税政策排查：窗口内无新增定案政策（CBAM 扩围 12-09 获 COREPER 批准妥协文本、未生效）。事件库：新增 Nscale 暂停事件；SEC 调查事件由传闻改为已生效；追加 timeline（铜、DRAM、制冷剂、稀土、英伟达 10-Q/国会听证、得州审计、PCB/CCL）。Tier B 第 13 批：3 项 hit（照明 LED 新发现；水泵、其他辅料为已报延续），其余 4 项无异常、4 项仅弱相关。冷媒现货：ChemPriceHub 12-04–12-10 周报已发布（R32 华东 63,500–64,500 持平）；R410A 出厂预测 55,500；氟务在线 12-11 电子级氢氟酸主流 9,500（n=4/4，报价企业构成变化）。"
+  },
+  "daily_report": {
+    "title": "HVAC / 液冷 CDU 行业情报早报（2026-12-12 · 周六）",
+    "date": "2026-12-12",
+    "body_file": "briefs/2026-12-12-hvac-cdu-morning-briefing.md",
+    "headlines": [
+      "英伟达 10-Q 后续发酵：新增 8 起诉讼、黄仁勋国会听证承认芯片转运中国，NVDA 12-10 跌 5.46%",
+      "美联储加息后市场抛售、铜铝双双回落：LME 铜 12-11 盘中跌破 12,000 美元，沪铝周跌 8.3% 为 2021 年 10 月以来最大周跌幅",
+      "Nscale 暂停 450 亿美元 Anthropic 数据中心项目、ERCOT 审计取消 18 个项目资格"
+    ]
+  },
+  "hotspot_events": [
+    {
+      "id": "evt-20261212-01",
+      "title": "英伟达 10-Q 后续发酵：新增 8 起诉讼、黄仁勋国会听证承认芯片转运中国",
+      "heat": 88,
+      "heat_reason": "10-Q 披露新增 8 起诉讼、出口管制罚款或属重大，黄仁勋国会听证承认芯片转运，AI 龙头治理与合规风险升级",
+      "tags": [
+        "影响BOM"
+      ],
+      "date": "2026-12-10",
+      "event_id": "evt-nvidia-10q-delay-fy2027q3",
+      "severity": "中",
+      "section": "头条事件",
+      "sources": [
+        {
+          "outlet": "Hagens Berman",
+          "date": "2026-12-11",
+          "url": "https://www.globenewswire.com/news-release/2026/12/11/3420004/32716/en/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-after-delayed-form-10-q-reveals-possible-material-export-fines-multi-agency-probes-and-restatement-risk-am.html",
+          "first_party": false
+        },
+        {
+          "outlet": "Post-Cutoff",
+          "date": "2026-12-10",
+          "url": "https://postcutoff.com/e/2026-12-10-jensen-huang-house-intelligence-classified-hearing/",
+          "first_party": false
+        },
+        {
+          "outlet": "Quant Markets Digest",
+          "date": "2026-12-10",
+          "url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-10/",
+          "first_party": false
+        }
+      ],
+      "summary": "英伟达 10-Q 披露新增 8 起诉讼（3 起证券集体诉讼、5 起股东派生诉讼），正审查涉某无名客户的台湾交付是否合规，相关出口管制罚款“合理可能”且或属重大；黄仁勋 12-10 出席众议院情报委员会闭门听证，承认芯片被转运至中国，提出“英伟达保留系统所有权”新模式，议员仍不满意；NVDA 12-10 收跌约 5.46%、12-11 收 127.39 美元（+1.45%）。",
+      "numbers": [
+        "8 起新诉讼",
+        "NVDA 12-10 -5.46%",
+        "127.39 美元"
+      ],
+      "related_warnings": [
+        "warn-20261212-04"
+      ]
+    },
+    {
+      "id": "evt-20261212-02",
+      "title": "美联储加息后市场抛售、铜铝双双回落",
+      "heat": 86,
+      "heat_reason": "FOMC 加息后点阵图暗示 2027 年再加两次，CPI 符合预期仍触发美股大跌，铜铝同步回落、沪铝周跌幅创 2021 年 10 月以来最大",
+      "tags": [
+        "影响BOM"
+      ],
+      "date": "2026-12-11",
+      "event_id": "evt-copper-high",
+      "severity": "中",
+      "section": "头条事件",
+      "sources": [
+        {
+          "outlet": "美联储",
+          "date": "2026-12-09",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "first_party": true
+        },
+        {
+          "outlet": "SMM",
+          "date": "2026-12-11",
+          "url": "https://news.metal.com/newscontent/6FMDDL7SZ4GJJEFIM75M3Z7RV5YTMET5JOEIG5A-sticky-inflation-and-rate-hike-expectations-keep-copper-prices-consolidating-on-a-subdued-note-smm-copper-morning-meeting-minutes",
+          "first_party": false
+        },
+        {
+          "outlet": "RubeFinance",
+          "date": "2026-12-10",
+          "url": "https://rubefinance.com/news/november-cpi-37-percent-core-29-fed-january-hike/",
+          "first_party": false
+        }
+      ],
+      "summary": "FOMC 12-09 加息 25bp 至 4.00–4.25%，点阵图暗示 2027 年再加两次；11 月 CPI 环比 -0.1%、同比 +3.7%，均符合预期，但公布当日美股大跌（道指 -3.13%）；LME 铜 12-11 盘中跌破 12,000 美元、收约 12,030 美元，沪铜 92,180 元/吨（-1.61%）；LME 铝约 2,724 美元，沪铝 19,225 元/吨（-2.9%，周跌 8.3%）。",
+      "numbers": [
+        "LME 铜约 12,030 美元/吨",
+        "沪铜 92,180 元/吨（-1.61%）",
+        "沪铝 19,225 元/吨（-2.9%）",
+        "道指 -3.13%"
+      ],
+      "related_warnings": [
+        "warn-20261212-01",
+        "warn-20261212-05",
+        "warn-20261212-06"
+      ]
+    },
+    {
+      "id": "evt-20261212-03",
+      "title": "Nscale 暂停 450 亿美元 Anthropic 数据中心项目、得州 ERCOT 审计出炉",
+      "heat": 84,
+      "heat_reason": "450 亿美元 AI 数据中心项目因融资未落实暂停，叠加得州并网审计收紧，AI 建设融资与电力双重瓶颈信号明确",
+      "tags": [
+        "影响BOM"
+      ],
+      "date": "2026-12-09",
+      "event_id": "evt-nscale-anthropic-pause",
+      "severity": "中",
+      "section": "头条事件",
+      "sources": [
+        {
+          "outlet": "Morningstar",
+          "date": "2026-12-09",
+          "url": "https://www.morningstar.com/news/dow-jones/2026120910761/nscale-pauses-anthropic-data-center-project-amid-cash-crunch",
+          "first_party": false
+        },
+        {
+          "outlet": "Chip Dispatch",
+          "date": "2026-12-11",
+          "url": "https://chipdispatch.com/articles/nscale-pauses-west-virginia-ai-campus-as-45b-anthropic-deal-hangs-financing-dead",
+          "first_party": false
+        },
+        {
+          "outlet": "SRN News",
+          "date": "2026-12-10",
+          "url": "https://srnnews.com/ercot-review-of-texas-data-centers-disqualifies-18-projects/",
+          "first_party": false
+        }
+      ],
+      "summary": "Nscale 12-09 宣布西弗吉尼亚 Monarch Compute 园区“分阶段暂停”，因项目融资尚未全部落实、预计 2027 年 Q1 融资关闭后复工，FT 称须在 2027 年 2 月前完成融资、否则 Anthropic 可终止约占其积压订单 40% 的 450 亿美元租约；得州 ERCOT 12-10 审计取消 18 个项目资格、认定 234 个拟建数据中心项目可行，开发商预计 2032 年合计峰值需求 184.3GW。",
+      "numbers": [
+        "450 亿美元",
+        "184.3GW",
+        "18 个项目被取消资格"
+      ],
+      "related_warnings": [
+        "warn-20261212-10",
+        "warn-20261212-38"
+      ]
+    }
+  ],
+  "industry_updates": [
+    {
+      "title": "江森自控董事会批准 90 亿美元股票回购授权",
+      "detail": "江森自控 12-09 董事会批准 90 亿美元回购授权（接续 2025 年授权，旧授权余 32 亿美元、无到期日），同日宣布季度股息 0.40 美元/股、2027-01-15 派发（江森自控投资者关系官网 12-09）",
+      "event_id": "",
+      "first_party": true,
+      "source": "江森自控投资者关系官网",
+      "url": "https://investors.johnsoncontrols.com/news/news-details/2026/Johnson-Controls-Announces-9-Billion-Share-Repurchase-Program/default.aspx"
+    },
+    {
+      "title": "美的 2027 年度科技发布会：双核双系统中央空调首发",
+      "detail": "美的 12-09 举办 2027 年度科技发布会，全球首发双核双系统中央空调（双压缩机、双电控架构）与集成阀岛技术，首提“得冷率”概念（理想家 V 在 16kW 外机、1.1 米极限机位实测得冷率 83%，企业自测口径）（21 经济网 12-09）",
+      "event_id": "",
+      "first_party": false,
+      "source": "21 经济网",
+      "url": "https://www.21jingji.com/article/20261209/herald/d06a1cd331ff6829226437371b93cea7.html"
+    },
+    {
+      "title": "海尔智家数据中心板块年累计销售额同比 +133%",
+      "detail": "海尔智家 IDCC2026（12-10～11）展出“风液同源”全栈方案，数据中心板块年累计销售额同比 +133%；东南亚某智算集群首批 144 台风冷磁悬浮机组已发货，总制冷量约 266MW、可在 48℃ 环境稳定运行（制冷快报 12-11）",
+      "event_id": "",
+      "first_party": false,
+      "source": "制冷快报",
+      "url": "https://bao.hvacr.cn/202612_2121184.html"
+    },
+    {
+      "title": "Vertiv 阿联酋哈伊马角第二座制造工厂揭幕",
+      "detail": "Vertiv 阿联酋哈伊马角第二座制造工厂 12-07 揭幕，生产 PowerBar 模块化母线配电系统，区域相关产能预计提升 120%，服务 AI/云/超大规模数据中心需求（Vertiv 官网 12-08）",
+      "event_id": "",
+      "first_party": true,
+      "source": "Vertiv 官网",
+      "url": "https://www.vertiv.com/en-in/about/news-and-events/news-releases/2026/vertiv-expands-uae-power-manufacturing-capacity-to-support-growing-ai-and-digital-infrastructure-demand/"
+    },
+    {
+      "title": "同飞股份拟投约 6.5 亿元建智算液冷温控项目",
+      "detail": "同飞股份拟投资约 6.5 亿元建设智算液冷温控项目（12-09 公告，用地约 155 亩，开工后 24 个月内竣工投产；尚需股东会审议，存在延期/变更/终止风险）（证券日报网 12-10）",
+      "event_id": "",
+      "first_party": false,
+      "source": "证券日报网",
+      "url": "https://stock.10jqka.com.cn/20261210/c682741872.shtml"
+    },
+    {
+      "title": "日立 R474B 冷媒冷凝机组 2027 年 1 月起接受订货",
+      "detail": "日立 12-08 宣布对应绿色冷媒 R474B 的冷凝机组 2027 年 1 月起接受订货，GWP 较传统 R448A 低 99% 以上，适用外气温上限由 40℃ 扩至 47℃，且不属于日本《氟排放抑制法》管制的氟利昂类（日立环球生活方案公告 12-08）",
+      "event_id": "",
+      "first_party": false,
+      "source": "日立环球生活方案公告",
+      "url": "https://e-kuki.net/blog/r474b-condensing-unit-2027/"
+    }
+  ],
+  "siphon_effects": [
+    {
+      "material": "存储器",
+      "event_id": "evt-dram-hbm-shortage",
+      "detail": "合约与现货背离加剧：三星 Q4 DRAM 合约价再涨约 20%（全年累计约 3.74 倍），但 DDR5 16Gb 现货 12-11 报 55.00 美元（-1.49%，30 日 -8.7%）；SK 海力士与 14 家大客户签五年长协、锁定 2027–2028 年逾 50% 产能；通用 NAND 合约价 11 月环比 -8%（23 个月首降）（TrendForce 12-08、DRAMeXchange 12-11）",
+      "source": "DRAMeXchange",
+      "tags": [
+        "影响BOM"
+      ]
+    },
+    {
+      "material": "MLCC",
+      "event_id": "evt-mlcc-price-hike",
+      "detail": "缺货由 GPU 板蔓延至 CPU 供电电路与网络设备，预计持续至 2027 年上半年；华新科 0603 单品报价最高 +93%、0402 涨三到五成；交期约 40 周（常态约 12 周），三星电机全线 52 周；TrendForce 预计 2027 年 Q1 部分 MLCC 合约价上涨（TrendForce 11-30、经济日报 12-07）",
+      "source": "TrendForce",
+      "tags": [
+        "影响BOM"
+      ]
+    },
+    {
+      "material": "PCB/CCL",
+      "event_id": "evt-pcb-ccl-price-hike-2",
+      "detail": "电子布 12 月再涨（7628 厚布 +1~1.5 元/米、薄布 +2.5~3 元/米），行业预计 CCL 供应紧至 2027 年；松下湖口 MEGTRON 厂截至 12-03 仍无复产时间表，苏州 MEGTRON 一期 12 月量产对冲；松下通知部分一般多层板用 CCL 自 2027 年 1 月出货起 +200%（新华财经 12-07、前途科技 12-09）",
+      "source": "新华财经",
+      "tags": [
+        "影响BOM"
+      ]
+    },
+    {
+      "material": "功率半导体",
+      "event_id": "evt-infineon-ai-power-shortage-2027",
+      "detail": "英飞凌 CEO 12-03 称 AI 数据中心功率半导体供需紧张将持续至 2027 年，2027 财年数据中心电源收入指引近 40 亿欧元（2026 财年约 22 亿）；富昌电子 11 月报告：英飞凌 IGBT 交期 14–52 周、安森美 15–52 周以上（DIGITIMES 12-03、富昌电子/OFweek 12-02）",
+      "source": "DIGITIMES",
+      "tags": [
+        "影响BOM"
+      ]
+    },
+    {
+      "material": "铜",
+      "event_id": "evt-copper-high",
+      "detail": "LME 三个月铜 12-11 盘中跌破 12,000 美元至 11,931 美元，尾盘回升至约 12,028–12,054 美元，周跌 -3.36%；沪铜主力 12-11 收 92,180 元/吨（-1.61%）；LME 铜库存截至 12-09 约 330,000 吨（路透/SMM 12-11）",
+      "source": "SMM",
+      "tags": [
+        "影响BOM"
+      ]
+    },
+    {
+      "material": "铝",
+      "event_id": "",
+      "detail": "LME 三个月铝 12-11 约 2,724 美元/吨（-1.1%）；沪铝主力 12-11 收 19,225 元/吨（-2.9%），周跌 8.3%，为 2021 年 10 月以来最大周跌幅；SMM A00 12-10 报 20,860 元/吨（-560，连续第 7 日下跌）（SMM/路透 12-11）",
+      "source": "SMM",
+      "tags": [
+        "影响BOM"
+      ]
+    }
+  ],
+  "cross_industry": [
+    {
+      "industry": "消费电子",
+      "event_id": "evt-dram-hbm-shortage",
+      "detail": "IDC 预计 2027 年全球智能手机出货 9.53 亿部（同比 -12.6%，2012 年以来首次跌破 10 亿部），PC 出货 2.27 亿台（同比 -11.2%，2005 年以来最低）；存储价格最早 2028 年下半年才企稳，约一半 DRAM/NAND 产能已被多年长期协议锁定（IDC 12-02 预测，12-09 见报）",
+      "source": "IDC"
+    },
+    {
+      "industry": "消费电子",
+      "event_id": "evt-dram-hbm-shortage",
+      "detail": "存储涨价倒逼 PC/手机降规：华硕称部分入门与中端 PC 或由 16GB 内存降至 8GB；惠普称存储占 PC 物料成本由财年初 15%～18% 升至 Q4 近 40%；戴尔称 DRAM 价格 6 个月涨近 5.5 倍至 2.39 美元/Gb（VLSI.kr 汇总约 12-04）",
+      "source": "VLSI.kr"
+    },
+    {
+      "industry": "汽车/新能源",
+      "event_id": "",
+      "detail": "欧盟混动配额 (EU) 2026/2614 于 12-01 生效，中国配额 191,780 辆（第一期 86,301 辆），超配额不得进口；比亚迪匈牙利塞格德工厂 2027 年投产（年产能 30 万辆），并确认收购 Ineos 法国 Hambach 工厂进入独家谈判；中国品牌 10 月占欧洲新车市场 13.6%（Morningstar 12-03、路透 12-06）",
+      "source": "Morningstar"
+    },
+    {
+      "industry": "稀土/磁钢",
+      "event_id": "evt-goldman-prnd-gap-2027",
+      "detail": "氧化镨钕 12-11 报 741,000 元/吨（+1,000，Mysteel），SMM 周评周中上调至 740,000–742,000 元/吨；欧盟 12-09 通过 DiversifyEU 方案，2027 年拨 5,000 万欧元支持采购中国以外稀土磁体（Mysteel/SMM 12-11）",
+      "source": "Mysteel"
+    }
+  ],
+  "supplier_updates": [
+    {
+      "category": "铜",
+      "company": "",
+      "detail": "LME 三个月铜 12-11 盘中跌破 12,000 美元至 11,931 美元（-1.52%），尾盘回升至约 12,028–12,054 美元（较 12-10 的 12,112 跌约 0.5%–0.7%），周跌 -3.36%；沪铜主力 12-11 收 92,180 元/吨（-1.61%）；LME 铜库存截至 12-09 约 330,000 吨（较上周五 -9,000 吨）（路透/SMM 12-11）",
+      "event_id": "evt-copper-high",
+      "subcategories": [
+        "Copper & Silver"
+      ],
+      "tags": [
+        "影响BOM",
+        "原材料"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "铝",
+      "company": "",
+      "detail": "LME 三个月铝 12-11 约 2,724 美元/吨（-1.1%）；沪铝主力 12-11 收 19,225 元/吨（-2.9%），周跌 8.3%，为 2021 年 10 月以来最大周跌幅；SMM A00 铝 12-10 报 20,860 元/吨（-560，连续第 7 日下跌）；铝锭社会库存 12-10 约 430,000 吨（路透/SMM 12-11）",
+      "event_id": "",
+      "subcategories": [
+        "Aluminum Fin Stock"
+      ],
+      "tags": [
+        "影响BOM",
+        "原材料"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "制冷剂",
+      "company": "",
+      "detail": "ChemPriceHub 12-04–12-10 周报（12-10 发布）：R32 华东主流 63,500–64,500 元/吨（持平）、大厂出厂 65,500 元/吨，开工率约 40%、周产量 3,430 吨，本周出口 4,500 吨（+100 吨）；R410A 出厂预测 55,500 元/吨；R22 大厂 20,000–24,000、主流 17,000 元/吨；工业无水氢氟酸华东 12 月主流到货价 14,300–14,400 元/吨；氟务在线 12-10：R32 主流 65,500（n=4/4）、R134a 65,000（n=3/4）；12-11 电子级氢氟酸主流 9,500（n=4/4）（ChemPriceHub 12-10、氟务在线 12-10～11）",
+      "event_id": "evt-refrigerant-q4-price-up",
+      "subcategories": [
+        "Refrigerant"
+      ],
+      "tags": [
+        "影响BOM",
+        "原材料"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "低压电气",
+      "company": "",
+      "detail": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON 6.0%、CADDY WBT 12.6%）；Eaton 2027-01-03 平均 +4–9%；ABB 安装产品 2027-01-04（Steel City 7–11%、Kindorf/SuperStrut 18–21%）、Brady 全线 2027-01-04 平均 +7%；Lutron 2027-01-31 平均 +5.5%（动因明确写存储芯片与 PCB 成本上升）；nVent Hoffman 2027-02-01 平均 +6%、NSI 2027-02-08；英国 SBS 清单：Danfoss 2027-01-01 +3.5%–4.5%（Fromm Electric 12-07、SBS 12 月清单）",
+      "event_id": "evt-na-lv-electrical-jan-2027-hikes",
+      "subcategories": [
+        "Circuit Breakers",
+        "Contactors",
+        "Relay",
+        "Transformers (Large)",
+        "Transformers (Small)"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "被动元件",
+      "company": "",
+      "detail": "三星电机拒绝大客户降价要求，卖方市场确认；国巨、华新科通用型 MLCC 调涨延续，0603 单品最高 +93%、0402 涨三到五成；华新科计划今年下半年与明年各扩产 10%，国巨明年扩产 10–15%（Gate/BigGo 12-07–08）；窗口内（12-09～11）无新调价函；TrendForce 预计 2027 年 Q1 部分 MLCC 合约价上涨，日韩大厂 2027 年几乎无新增产能（TrendForce 11-30、NSTechnology 12-02）",
+      "event_id": "evt-mlcc-price-hike",
+      "subcategories": [
+        "电容"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "存储器",
+      "company": "",
+      "detail": "三星 Q4 DRAM 合约价再涨约 20%（全年累计约 3.74 倍），但现货 DDR5 16Gb 12-11 报 55.00 美元（-1.49%，30 日 -8.7%），服务器 DDR5 32GB RDIMM 现货较 10-12 高点跌 37.5%；SK 海力士与 14 家大客户签五年长协、锁定 2027–2028 年逾 50% 产能；Bernstein 12-07 下调美光评级（目标价 1,300→760 美元）；美光将于 12-17 发布财报（TrendForce 12-08、DRAMeXchange 12-11）",
+      "event_id": "evt-dram-hbm-shortage",
+      "subcategories": [
+        "存储器"
+      ],
+      "tags": [
+        "影响BOM",
+        "价格"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "功率半导体",
+      "company": "",
+      "detail": "富昌电子 11 月报告：英飞凌 IGBT 交期 14–52 周、安森美 15–52 周以上，价格全面上行；AI 数据中心高压供电架构落地是新增需求主因（富昌电子/OFweek 12-02）；英飞凌 CEO 12-03 称 AI 数据中心功率半导体供需紧张将持续至 2027 年，2027 财年数据中心电源收入指引近 40 亿欧元（DIGITIMES 12-03）",
+      "event_id": "evt-infineon-ai-power-shortage-2027",
+      "subcategories": [
+        "IGBT Modules"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "PCB/CCL",
+      "company": "",
+      "detail": "IPC 11-18 将预警由涨价升级为缺货；松下通知部分一般多层板用 CCL 自 2027 年 1 月出货起 +200%；松下湖口 MEGTRON 厂截至 12-03 仍无复产时间表；三井金属 12 月出货起超薄铜箔 +30%（IPC/前途科技 12-09）；电子布 12 月再涨（7628 厚布 +1~1.5 元/米、薄布 +2.5~3 元/米），行业预计 CCL 供应紧至 2027 年；松下苏州 MEGTRON 一期 12 月量产对冲（新华财经 12-07）",
+      "event_id": "evt-panasonic-hsinchu-fire-ccl",
+      "subcategories": [
+        "PCB Boards"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "稀土/钕铁硼",
+      "company": "",
+      "detail": "氧化镨钕 12-11 报 741,000 元/吨（+1,000，Mysteel），SMM 周评周中上调至 740,000–742,000 元/吨；氧化镝回落至 1,450–1,480 元/千克，氧化铽反弹至 6,500–6,550 元/千克；钕铁硼毛坯跟涨；欧盟 12-09 通过 DiversifyEU 方案，2027 年拨 5,000 万欧元支持采购中国以外稀土磁体（Mysteel/SMM 12-11）",
+      "event_id": "evt-goldman-prnd-gap-2027",
+      "subcategories": [
+        "Magnets"
+      ],
+      "tags": [
+        "影响BOM",
+        "价格"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "Tier B 轮查",
+      "company": "",
+      "detail": "第 13 批 3 项 hit：照明——LED 全链涨价扩散，2025-08 至 2026-12-07 累计超 30 家企业官宣调价，芯片端累计约 +40%、终端涨幅 3%–20%（恒彩电子 2026-12-07 汇总，二手口径）；水泵与过滤——Wilo +7.5% 12-15 生效；其他辅料——12 月北美 PHCP-PVF 涨价（Mill-Rose +5%–6%、Seal-Tite 平均 +8%、Southwark +8%、Fayette Nipple +13%）",
+      "event_id": "",
+      "subcategories": [
+        "Lighting",
+        "水泵与过滤",
+        "其他辅料"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "Tier B 轮查",
+      "company": "",
+      "detail": "第 13 批其余 8 项：排查无异常 4 项——Capacitors（本批口径）、Filters, Air、Panels、Seals；仅弱相关 4 项——Deluge Valves、Globe Valves（JCI 水与机械消防产品 +4% 12-07 生效、Apollo 阀门 +4%–8%）、Thermostats（温控器线缆降价，非本体）、Uncategorized Rubber Products（天然橡胶期货高位、轮胎涨价，暖通橡胶制品本身无消息）",
+      "event_id": "",
+      "subcategories": [
+        "Capacitors",
+        "Filters, Air",
+        "Panels",
+        "Seals",
+        "Deluge Valves",
+        "Globe Valves",
+        "Thermostats",
+        "Uncategorized Rubber Products"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    },
+    {
+      "category": "钢材",
+      "company": "",
+      "detail": "延续（12-07～08 核实）：Nucor 热卷 11-30 报 1,345 美元/短吨（+$15），连续第 19 周上调；SSAB 拟将板材基价上调至少 60 美元/吨，适用于 2027-01-03 起确认发运的新现货订单；螺纹钢全国均价 12-07 报 3,215 元/吨（普遍跌 10-20 元/吨），供需双弱（Steel Market Update 11-30、Mysteel 12-07）",
+      "event_id": "",
+      "subcategories": [
+        "Hot Roll Steel, Coil & Sheet",
+        "Plate - Steel"
+      ],
+      "tags": [
+        "影响BOM",
+        "原材料"
+      ],
+      "type": "价格"
+    },
+    {
+      "category": "阀件",
+      "company": "",
+      "detail": "延续：美国 12 月 PHCP-PVF 涨价清单：Apollo 阀门 +4-8%、Anvil/ASC 阀门等 +5-38%、江森自控水与机械消防产品 +4%，12-07 生效；Mill-Rose +5%–6%、Seal-Tite 平均 +8%、Southwark +8%、Fayette Nipple +13%，12-01 起分批生效（Supply House Times 12 月清单）",
+      "event_id": "",
+      "subcategories": [
+        "Gate Valves"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "连接器与线束",
+      "company": "",
+      "detail": "美国铜线缆价格同比 +25.5%（10 月 PPI 口径，12-01 报道）；连接器综合交期 12-21 周，大电流电源连接器 22-32 周；Supplyframe 互连价格指数 10 月 169.5（同比 +28.9%）（neuron.expert 12-01、Supplyframe 11-11～12）",
+      "event_id": "evt-ai-server-connector-squeeze",
+      "subcategories": [
+        "连接器与线束"
+      ],
+      "tags": [
+        "影响BOM",
+        "涨价"
+      ],
+      "type": "涨价"
+    },
+    {
+      "category": "压缩机",
+      "company": "",
+      "detail": "窗口内无新动态；丹佛斯 MT22~MT160 停产最后下单日 2026-12-30 临近，由 MTZ 替代（Danfoss 官网 Tech Insider 2026 年 11 月版）；英国 SBS 清单：Danfoss 2027-01-01 +3.5%–4.5%",
+      "event_id": "evt-danfoss-mt-eol-2026",
+      "subcategories": [
+        "Rotary Compressors",
+        "Reciprocating Compressors"
+      ],
+      "tags": [
+        "影响BOM",
+        "公司动态"
+      ],
+      "type": "公司动态"
+    },
+    {
+      "category": "制冷剂/制冷剂油",
+      "company": "",
+      "detail": "窗口内无新动态",
+      "event_id": "",
+      "subcategories": [
+        "Refrigerant Oil"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    },
+    {
+      "category": "电机/风机/水泵与散热器",
+      "company": "",
+      "detail": "窗口内无新调价函",
+      "event_id": "",
+      "subcategories": [
+        "Small Motors: Fan Motors",
+        "Axial Fans",
+        "Water Pumps"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    },
+    {
+      "category": "阀件与换热器",
+      "company": "",
+      "detail": "窗口内无新动态",
+      "event_id": "",
+      "subcategories": [
+        "Control Valves",
+        "Microchannel",
+        "Tube & Fin Coils",
+        "Shell & Tube"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    },
+    {
+      "category": "传感器与仪表",
+      "company": "",
+      "detail": "窗口内无新动态",
+      "event_id": "",
+      "subcategories": [
+        "Sensor"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    },
+    {
+      "category": "PCBA板卡",
+      "company": "",
+      "detail": "窗口内无独立动态；PCB/CCL 紧张为直接驱动（见 PCB/CCL 条）",
+      "event_id": "",
+      "subcategories": [
+        "PCBA板卡",
+        "时钟/晶振/FPGA"
+      ],
+      "tags": [
+        "排查无异常"
+      ],
+      "type": "排查无异常"
+    }
+  ],
+  "warnings": [
+    {
+      "id": "warn-20261212-01",
+      "title": "铜价震荡、近月供应仍紧",
+      "urgency": "中",
+      "impact": "铜/银",
+      "action": "单日波动不等于趋势反转，近月用量分批锁价、拉长锁价窗口；仍盯 LME 库存与进口到货节奏。",
+      "trigger": "路透/SMM 12-11",
+      "deadline": "2026-12-11",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-02",
+      "title": "安森美功率器件交期逾50周、分配仅约七成",
+      "urgency": "高",
+      "impact": "芯片与半导体",
+      "action": "核查安森美/ST/英飞凌/TI料号交期与分配，2027年Q1前完成锁价谈判，启动第二来源与替代认证。",
+      "trigger": "Future Electronics 11 月报告 12-03 转述 + 英飞凌 CEO 12-02 表态 + 安森美 CFO 12-01 UBS 会议",
+      "deadline": "2026-12-02",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-03",
+      "title": "存储合约价分化、三星 DRAM Q4 再涨约 20%",
+      "urgency": "高",
+      "impact": "存储器",
+      "action": "服务器 DRAM 长协照旧提前锁定，消费级 DRAM 与 NAND 暂缓追高、按季度议价，核查 DDR4/DDR5 替代料号与库存覆盖。",
+      "trigger": "ETNews 12-08 + Bernstein 12-03/12-08 + TrendForce 12-02/12-04 + Supply Chain Digital 12-09 + DRAMeXchange 12-11",
+      "deadline": "2026-12-11",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-04",
+      "title": "英伟达 10-Q 已压线提交、治理风险未除",
+      "urgency": "中",
+      "impact": "芯片与半导体/液冷与热管理",
+      "action": "跟踪 12-17 Lutnick 听证会与监管调查进展；CDU/液冷订单排产按 AI 需求分化留缓冲，勿因单日涨跌调整长期产能规划。",
+      "trigger": "SEC EDGAR 12-09 10-Q/8-K + 路透/彭博 12-09–10 + Hagens Berman 12-11 + Finnhub 12-11",
+      "deadline": "2026-12-11",
+      "related_events": [
+        "evt-20261212-01"
+      ]
+    },
+    {
+      "id": "warn-20261212-05",
+      "title": "FOMC 加息 25bp 已落地、点阵图暗示 2027 年再加两次",
+      "urgency": "中",
+      "impact": "大宗商品与项目融资",
+      "action": "大额采购与项目融资按高利率延续做成本预算，盯 2027 年 1 月会议信号。",
+      "trigger": "美联储声明 12-09 + 路透 + 美国劳工统计局 12-04 非农报告 + BLS 12-10 CPI + CME FedWatch",
+      "deadline": "2026-12-11",
+      "related_events": [
+        "evt-20261212-02"
+      ]
+    },
+    {
+      "id": "warn-20261212-06",
+      "title": "铝价回落、库存由去转累",
+      "urgency": "中",
+      "impact": "铝",
+      "action": "铝翅片/换热器用铝核查库存覆盖与长协，近月用量分批锁价。",
+      "trigger": "SMM/路透 12-10–11",
+      "deadline": "2026-12-11",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-07",
+      "title": "ST/NXP/瑞萨2027-01-01调价潮确认",
+      "urgency": "中",
+      "impact": "芯片与半导体",
+      "action": "年底前与三家及分销商完成锁价谈判，核查2027年Q1料号覆盖与替代方案。",
+      "trigger": "TrendForce 11-24 确认 ST 第四轮调价 + HTX 11-15 交期数据",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-08",
+      "title": "MLCC 高端短缺延续、TDK 加入 12 月调涨",
+      "urgency": "高",
+      "impact": "被动元件与连接件",
+      "action": "高容 MLCC 锁定 2027 年分配、核查村田停产清单。",
+      "trigger": "TrendForce 11-30 通稿 + TrendForce 12-02 + 快科技/天天新闻 12-07 + Gate/BigGo 12-07–08 + NSTechnology 12-02",
+      "deadline": "2028-03-31",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-09",
+      "title": "IPC 将 PCB 预警升级为\"缺货\"、松下 CCL 拟 +200%",
+      "urgency": "高",
+      "impact": "PCB/CCL",
+      "action": "核查在途 MEGTRON 料号与库存覆盖、向台系 CCL 厂询备选料号并启动再认证；玻纤布与半固化片长协覆盖至 2027H1。",
+      "trigger": "IPC 11-18 + 前途科技 12-07 + 新华财经 12-07 + Sourcing Weekly 12-04 + 摩根大通经 EBest PCB 12-01",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-10",
+      "title": "变压器/开关柜交期极长、电网成首要瓶颈",
+      "urgency": "高",
+      "impact": "变压器/开关柜/配电设备",
+      "action": "数据中心与 HVAC 项目配电设备提前 12 个月以上锁定产能。",
+      "trigger": "路透 12-07 施耐德周报 + Wood Mackenzie + UAnalyze 11-27 + Chip Dispatch 11-28 + 雪球 12-01 + Texas Tribune/Build.inc 12-09–10 + 路透 12-10",
+      "deadline": "2026-12-10",
+      "related_events": [
+        "evt-20261212-03"
+      ]
+    },
+    {
+      "id": "warn-20261212-11",
+      "title": "钢板与保温/阀门/涂料 12 月涨价潮",
+      "urgency": "中",
+      "impact": "钢板/结构件、保温材料、管材/阀门、涂料",
+      "action": "结构钢/钣金、保温材料与管材阀门料号核查库存覆盖，板材订单确认 12 月订货是否已提交。",
+      "trigger": "Steel Market Update 11-30 + Supply House Times 12 月清单 + Mysteel 12-07 + SBS 12 月清单",
+      "deadline": "2027-01-03",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-12",
+      "title": "JCI SAP 切换或已推迟至 2027 年初",
+      "urgency": "低",
+      "impact": "JCI备件（Frick/Sabroe/York）",
+      "action": "暂按切换推迟处理，12月初所需备件仍可尝试常规下单，但须向JCI确认在途订单状态与切换新时间表；如JCI官方确认推迟，本预警撤销。",
+      "trigger": "KeepSupply 12-01 更新",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-13",
+      "title": "R32/R410A 现货口径与 R22 淘汰节点",
+      "urgency": "低",
+      "impact": "制冷剂",
+      "action": "散单询价以 ChemPriceHub 周均价为准、逐单核对；R22 机型备件提前确认替代方案；出口欧洲热泵料号按豁免窗口排产。",
+      "trigger": "ChemPriceHub 12-10 周报 + 氟务在线 12-10–11 + 国信证券 12-07",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-14",
+      "title": "镓/锗/锑暂停延至2027-01-27",
+      "urgency": "低",
+      "impact": "GaN功率器件、射频器件、锑系阻燃剂、红外光学用锗",
+      "action": "按新窗口（至2027-01-27）排产涉镓/锗/锑料号采购，仍向供应商核实许可状态与库存覆盖；盯2027-01-27前后新公告。",
+      "trigger": "2026年第59号公告 11-24 发布",
+      "deadline": "2027-01-27",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-15",
+      "title": "欧盟混动汽车临时配额已生效",
+      "urgency": "低",
+      "impact": "汽车热管理/压缩机出口需求",
+      "action": "涉欧汽车热管理料号核查在手订单与配额节奏，评估本地化生产窗口。",
+      "trigger": "欧盟条例 (EU) 2026/2614 于 11-24 公布、12-01 生效 + Carveyance 12-08",
+      "deadline": "2026-12-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-16",
+      "title": "301排除延期仅两个月、拟议税率明细披露",
+      "urgency": "中",
+      "impact": "整机/设备进口物流",
+      "action": "按2027-01-09倒排海运订舱与到港节奏；跟踪301新认定征求意见进展，评估2027年到岸成本。",
+      "trigger": "联邦公报 11-10正式刊登确认 + USTR 11-25认定 + Troutman 12-01分析 + 12-03联邦公报通知刊登",
+      "deadline": "2027-01-09",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-17",
+      "title": "BIS 远程访问规则已生效、东南亚算力枢纽承压",
+      "urgency": "中",
+      "impact": "芯片与半导体/数据中心建设",
+      "action": "核查向上述五国交付先进芯片/服务器的最终用途与客户资质，东南亚数据中心项目排产按许可周期留缓冲；90 天过渡期内完成现有客户办证。",
+      "trigger": "Fusion Worldwide 12-03 + CASRAI 12-02 + 日经亚洲 12-01–02",
+      "deadline": "2026-12-21",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-18",
+      "title": "欧盟双重用途清单更新11-20生效",
+      "urgency": "中",
+      "impact": "芯片与半导体/功率器件出口合规",
+      "action": "核查涉欧出口料号（高压功率半导体、数据中心芯片及制造设备）的许可状态与最终用途文件，按新清单重审合规。",
+      "trigger": "(EU) 2026/2288 于 11-20 生效",
+      "deadline": "2026-11-20",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-19",
+      "title": "光纤短缺持续至 2028 年",
+      "urgency": "中",
+      "impact": "数据中心互连光缆/光纤",
+      "action": "数据中心项目光缆料号提前锁定2027年分配，核查在途订单与第二来源。",
+      "trigger": "TrendForce 10-19 光纤短缺报告（RETN 11-09 白皮书 12-02 报道 + 思科 12-01 UBS 会议佐证）",
+      "deadline": "2028-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-20",
+      "title": "三星 145 亿美元收购 Modexus 已签约",
+      "urgency": "低",
+      "impact": "液冷与热管理",
+      "action": "跟踪股东投票与美监管审查进展，盯 Modexus 后续回应；暂不调整采购策略；数据中心制冷供应商格局生变，评估三星系冷却方案进入供应商名录的窗口。",
+      "trigger": "三星官方声明 12-09 + 路透/AP 12-09 + Modexus 8-K 12-09",
+      "deadline": "2027-06-30",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-21",
+      "title": "Formosa PE不可抗力+PE树脂11月再涨",
+      "urgency": "中",
+      "impact": "注塑件/包装用PE树脂",
+      "action": "核查PE树脂料号库存覆盖与第二来源，向供应商确认受影响牌号清单。",
+      "trigger": "HanPak 11-04 PE 树脂 11 月涨价",
+      "deadline": "2026-11-04",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-22",
+      "title": "晶圆代工涨价潮、2027年Q1生效",
+      "urgency": "中",
+      "impact": "芯片与半导体（MCU/模拟/电源IC成本传导）",
+      "action": "与MCU/模拟芯片供应商确认2027年Q1涨价覆盖料号与幅度，核查长协锁价窗口。",
+      "trigger": "TechSpot 11-21 报道",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-23",
+      "title": "西门子列表价调整生效日11-01",
+      "urgency": "中",
+      "impact": "低压电气与配电",
+      "action": "核查在途西门子工控/配电订单提货安排，12-31前完成未提货订单提货。",
+      "trigger": "经销商转发通知核查 11-24",
+      "deadline": "2026-12-31",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-24",
+      "title": "ABB低压电气2027-02-01拟涨价",
+      "urgency": "低",
+      "impact": "低压电气与配电",
+      "action": "向ABB中国区核实2027年价格政策是否同步，提前锁定2027年Q1报价有效期。",
+      "trigger": "elektrogrosshandel.ch 11 月更新",
+      "deadline": "2027-02-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-25",
+      "title": "稀土价格高位回落",
+      "urgency": "中",
+      "impact": "钕铁硼永磁/磁钢",
+      "action": "核查磁钢/电机用稀土库存覆盖，近月用量分批锁价。",
+      "trigger": "Mysteel/SMM 12-11 + 高盛 12-01 缺口预测",
+      "deadline": "2026-12-11",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-26",
+      "title": "连接器价格指数预计11月环比+9.3%",
+      "urgency": "中",
+      "impact": "被动元件与连接件",
+      "action": "连接器/线束料号核查库存覆盖，年底前锁定2027年Q1报价有效期，评估第二来源。",
+      "trigger": "Supplyframe 11-11~12 发布 + neuron.expert 12-01",
+      "deadline": "2026-11-30",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-27",
+      "title": "大型电机价格基准同比+32.3%、日系电机交期拉长",
+      "urgency": "中",
+      "impact": "电机风机与传感控制",
+      "action": "日系电机料号核查库存覆盖与交期，评估第二来源与国产替代窗口。",
+      "trigger": "Stockatomics 基准价 11-24 更新",
+      "deadline": "2026-11-24",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-28",
+      "title": "Parker Hannifin HVAC过滤器涨价11-16生效",
+      "urgency": "低",
+      "impact": "空气过滤器/风管",
+      "action": "核查在途过滤器与风管料号价格，核对11-16后新单价。",
+      "trigger": "ACHR News 11-04 涨价清单",
+      "deadline": "2026-11-16",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-29",
+      "title": "钽电容与铝电解交期拉长",
+      "urgency": "高",
+      "impact": "被动元件与连接件",
+      "action": "钽电容与高压铝电解料号核查库存覆盖与 2027 年分配，年底前锁定报价有效期，启动替代料号认证。",
+      "trigger": "PCBA 采购端行业汇总 11 月 + 数位时代 12-03/04",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-30",
+      "title": "轴承2027年涨价函落地",
+      "urgency": "中",
+      "impact": "轴承——机械结构与辅材",
+      "action": "核查轴承料号库存覆盖，年底前与Schaeffler/Timken锁定2027年Q1报价有效期。",
+      "trigger": "lager-techniek.eu 11 月涨价函汇总",
+      "deadline": "2027-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-31",
+      "title": "二极管交期拉至40周以上",
+      "urgency": "中",
+      "impact": "二极管/分立器件——芯片与半导体",
+      "action": "核查二极管与分立器件料号交期与库存覆盖，2027年Q1前完成锁价谈判，启动第二来源。",
+      "trigger": "富昌电子 11 月市场报告 + WIN SOURCE 11-30",
+      "deadline": "2026-11-30",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-32",
+      "title": "ACSI Series 1400 电源 12-01 起涨价",
+      "urgency": "低",
+      "impact": "电气电源——低压电气与配电",
+      "action": "核查在途Series 1400电源订单新单价，评估替代电源方案。",
+      "trigger": "ACSI 10-22 通知函",
+      "deadline": "2026-12-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-33",
+      "title": "CBAM抵扣规则已生效、冰岛挪威2027年纳入",
+      "urgency": "低",
+      "impact": "铝/钢金属件出口合规",
+      "action": "核查对欧出口铝/钢件的境外碳价缴纳证明文件，按新规准备抵扣材料。",
+      "trigger": "(EU) 2026/2498 于 11-19 生效",
+      "deadline": "2026-11-19",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-34",
+      "title": "稀土出口管制暂停延至 2027-01-10",
+      "urgency": "低",
+      "impact": "钕铁硼永磁/磁钢",
+      "action": "按 2027-01-10 窗口排产涉稀土料号采购，仍向供应商核实许可状态与库存覆盖；盯 2027-01-10 前后新公告。",
+      "trigger": "商务部第 58 号公告 11-09 发布",
+      "deadline": "2027-01-10",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-35",
+      "title": "欧盟 CBAM 拟扩围至 417 种下游产品、2028 年起生效",
+      "urgency": "低",
+      "impact": "铝/钢金属件出口合规",
+      "action": "涉欧金属件出口料号按 2028 年扩围方向预留合规成本，跟踪正式通过与产品清单公布，核查境外碳价缴纳证明文件。",
+      "trigger": "Consilium 12-01 临时协议 + CLECAT 12-04",
+      "deadline": "2028-01-01",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-36",
+      "title": "丹佛斯MT系列压缩机停产、最后下单2026-12-30",
+      "urgency": "中",
+      "impact": "压缩机",
+      "action": "核查在用MT22~MT160料号库存与在途订单，2026-12-30前完成末单下单并启动MTZ替代认证。",
+      "trigger": "Danfoss官网 Tech Insider 2026年11月版",
+      "deadline": "2026-12-30",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-37",
+      "title": "北美 HVAC 12 月涨价清单 13 家集中生效",
+      "urgency": "中",
+      "impact": "液冷与热管理",
+      "action": "核查在途北美设备与配件订单新单价，12-14/12-15 两个生效节点前确认锁价。",
+      "trigger": "ACHR News 12-02 清单更新",
+      "deadline": "2026-12-15",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-38",
+      "title": "AI 服务器出货增速预期下调、CDU 排产分化",
+      "urgency": "低",
+      "impact": "液冷与热管理",
+      "action": "CDU 订单按客户分层排产，盯 2027 年 CSP 资本开支实际落地与 BIS 许可进展，勿因单周增速预期下修调整长期产能规划。",
+      "trigger": "TrendForce 12-04 + 华尔街日报 12-03 + Morningstar 12-09 + FT 12-11 + SiliconANGLE 12-09",
+      "deadline": "2026-12-11",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-39",
+      "title": "美国对中/马/越活塞式空气压缩机反倾销初裁",
+      "urgency": "中",
+      "impact": "往复式压缩机",
+      "action": "核查在用活塞式空压机料号原产地与在途订单，评估转单至非涉案产地或替代机型，盯终裁时间表。",
+      "trigger": "联邦公报 12-03（91 FR 77817/77827/77813）",
+      "deadline": "",
+      "related_events": [
+        "evt-us-ad-piston-air-compressors"
+      ]
+    },
+    {
+      "id": "warn-20261212-40",
+      "title": "北美低压电气 2027 年 1 月调价簇",
+      "urgency": "中",
+      "impact": "低压电气与配电",
+      "action": "年底前与 Eaton/ABB/nVent/Lutron/Rockwell/英威腾完成 2027 年 Q1 锁价谈判，核查料号覆盖与报价有效期。",
+      "trigger": "Fromm 电气 12-07 更新清单 + 英威腾 11-30 公告 + ASC Global 12 月 MRO 报告",
+      "deadline": "2027-01-01",
+      "related_events": [
+        "evt-na-lv-electrical-jan-2027-hikes"
+      ]
+    },
+    {
+      "id": "warn-20261212-41",
+      "title": "美国 12 月阀门与包装涨价潮",
+      "urgency": "中",
+      "impact": "阀门/包装/线束",
+      "action": "核查北美在途阀门、包装与线束订单新单价，12 月订货确认是否已按新价锁定。",
+      "trigger": "Supply House Times 12 月 PHCP-PVF 清单 + Fastmarkets 箱板纸 + Convoy Supply 11-24",
+      "deadline": "2026-12-07",
+      "related_events": []
+    },
+    {
+      "id": "warn-20261212-42",
+      "title": "TVS/ESD 渠道现货价异动",
+      "urgency": "中",
+      "impact": "二极管/TVS——芯片与半导体",
+      "action": "核查 TVS/ESD 料号库存覆盖与渠道现货价，勿按单周渠道价追高，按原厂交期排产，评估第二来源。",
+      "trigger": "WIN SOURCE 11-30 周报",
+      "deadline": "2026-11-30",
+      "related_events": []
+    }
+  ],
+  "company_checklist": [
+    {
+      "company": "江森自控",
+      "status": "有实质动态",
+      "note": "12-09 董事会批准 90 亿美元回购授权；季度股息 0.40 美元/股，2027-01-15 派发"
+    },
+    {
+      "company": "开利",
+      "status": "有实质动态",
+      "note": "12-07 推出 WeatherMaker 住宅 HVAC 新品牌"
+    },
+    {
+      "company": "特灵",
+      "status": "无实质动态",
+      "note": "无；Cancoil 收购完成已报 12-02"
+    },
+    {
+      "company": "大金",
+      "status": "无实质动态",
+      "note": "无新增；英国 MCS Connect 热泵安装认证服务 12-07"
+    },
+    {
+      "company": "美的",
+      "status": "有实质动态",
+      "note": "12-09 2027 年度科技发布会，首发双核双系统中央空调与集成阀岛技术"
+    },
+    {
+      "company": "格力",
+      "status": "无实质动态",
+      "note": "参展 12-07～13 珠海航展（小）"
+    },
+    {
+      "company": "海尔",
+      "status": "有实质动态",
+      "note": "IDCC2026 数据中心板块年累计销售额 +133%，“风液同源”全栈方案"
+    },
+    {
+      "company": "日立",
+      "status": "有实质动态",
+      "note": "12-08 宣布 R474B 冷媒冷凝机组 2027-01 起接受订货"
+    },
+    {
+      "company": "松下",
+      "status": "无实质动态",
+      "note": "压缩机团队到访圣普森谈 R290 热泵落地（小）"
+    },
+    {
+      "company": "LG",
+      "status": "无实质动态",
+      "note": "12-07 哥伦比亚 ExpoAcaire 展出 AHU 与 BECON 平台（小）"
+    },
+    {
+      "company": "三星",
+      "status": "无实质动态",
+      "note": "无新增；Modexus 收购已报 12-09"
+    },
+    {
+      "company": "Vertiv",
+      "status": "有实质动态",
+      "note": "阿联酋哈伊马角第二工厂 12-07 揭幕，区域母线产能预计 +120%"
+    },
+    {
+      "company": "英维克",
+      "status": "无实质动态",
+      "note": "花旗 12-08 下调至“减持”、目标价 37→28 元（券商观点）"
+    },
+    {
+      "company": "申菱",
+      "status": "无实质动态",
+      "note": "无"
+    },
+    {
+      "company": "高澜股份",
+      "status": "无实质动态",
+      "note": "无业务动态"
+    },
+    {
+      "company": "同飞股份",
+      "status": "有实质动态",
+      "note": "12-09 公告拟投约 6.5 亿元建智算液冷温控项目（尚需股东会审议）"
+    },
+    {
+      "company": "浪潮信息",
+      "status": "无实质动态",
+      "note": "无"
+    },
+    {
+      "company": "联想",
+      "status": "有实质动态",
+      "note": "GTC 展示第六代“海神”液冷技术；第二财季 ISG 收入 +178%"
+    }
+  ],
+  "time_anchors": [
+    {
+      "date": "2026-12-14",
+      "label": "ICP住宅设备最高+7.5%生效"
+    },
+    {
+      "date": "2026-12-15",
+      "label": "Wilo水泵+7.5%生效"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "商务部长Lutnick出席参议院银行委员会听证会（缺席将发传票）"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "Vertiv股息派发"
+    },
+    {
+      "date": "2026-12-21",
+      "label": "BIS在途芯片出货完成截止"
+    },
+    {
+      "date": "2026-12-30",
+      "label": "丹佛斯MT系列压缩机最后下单"
+    },
+    {
+      "date": "2026-12-31",
+      "label": "西门子未提货订单提货截止"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "ST/NXP/瑞萨调价生效；R22禁产多联机新机；松下CCL拟+200%；Schaeffler轴承涨价至多6%生效"
+    },
+    {
+      "date": "2027-01-03",
+      "label": "SSAB板材基价上调至少60美元/短吨生效（新现货订单）"
+    },
+    {
+      "date": "2027-01-05",
+      "label": "USTR 301新认定意见截止"
+    },
+    {
+      "date": "2027-01-08",
+      "label": "英伟达证券集体诉讼首席原告截止"
+    },
+    {
+      "date": "2027-01-09",
+      "label": "301排除到期"
+    },
+    {
+      "date": "2027-01-10",
+      "label": "稀土出口管制暂停到期（商务部第58号公告）"
+    },
+    {
+      "date": "2027-01-25",
+      "label": "USTR 301新认定听证会"
+    },
+    {
+      "date": "2027-01-27",
+      "label": "镓/锗/锑暂停到期"
+    },
+    {
+      "date": "2027-02-01",
+      "label": "ABB低压电气拟涨价（瑞士口径）；Timken轴承平均+2.8%生效；nVent Hoffman/数据方案平均+6%生效；NSI 调价生效"
+    },
+    {
+      "date": "2028-03-31",
+      "label": "村田停产清单最后下单"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "Thermo Thermopan +10%、UEi精选+5%生效"
+    },
+    {
+      "date": "2027-01-03",
+      "label": "Eaton B-Line按品类+4–9%生效"
+    },
+    {
+      "date": "2027-01-01",
+      "label": "英威腾工控产品 +3–20%（新签订单）、nVent CADDY/ERICO/ILSCO 调价生效"
+    },
+    {
+      "date": "2027-01-04",
+      "label": "ABB Installation Products 调价生效；Brady 全线平均 +7% 生效"
+    },
+    {
+      "date": "2027-01-31",
+      "label": "Lutron 平均 +5.5% 生效"
+    },
+    {
+      "date": "2027-06-30",
+      "label": "三星-Modexus 收购预计完成交割"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "PUCT 公开会议讨论 ERCOT 审计报告"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "开源证券氟化工周报（百川虚线第一批周度续点）"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "美光发布财报"
+    },
+    {
+      "date": "2027-02-01",
+      "label": "Nscale 须在 2 月前完成 Monarch 项目融资（否则 Anthropic 可终止 450 亿美元租约）"
+    }
+  ],
+  "refrigerant_spot": {
+    "region": "华东",
+    "outlet": "ChemPriceHub",
+    "items": [
+      {
+        "name": "R32",
+        "low": 63500,
+        "high": 64500,
+        "date": "2026-12-10"
+      },
+      {
+        "name": "R410A",
+        "low": 55500,
+        "high": 55500,
+        "date": "2026-12-10"
+      }
+    ]
+  }
+}
