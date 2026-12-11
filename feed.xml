@@ -3,7 +3,10 @@
 <channel>
 <title>HVAC 供应链情报</title><link>https://nohho.github.io/hvac-intel/</link>
 <description>HVAC / 液冷 CDU 供应链每日情报：行业动态、头条事件、AI 虹吸、跨行业传导、供应商动态、预警与建议</description>
-<language>zh-CN</language><lastBuildDate>Thu, 10 Dec 2026 21:34:19 GMT</lastBuildDate>
+<language>zh-CN</language><lastBuildDate>Fri, 11 Dec 2026 21:36:55 GMT</lastBuildDate>
+<item><title>HVAC 供应链情报早报 2026-12-12</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-12</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-12</guid><pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate><description>• 英伟达 10-Q 后续发酵：新增 8 起诉讼、黄仁勋国会听证承认芯片转运中国
+• 美联储加息后市场抛售、铜铝双双回落
+• Nscale 暂停 450 亿美元 Anthropic 数据中心项目、得州 ERCOT 审计出炉</description></item>
 <item><title>HVAC 供应链情报早报 2026-12-11</title><link>https://nohho.github.io/hvac-intel/#date=2026-12-11</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-12-11</guid><pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate><description>• 英伟达 10-Q 压线提交、治理风险未除
 • 美国 11 月 CPI 符合预期、铜价受加息预期压制回落
 • 得州结束数据中心环评许可冻结、ERCOT 审计报告今日递交</description></item>
@@ -91,8 +94,5 @@
 <item><title>HVAC 供应链情报早报 2026-11-13</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-13</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-13</guid><pubDate>Thu, 12 Nov 2026 16:00:00 GMT</pubDate><description>• 铝现货升水创 30 年纪录、LME 库存 1990 年以来最低
 • 铜现货极紧未缓解：洋山溢价持于 230 美元/吨纪录高位
 • HBM4 明年供应已售罄、存储短缺再收紧</description></item>
-<item><title>HVAC 供应链情报早报 2026-11-12</title><link>https://nohho.github.io/hvac-intel/#date=2026-11-12</link><guid isPermaLink="true">https://nohho.github.io/hvac-intel/#date=2026-11-12</guid><pubDate>Wed, 11 Nov 2026 16:00:00 GMT</pubDate><description>• 松下湖口 CCL 厂火灾冲击扩大：复工需数月以上，11-01 新一轮 CCL 涨价叠加玻纤布涨价
-• 铜现货极紧未缓解：洋山溢价连续 3 日创纪录 230 美元/吨，沪铜升水历史最高
-• DRAM/HBM 短缺恶化：SK 海力士售罄至 2029 年，Q4 合约价预测再涨 13–18%</description></item>
 </channel>
 </rss>
