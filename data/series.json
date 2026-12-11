@@ -250,8 +250,9 @@
     },
     {
       "date": "2026-12-10",
-      "value": 12116,
-      "src": "brief"
+      "value": 12291,
+      "src": "westmetall",
+      "brief_value": 12116
     }
   ],
   "aluminium_lme_usd_t": [
@@ -494,6 +495,11 @@
       "date": "2026-12-09",
       "value": 2811,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 2812,
+      "src": "westmetall"
     }
   ],
   "usdcny": [
@@ -725,6 +731,11 @@
     {
       "date": "2026-12-10",
       "value": 6.7053,
+      "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-11",
+      "value": 6.7088,
       "src": "chinamoney"
     }
   ],
@@ -973,14 +984,14 @@
       "date": "2026-12-10",
       "value": 44.8,
       "src": "conv"
+    },
+    {
+      "date": "2026-12-11",
+      "value": 43.7,
+      "src": "conv"
     }
   ],
   "copper_shfe_cny_t": [
-    {
-      "date": "2025-12-10",
-      "value": 91850,
-      "src": "sina"
-    },
     {
       "date": "2025-12-11",
       "value": 92310,
@@ -2190,14 +2201,14 @@
       "date": "2026-12-10",
       "value": 93950,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-11",
+      "value": 92180,
+      "src": "sina"
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-12-10",
-      "value": 11630,
-      "src": "westmetall"
-    },
     {
       "date": "2025-12-11",
       "value": 11710,
@@ -3457,6 +3468,11 @@
       "date": "2026-12-09",
       "value": 12265,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 12291,
+      "src": "westmetall"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -3529,6 +3545,13 @@
       "low": 63500,
       "high": 64500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 64000,
+      "low": 63500,
+      "high": 64500,
+      "src": "brief"
     }
   ],
   "refrigerant_r410a_cny_t": [
@@ -3587,10 +3610,17 @@
       "low": 55000,
       "high": 56000,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-10",
+      "value": 55500,
+      "low": 55500,
+      "high": 55500,
+      "src": "brief"
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "region": "华东",
     "outlet": "ChemPriceHub",
     "items": [
@@ -3598,6 +3628,11 @@
         "name": "R32",
         "low": 63500,
         "high": 64500
+      },
+      {
+        "name": "R410A",
+        "low": 55500,
+        "high": 55500
       }
     ]
   }
