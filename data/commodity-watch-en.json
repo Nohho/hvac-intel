@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures changed about 1% in a week (SHFE main contract: 91,540 on Dec 4 to 92,180 CNY/t on Dec 11), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-12"
+      "sub": "Futures changed about 1% in a week (SHFE main contract: 91,540 on Dec 4 to 92,180 CNY/t on Dec 11), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-13"
     },
     {
       "light": "y",
@@ -154,8 +154,8 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-10)",
-    "now_body": "LME 3M $12,291/t (Dec 10), already in the downside band; SHFE main contract 92,180 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_head": "Where we are now (2026-12-11)",
+    "now_body": "LME 3M $12,055.5/t (Dec 11), already in the downside band; SHFE main contract 92,180 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-11. Not trading advice."
   },
   "refrigerant": {
@@ -219,8 +219,8 @@
       },
       {
         "d": "Latest spot",
-        "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,500–55,500 CNY/t",
-        "body": "East China spot, verified 2026-12-10. (ChemPriceHub)"
+        "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,000–56,000 CNY/t",
+        "body": "East China spot, verified 2026-12-11. (ChemPriceHub)"
       },
       {
         "d": "Outlook",
@@ -231,13 +231,13 @@
     "supply_signals": [
       {
         "d": "Supply",
-        "head": "R32 operating rate 40.0% · R134a operating rate 39.0% · R22 operating rate 66.0% (Nov 27–Dec 3)",
-        "body": "ChemPriceHub refrigerant weekly (Nov 27–Dec 3 week, published Dec 3)."
+        "head": "R32 operating rate ~40% · R22 operating rate 66.0% (Dec 4–10); R134a operating rate 39.0% (Nov 27–Dec 3)",
+        "body": "ChemPriceHub refrigerant weekly (Dec 4–10 week, published Dec 10; R134a not published this week, prior week carried)."
       },
       {
         "d": "Output",
-        "head": "R32 weekly output 3.43 kt · R134a weekly output 2.7 kt · R22 weekly output 15.2 kt (Nov 27–Dec 3)",
-        "body": "Dec home AC production plan 14.56M units (+19.05% MoM, +3.19% YoY). ChemPriceHub weekly (Nov 27–Dec 3 week)."
+        "head": "R32 weekly output 3.43 kt · R22 weekly output 15.2 kt (Dec 4–10); R134a weekly output 2.7 kt (Nov 27–Dec 3)",
+        "body": "Dec home AC production plan 14.56M units (+19.05% MoM, +3.19% YoY; Nov 27–Dec 3 weekly). ChemPriceHub weekly (Dec 4–10 week, published Dec 10)."
       }
     ],
     "src": "Sources: contract prices are tax-inclusive major-maker contract averages from public market compilations (research report, 2026-11-20); dealer spot usually runs 2,000–4,000 CNY/t higher. Verify against Sci99 / Baiinfo or supplier quotes before decisions; price sources are paid databases with no public links."
