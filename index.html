@@ -1578,7 +1578,7 @@ function paintCw(){
   const baiT=BAI&&BAI.series?BAI.series:null;
   const baiRows=baiT?["R32","R410A","R134a","R125","R22","萤石","氢氟酸","R143a","R404A","R507"].filter(k=>baiT[k]&&baiT[k].points&&baiT[k].points.length):[];
   const chpW=(CHP&&CHP.weeks&&CHP.weeks.length)?CHP.weeks[CHP.weeks.length-1]:null;
-  const chpAdj=(a,b)=>{if(!a||!b||!a.week||!b.week)return false;const pa=String(a.week).match(/^(\d{4})-(\d{2})-(\d{2})[^\d](\d{2})$/),pb=String(b.week).match(/^(\d{4})-(\d{2})-(\d{2})[^\d](\d{2})$/);if(!pa||!pb)return false;const e=new Date(+pa[1],+pa[2]-1,+pa[4]),s=new Date(+pb[1],+pb[2]-1,+pb[3]);return e.getTime()+86400000===s.getTime();};
+  const chpAdj=(a,b)=>{if(!a||!b||!a.week||!b.week)return false;const rx=/^(\d{4})-(\d{2})-(\d{2})[^\d](?:(\d{2})-)?(\d{2})$/,pa=String(a.week).match(rx),pb=String(b.week).match(rx);if(!pa||!pb)return false;const ey=+pa[1]+((pa[4]&&+pa[4]<+pa[2])?1:0),e=new Date(ey,+(pa[4]||pa[2])-1,+pa[5]),s=new Date(+pb[1],+pb[2]-1,+pb[3]);return e.getTime()+86400000===s.getTime();};
   const chpP=(CHP&&CHP.weeks&&CHP.weeks.length>1&&chpAdj(CHP.weeks[CHP.weeks.length-2],CHP.weeks[CHP.weeks.length-1]))?CHP.weeks[CHP.weeks.length-2]:null;
   const chpRows=chpW?["R32","R410A","R134a","R125","R22","萤石","氢氟酸","R143a","R404A","R507"].filter(k=>chpW.prices&&isFinite(+chpW.prices[k])):[];
   const rfRange=n=>{const it=rfL?rfL.items.find(x=>x.name===n):null;return it?Number(it.low).toLocaleString("en-US")+"\u2013"+Number(it.high).toLocaleString("en-US")+" "+t("cw_unit_t"):"";};
