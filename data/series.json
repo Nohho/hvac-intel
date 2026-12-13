@@ -1003,11 +1003,6 @@
   ],
   "copper_shfe_cny_t": [
     {
-      "date": "2025-12-12",
-      "value": 94170,
-      "src": "sina"
-    },
-    {
       "date": "2025-12-15",
       "value": 92490,
       "src": "sina"
@@ -2214,11 +2209,6 @@
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-12-12",
-      "value": 11800,
-      "src": "westmetall"
-    },
     {
       "date": "2025-12-15",
       "value": 11735,
