@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures changed about 1% in a week (SHFE main contract: 91,540 on Dec 4 to 92,180 CNY/t on Dec 11), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-13"
+      "sub": "Futures changed about 1% in a week (SHFE main contract: 91,540 on Dec 4 to 92,180 CNY/t on Dec 11), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-14"
     },
     {
       "light": "y",
@@ -31,7 +31,7 @@
       {
         "d": "Spot",
         "head": "Yangshan premium $425/t",
-        "body": "SHFE inventory 30,003 t (week ended Dec 4, down 5,474 t); domestic spot inventory 62,400 t (Dec 8, +3,700 t vs Dec 3). (Reuters/ADMISI/Mysteel/SHFE, Dec 7–8)"
+        "body": "SHFE inventory 40,060 t (2026-12-11)."
       },
       {
         "d": "Basis",
