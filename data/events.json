@@ -682,6 +682,11 @@
      "date": "2026-12-11",
      "change": "LME 三个月铜盘中跌破 12,000 美元至 11,931 美元，尾盘回升至约 12,028–12,054 美元，周跌 -3.36%；沪铜主力收 92,180 元/吨（-1.61%）",
      "text_en": "LME 3-month copper fell below $12,000 intraday to $11,931, recovering to about $12,028–12,054; weekly -3.36%; SHFE copper closed at RMB 92,180/t (-1.61%)"
+    },
+    {
+     "date": "2026-12-14",
+     "change": "LME 铜盘中低 11,841 美元/吨两周低位，上期所库存一周增至 40,060 吨",
+     "text_en": "LME copper touched USD 11,841/t intraday, a two-week low; SHFE stocks rose to 40,060t in a week"
     }
    ],
    "title": "铜价历史高位",
@@ -3358,6 +3363,11 @@
      "date": "2026-12-10",
      "change": "ChemPriceHub 12-04–12-10 周报：R32 华东主流 63,500–64,500 元/吨持平、开工率约 40%；R410A 出厂预测 55,500 元/吨",
      "text_en": "ChemPriceHub Dec 4-10 weekly: R32 East China mainstream RMB 63,500-64,500/t flat, operating rate about 40%; R410A ex-factory forecast RMB 55,500/t"
+    },
+    {
+     "date": "2026-12-14",
+     "change": "浙江某大厂 R32 内贸报价上调至 68,000 元/吨（+3,000），华东现货区间 63,500–64,500 元/吨未跟（12-11）",
+     "text_en": "A major Zhejiang producer raised its domestic R32 quote to CNY 68,000/t (+3,000) while the East China spot range held at CNY 63,500-64,500/t (Dec 11)"
     }
    ]
   },
@@ -5576,6 +5586,11 @@
      "date": "2026-12-03",
      "change": "14份联邦公报通知刊登，书面意见与听证申请截止2027-01-05、听证2027-01-25开始；仍处征求意见阶段，未生效。",
      "text_en": "Fourteen Federal Register notices were published; written comments and hearing requests are due Jan 5, 2027, with hearings starting Jan 25, 2027; still in the comment period, not in effect."
+    },
+    {
+     "date": "2026-12-14",
+     "change": "USTR 12-11 认定墨西哥产能过剩做法可诉诸 301，未设税率",
+     "text_en": "USTR determined on Dec 11 that Mexico's excess-capacity practices are actionable under Section 301; no tariff rate set"
     }
    ]
   },
@@ -5770,6 +5785,11 @@
      "date": "2026-12-07",
      "change": "TrendForce将Q4 NAND合约价涨幅预测由+15～20%下修至+8～13%，预计NAND均价2027Q1起转跌",
      "text_en": "TrendForce cuts its Q4 NAND contract-price forecast to +8-13% from +15-20% and expects NAND average prices to turn down from Q1 2027"
+    },
+    {
+     "date": "2026-12-14",
+     "change": "512Gb TLC NAND 现货一周跌 20.46% 至 10.069 美元，128Gb MLC 合约价环比 -7.97% 首跌",
+     "text_en": "512Gb TLC NAND spot fell 20.46% in a week to USD 10.069; 128Gb MLC contract price fell 7.97% MoM, first decline since Dec 2024"
     }
    ]
   },
@@ -6300,5 +6320,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-13"
+ "updated": "2026-12-14"
 }
