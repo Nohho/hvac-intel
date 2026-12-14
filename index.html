@@ -303,6 +303,9 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cd-f{background:#fdeceb;color:#d4695c}
 .cd-t{background:#fef6e0;color:#b3851f}
 .cd-p{background:#eef2f7;color:#8a99ab}
+.evtrk{font-size:12px;font-weight:700;border-radius:9px;padding:2px 8px;margin-left:6px;white-space:nowrap;background:var(--tint);color:var(--navy)}
+.evtrk-hot{background:var(--navy);color:#fff}
+.evtrk-old{background:#eef2f7;color:var(--mut)}
 .sparkrow{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f0f4f8}
 .sparkrow:last-child{border-bottom:none}
 .sparkname{flex:none;width:84px;font-size:13px;font-weight:700;color:var(--navy)}
@@ -549,6 +552,7 @@ zh:{
  tl_expand:"展开全部 {n} 个节点",tl_loading:"正在加载事件时间线…",tl_pending:"事件数据待补",
  evst_rumor:"传闻",evst_notified:"已通知",evst_effective:"已生效",evst_landed:"已落地",evst_expired:"已失效",
  cd_future:"距生效 {n} 天",cd_today:"今日生效",cd_past:"已生效",
+ ev_new:"新事件",ev_progress:"今日新进展 · 跟踪第 {n} 天",ev_tracking:"跟踪第 {n} 天 · 上次更新 {d}",
  sp_title:"关键指标走势",sp_sub:"日度数据 · {a} – {b}",
  cw_cnt:"专题 · 数据截至 {d} · 状态每周复核",cw_guide:"铜看「波动管理」，冷媒看「政策锁量」。本节收拢两类关键原料的价格走势、机构预测、情景研判与政策节点；日内动态仍见第五节供应商动态，风险提示见第六节预警与建议。",
  cw_status_t:"专题状态 · 四项研判",cw_status_src:"状态灯为研判结论（红=高位/收紧，黄=高波动/拉锯，绿=格局未变），每周复核、事件驱动临时更新；依据见本节各模块。",
@@ -651,6 +655,7 @@ en:{
  tl_expand:"Show all {n} updates",tl_loading:"Loading event timeline…",tl_pending:"Event data pending",
  evst_rumor:"Rumor",evst_notified:"Announced",evst_effective:"In effect",evst_landed:"Implemented",evst_expired:"Expired",
  cd_future:"Takes effect in {n} days",cd_today:"Takes effect today",cd_past:"In effect",
+ ev_new:"New event",ev_progress:"Updated today · day {n}",ev_tracking:"Day {n} · last update {d}",
  sp_title:"Key indicator trends",sp_sub:"Daily data · {a} – {b}",
  cw_cnt:"Topic · data as of {d} · status reviewed weekly",cw_guide:"Copper is about managing volatility; refrigerants are about policy-locked supply. This section gathers prices, institutional forecasts, scenarios and policy dates for the two key inputs; intraday moves remain in Section 5 and risk alerts in Section 6.",
  cw_status_t:"Topic status · four assessments",cw_status_src:"Lights are assessments (red = highs/tightening, amber = volatility/standoff, green = pattern unchanged), reviewed weekly and updated on events; evidence in the modules below.",
@@ -727,7 +732,7 @@ function evCard(e,compact){
   return `<article class="card" id="${e.id}">
     <div class="heatrow"><div class="hscore" style="color:${heatColor(e.heat)}">${e.heat}</div>
     <div class="hbar"><div class="hfill" style="width:${e.heat}%;background:${heatColor(e.heat)}"></div></div></div>
-    <div class="tagrow">${tags(e.tags)}<span class="sev ${sv[0]}">${sv[1]}</span><span class="edate">${esc(e.date)}</span></div>
+    <div class="tagrow">${tags(e.tags)}<span class="sev ${sv[0]}">${sv[1]}</span><span class="edate">${esc(e.date)}</span>${e.event_id?`<span class="evtrk-slot" data-evid="${esc(e.event_id)}"></span>`:""}</div>
     <h3>${esc(e.title)}</h3>
     ${compact?"":`<div class="reason">${t("reason")}${esc(e.heat_reason||"")}</div>`}
     ${nums?`<div class="nums">${nums}</div>`:""}
@@ -829,7 +834,7 @@ function warnCard(w){
   const ul=w.urgency==="高"?t("u_high"):w.urgency==="中"?t("u_mid"):t("u_low");
   return `<article class="act${cls}" id="${w.id}">
     <h4><span class="udot ${w.urgency==="高"?"uh":w.urgency==="中"?"um":"ul"}"></span>${esc(w.title)}
-    <span class="pill ${w.urgency==="高"?"p-red":w.urgency==="中"?"p-org":"p-blu"}">${esc(ul)}${t("urgency_suffix")}</span></h4>
+    <span class="pill ${w.urgency==="高"?"p-red":w.urgency==="中"?"p-org":"p-blu"}">${esc(ul)}${t("urgency_suffix")}</span>${(w.related_events||[]).length?`<span class="evtrk-slot" data-wtrk="${w.id}"></span>`:""}</h4>
     <div class="do"><b>${t("act_do")}</b>${esc(w.action)}</div>
     <div class="meta">${t("act_impact")}${esc(w.impact)}<br>${t("act_trigger")}${esc(w.trigger)}${w.deadline?`<br>${ICO.clock}${fmt(t("act_dl"),{d:esc(w.deadline)})}${cdBadge(w.deadline)}`:""}</div>
     <div class="warn-scope" data-wid="${w.id}"></div>
@@ -1348,7 +1353,7 @@ async function loadEvents(){
   }catch(e){EVFAIL=true;}
   paintTimeline();
   sitEventCells();
-  paintWarnScope();
+  paintWarnScope();paintEvTrack();
 }
 
 /* ---- 六期草稿：管理态势卡（近 7 天预警懒加载统计 + 事件库聚合）/ 预警影响面 ----
@@ -1390,6 +1395,41 @@ function paintWarnScope(){
     el.textContent=fmt(t("warn_scope"),{n:names.length,list:list});
   });
 }
+/* 头条/预警跟踪标识：数据来自 events.json timeline（只算不晚于当前期号的节点，
+   看旧期号不串未来进展）。新事件/今日新进展/跟踪第 N 天三态，纯函数可单测。 */
+function evTrackInfo(ev,cur){
+  const ds=((ev&&ev.timeline)||[]).map(n=>String(n.date||""))
+    .filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&d<=cur).sort();
+  if(!ds.length||!cur)return null;
+  const first=ds[0],last=ds[ds.length-1];
+  const days=Math.round((Date.parse(cur)-Date.parse(first))/86400000)+1;
+  if(first===cur)return{kind:"new",days:1,last:last};
+  if(last===cur)return{kind:"progress",days:days,last:last};
+  return{kind:"tracking",days:days,last:last};
+}
+function paintEvTrack(){
+  if(!EVDATA||!CURDATE)return;
+  const byId={};EVDATA.forEach(e=>byId[e.id]=e);
+  document.querySelectorAll(".evtrk-slot").forEach(el=>{
+    let ev=null;
+    const evid=el.getAttribute("data-evid");
+    if(evid)ev=byId[evid];
+    else{
+      const w=WMAP[el.getAttribute("data-wtrk")];
+      const cands=((w&&w.related_events)||[]).map(id=>byId[id]).filter(Boolean)
+        .map(e=>({e:e,info:evTrackInfo(e,CURDATE)})).filter(x=>x.info)
+        .sort((a,b)=>b.info.last.localeCompare(a.info.last));
+      if(cands.length)ev=cands[0].e;
+    }
+    const info=ev?evTrackInfo(ev,CURDATE):null;
+    if(!info){el.innerHTML="";return;}
+    const cls=info.kind==="progress"?" evtrk-hot":info.kind==="tracking"?" evtrk-old":"";
+    const txt=info.kind==="new"?t("ev_new")
+      :info.kind==="progress"?fmt(t("ev_progress"),{n:info.days})
+      :fmt(t("ev_tracking"),{n:info.days,d:mmdd(info.last)});
+    el.innerHTML=`<span class="evtrk${cls}">${esc(txt)}</span>`;
+  });
+}
 async function paintSituation(date,dayData){
   const card=document.getElementById("sitcard");if(!card||!date||!dayData)return;
   const seq=++SIT_SEQ;
@@ -1403,7 +1443,7 @@ async function paintSituation(date,dayData){
       return `<div class="sit-node">${esc(w.deadline)} ${esc(cut)}（${xs}）</div>`;}).join("")
     :`<div class="sit-node">${t("sit_nodes_none")}</div>`)+`</div>`;
   sitEventCells();
-  paintWarnScope();
+  paintWarnScope();paintEvTrack();
   card.style.display="block";
   const days=(window._ISSUE_DAYS||[]).filter(d=>d<=date);
   const recent=days.slice(-7),prior=days.length>=8?days.slice(-14,-7):[];
