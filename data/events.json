@@ -378,6 +378,11 @@
      "date": "2026-12-09",
      "change": "国巨、华新科 12-07 调涨通用型 MLCC，华新科 0603 单品最高 +93%（单个料号报价、非全线）、0402 涨三到五成；三星电机拒绝苹果降价要求（12-02 报道）；AI 服务器 MLCC 约 50% 订单已绑长约，部分关键料交期达 61 周。",
      "text_en": "Yageo and Walsin raise general-purpose MLCC prices on Dec 7; Walsin 0603 single part numbers up as much as 93% (single-part quotes, not across the board) and 0402 up 30-50%; Samsung Electro-Mechanics refuses Apple price cuts (reported Dec 2); about 50% of AI-server MLCC orders are locked in long-term contracts, with some key parts at 61-week lead times."
+    },
+    {
+     "date": "2026-12-15",
+     "change": "2027 年一季度 MLCC 价格谈判结束、厂商报价明显分化（TrendForce 12-14）",
+     "text_en": "1Q27 MLCC price negotiations concluded with sharply divergent supplier quotes (TrendForce Dec 14)"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -687,6 +692,11 @@
      "date": "2026-12-14",
      "change": "LME 铜盘中低 11,841 美元/吨两周低位，上期所库存一周增至 40,060 吨",
      "text_en": "LME copper touched USD 11,841/t intraday, a two-week low; SHFE stocks rose to 40,060t in a week"
+    },
+    {
+     "date": "2026-12-15",
+     "change": "LME 期铜收 11,650 美元/吨续跌，沪铜主力 91,020 元/吨（-1.94%），冶炼厂拟削减精矿投料至少 10%（12-14）",
+     "text_en": "LME copper closed at USD 11,650/t, SHFE copper at CNY 91,020/t (-1.94%); smelters proposed concentrate feed cuts of at least 10% (Dec 14)"
     }
    ],
    "title": "铜价历史高位",
@@ -3368,6 +3378,11 @@
      "date": "2026-12-14",
      "change": "浙江某大厂 R32 内贸报价上调至 68,000 元/吨（+3,000），华东现货区间 63,500–64,500 元/吨未跟（12-11）",
      "text_en": "A major Zhejiang producer raised its domestic R32 quote to CNY 68,000/t (+3,000) while the East China spot range held at CNY 63,500-64,500/t (Dec 11)"
+    },
+    {
+     "date": "2026-12-15",
+     "change": "R32 主流成交价上移至 64,500–66,000 元/吨，企业内贸报价 68,000 元/吨，成交跟上报价（12-14）",
+     "text_en": "R32 mainstream transaction prices rose to CNY 64,500-66,000/t with domestic producer quotes at CNY 68,000/t, transactions catching up with quotes (Dec 14)"
     }
    ]
   },
@@ -4184,6 +4199,11 @@
      "date": "2026-11-25",
      "change": "LME 11-24 收紧 tom-next 借贷规则（阈值 50% 降至 30%）；现货升水由 11-23 纪录 405 美元/吨回落至 11-25 约 105.75 美元/吨；LME 铝收 2,799.50 美元/吨（+0.72%），沪铝 20,600 元/吨（-4.45%）。",
      "text_en": "LME tightened tom-next lending rules on Nov 24 (threshold cut from 50% to 30% of deliverable stocks); the cash premium fell from a record $405/t on Nov 23 to about $105.75/t on Nov 25; LME aluminum closed at $2,799.50/t (+0.72%), SHFE aluminum at RMB 20,600/t (-4.45%)."
+    },
+    {
+     "date": "2026-12-15",
+     "change": "沪铝主力跌 2.61% 至 18,860 元/吨，LME 铝现货升水走阔至约 334 美元/吨、库存 208,675 吨为 36 年低位（12-14）",
+     "text_en": "SHFE aluminum fell 2.61% to CNY 18,860/t while the LME cash premium widened to about USD 334/t and stocks hit a 36-year low of 208,675t (Dec 14)"
     }
    ],
    "title": "铝现货升水创 36 年纪录、LME 库存 1990 年以来最低",
@@ -5790,6 +5810,11 @@
      "date": "2026-12-14",
      "change": "512Gb TLC NAND 现货一周跌 20.46% 至 10.069 美元，128Gb MLC 合约价环比 -7.97% 首跌",
      "text_en": "512Gb TLC NAND spot fell 20.46% in a week to USD 10.069; 128Gb MLC contract price fell 7.97% MoM, first decline since Dec 2024"
+    },
+    {
+     "date": "2026-12-15",
+     "change": "中国 NAND 晶圆合约价或跌约 10%（DigiTimes 12-13，条件性口径），DRAM 交期缩短至 15 周（TrendForce 12-14）",
+     "text_en": "Chinese NAND wafer contract prices may fall about 10% (DigiTimes Dec 13, conditional); DRAM lead times shortened to 15 weeks (TrendForce Dec 14)"
     }
    ]
   },
@@ -6072,6 +6097,11 @@
      "date": "2026-12-07",
      "change": "A.O. Smith热水器+9.5%今日生效（钢与运费成本各+15%）；ICP住宅设备最高+7.5%（12-14）、Wilo水泵+7.5%（12-15）待生效。",
      "text_en": "A.O. Smith water heaters +9.5% effective today (steel and freight costs each +15%); ICP residential equipment up to +7.5% (Dec 14) and Wilo pumps +7.5% (Dec 15) still to take effect."
+    },
+    {
+     "date": "2026-12-15",
+     "change": "ICP 住宅设备最高 +7.5% 已于 12-14 生效，Wilo 水泵 +7.5% 于 12-15 生效",
+     "text_en": "ICP residential equipment up to +7.5% effective Dec 14; Wilo pumps +7.5% effective Dec 15"
     }
    ]
   },
@@ -6320,5 +6350,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
