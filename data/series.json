@@ -747,6 +747,11 @@
       "date": "2026-12-11",
       "value": 6.7088,
       "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-14",
+      "value": 6.7057,
+      "src": "chinamoney"
     }
   ],
   "silver_usd_oz": [
@@ -2205,6 +2210,11 @@
     {
       "date": "2026-12-11",
       "value": 92180,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-14",
+      "value": 91020,
       "src": "sina"
     }
   ],
