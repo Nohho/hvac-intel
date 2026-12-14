@@ -1,54 +1,54 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "window_days": 30,
   "items": [
     {
       "name": "电容",
-      "score": 97,
+      "score": 95,
       "hits": 36,
-      "sample": "MLCC 高容交期约 40 周，0603 部分报价涨 50%–70%、最高 93%，窗口内无新调价函"
+      "sample": "2027 年一季度 MLCC 价格谈判结束、厂商报价分化；高容交期约 40 周延续"
     },
     {
       "name": "IGBT Modules",
-      "score": 74,
-      "hits": 27,
+      "score": 71,
+      "hits": 26,
       "sample": "窗口内英飞凌/安森美/ST 无新涨价、分配或交期公告；ST 第四轮、恩智浦第三轮调价 2027-01-01 生效（幅度未披露）；延续交期口径英飞凌 IGBT 14–52 周、安森美"
     },
     {
       "name": "PCB Boards",
-      "score": 67,
+      "score": 68,
       "hits": 30,
-      "sample": "HVLP 铜箔缺口预测延续，电子布 12 月涨价已落地，窗口内无新涨价函"
+      "sample": "HVLP3&4 铜箔缺口 2026 年 4,688 吨、2028 年 11,097 吨（中信证券预测），窗口内无新涨价函"
     },
     {
       "name": "Circuit Breakers",
-      "score": 52,
-      "hits": 18,
+      "score": 49,
+      "hits": 17,
       "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Contactors",
-      "score": 52,
-      "hits": 18,
+      "score": 49,
+      "hits": 17,
       "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Relay",
-      "score": 52,
-      "hits": 18,
+      "score": 49,
+      "hits": 17,
       "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
       "name": "Hot Roll Steel, Coil & Sheet",
       "score": 48,
       "hits": 30,
-      "sample": "螺纹钢约 2,943–2,969 元/吨续跌，宝武 12 月硅钢价不变；美国钢管新价目表 12-14 生效最高 +100 美元/吨"
+      "sample": "统计局 12 月上旬螺纹钢 3,129.5 元/吨（-0.2%）、中板 3,288.2 元/吨持平、热轧板 3,179.1 元/吨（+0.2%）"
     },
     {
       "name": "Plate - Steel",
       "score": 48,
       "hits": 30,
-      "sample": "螺纹钢约 2,943–2,969 元/吨续跌，宝武 12 月硅钢价不变；美国钢管新价目表 12-14 生效最高 +100 美元/吨"
+      "sample": "统计局 12 月上旬螺纹钢 3,129.5 元/吨（-0.2%）、中板 3,288.2 元/吨持平、热轧板 3,179.1 元/吨（+0.2%）"
     },
     {
       "name": "Transformers (Large)",
@@ -63,34 +63,34 @@
       "sample": "Fromm 12-07 清单：nVent 电气连接 2027-01-01（CADDY 4.5%、ERICO 8.1%、ERIFLEX 4.4%、ILSCO 8.5%、LENTON "
     },
     {
-      "name": "模拟与电源 IC / MCU",
-      "score": 33,
-      "hits": 11,
-      "sample": "ST 第四轮调价确认：TrendForce 11-24 报道，11-04 客户函称部分产品自 2027-01-01 起涨价（幅度与料号未公开），前三轮分别于 4-26、6-28、8"
-    },
-    {
       "name": "Refrigerant",
-      "score": 32,
+      "score": 34,
       "hits": 30,
-      "sample": "浙江某大厂 R32 内贸报价 68,000 元/吨（+3,000）、R134a 68,000 元/吨（开源化工 12-11 单源转述）；ChemPriceHub 12-11 华东 "
+      "sample": "R32 主流成交 64,500–66,000 元/吨、企业内贸报价 68,000 元/吨，R134a 报价 68,000 元/吨（氟务在线口径 12-14）；ChemPriceHu"
     },
     {
       "name": "Copper & Silver",
       "score": 32,
       "hits": 32,
-      "sample": "LME 三月铜官方价 12,055.50 美元/吨（-1.92%）、盘中低 11,841 两周低位；沪铜 92,180 元/吨；上期所库存 40,060 吨（12-11/12）"
+      "sample": "LME 期铜收 11,650 美元/吨，沪铜主力 91,020 元/吨（-1.94%）；统计局 12 月上旬电解铜 99,512.5 元/吨、+3.0%"
     },
     {
       "name": "存储器",
       "score": 31,
       "hits": 27,
-      "sample": "NAND 现货一周 -20.46% 至 10.069 美元，MLC 合约 28.17 美元（-7.97%）；DRAM 合约 Q4 仍预计涨 10%–15%（TrendForce）"
+      "sample": "中国 NAND 晶圆合约价或跌约 10%（条件性口径），DRAM 交期缩短至 15 周（TrendForce 12-14）"
     },
     {
       "name": "Aluminum Fin Stock",
       "score": 30,
       "hits": 30,
-      "sample": "沪铝主力 19,225 元/吨周跌 8.3%；LME 铝三月 2,757、现货 2,975 美元/吨，升水收窄至 218，库存 209,425 吨（12-11）"
+      "sample": "沪铝主力 18,860 元/吨（-2.61%），LME 铝现货升水约 334 美元/吨、库存 208,675 吨（36 年低位）"
+    },
+    {
+      "name": "Magnets",
+      "score": 30,
+      "hits": 30,
+      "sample": "REPI 154.95（-0.68%），镨钕氧化物 735 元/千克（-0.73%），磁材原料压力边际缓和（AIC 12-14）"
     }
   ]
 }
