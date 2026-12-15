@@ -697,6 +697,11 @@
      "date": "2026-12-15",
      "change": "LME 期铜收 11,650 美元/吨续跌，沪铜主力 91,020 元/吨（-1.94%），冶炼厂拟削减精矿投料至少 10%（12-14）",
      "text_en": "LME copper closed at USD 11,650/t, SHFE copper at CNY 91,020/t (-1.94%); smelters proposed concentrate feed cuts of at least 10% (Dec 14)"
+    },
+    {
+     "date": "2026-12-16",
+     "change": "LME三月铜12-15盘中触一年低点11,490.50美元/吨后收复，洋山升水仍420美元/吨；LME第三次干预铝挤仓。",
+     "text_en": "LME 3-month copper hit a one-year intraday low of $11,490.50/t on Dec 15 before recovering; Yangshan premium held at $420/t; LME intervened in the aluminium squeeze for a third time."
     }
    ],
    "title": "铜价历史高位",
@@ -3383,6 +3388,11 @@
      "date": "2026-12-15",
      "change": "R32 主流成交价上移至 64,500–66,000 元/吨，企业内贸报价 68,000 元/吨，成交跟上报价（12-14）",
      "text_en": "R32 mainstream transaction prices rose to CNY 64,500-66,000/t with domestic producer quotes at CNY 68,000/t, transactions catching up with quotes (Dec 14)"
+    },
+    {
+     "date": "2026-12-16",
+     "change": "ChemPriceHub 12-14华东R32 63,500-64,500、R410A 55,000-56,000元/吨，与12-11持平，企业报价68,000元/吨与成交价差仍大。",
+     "text_en": "ChemPriceHub Dec 14 Huadong R32 RMB 63,500-64,500/t and R410A RMB 55,000-56,000/t, flat vs Dec 11; producer quotes at RMB 68,000/t still well above traded levels."
     }
    ]
   },
@@ -5815,6 +5825,11 @@
      "date": "2026-12-15",
      "change": "中国 NAND 晶圆合约价或跌约 10%（DigiTimes 12-13，条件性口径），DRAM 交期缩短至 15 周（TrendForce 12-14）",
      "text_en": "Chinese NAND wafer contract prices may fall about 10% (DigiTimes Dec 13, conditional); DRAM lead times shortened to 15 weeks (TrendForce Dec 14)"
+    },
+    {
+     "date": "2026-12-16",
+     "change": "美光12-17财报前瞻：指引营收615亿美元±15亿，HBM 2027年绝大部分位元已签约、价格同比显著上涨。",
+     "text_en": "Micron Dec 17 earnings preview: guidance revenue $61.5B +/- $1.5B; most 2027 HBM bits already contracted at significantly higher year-on-year prices."
     }
    ]
   },
@@ -6337,6 +6352,37 @@
      "date": "2026-12-13",
      "change": "AESO 12-11 生效：大型数据中心认定门槛由 75MW 降至 20MW（此前 75MW 以下申请已超 1,400MW），无配套发电的大型项目在电网可承受量确定前不再签 Demand Transmission Service 合同，过渡期桥接额度 0MW，首轮 BYOG 窗口 2027-01-06 开放 6 周，已分配 1,200MW 不受影响。",
      "text_en": "AESO rules effective Dec 11: the large data center threshold drops from 75MW to 20MW (sub-75MW applications already exceeded 1,400MW); large projects without tethered generation get no new Demand Transmission Service contracts until grid capacity is determined, interim bridge allocation is 0MW, the first BYOG window opens Jan 6, 2027 for six weeks, and the previously allocated 1,200MW is unaffected."
+    },
+    {
+     "date": "2026-12-16",
+     "change": "ERCOT 12-14停止审查Batch Zero外大负荷输电项目，并网收紧扩至得州。",
+     "text_en": "ERCOT on Dec 14 stopped reviewing large-load transmission projects outside Batch Zero, extending grid tightening to Texas."
+    }
+   ]
+  },
+  {
+   "id": "evt-abb-europe-expansion-2026",
+   "title": "ABB 2亿美元扩欧洲产能、数据中心订单翻倍",
+   "title_en": "ABB to spend $200M expanding European capacity as data-center orders more than double",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "change": "ABB 12-15宣布投资2亿美元扩欧洲产能，约1.1亿美元扩意大利Frosinone断路器工厂；数据中心断路器/UPS订单全球翻倍以上，电气化订单+58%。",
+     "text_en": "ABB announced on Dec 15 a $200M European capacity expansion, about $110M for the Frosinone circuit-breaker plant in Italy; data-center breaker/UPS orders more than doubled globally and electrification orders rose 58%."
+    }
+   ]
+  },
+  {
+   "id": "evt-jan2027-component-price-cluster",
+   "title": "2027年1月元器件调价簇：PI/Semtech/Altera/TE",
+   "title_en": "January 2027 component price-hike cluster: PI, Semtech, Altera, TE",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-16",
+     "change": "中电网12-14汇总：Power Integrations 2027Q1部分提价，Semtech 2026-12-01已涨价，Altera 2027-01-17调价，TE 2027-01-04全球价格调整。",
+     "text_en": "Dec 14 roundup: Power Integrations to raise some prices in 2027Q1, Semtech raised prices from Dec 1, 2026, Altera adjusts Jan 17, 2027, TE global adjustment Jan 4, 2027."
     }
    ]
   }
@@ -6350,5 +6396,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
