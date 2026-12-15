@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures changed about 3% in a week (SHFE main contract: 93,580 on Dec 7 to 91,020 CNY/t on Dec 14), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-15"
+      "sub": "Futures changed about 4% in a week (SHFE main contract: 94,220 on Dec 8 to 90,000 CNY/t on Dec 15), with an intraday range of 91,540–94,370 CNY/t; the spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), down sharply from the record 7,250 CNY/t on Nov 19 — the futures–spot divergence is narrowing. Updated 2026-12-16"
     },
     {
       "light": "y",
@@ -154,8 +154,8 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-11)",
-    "now_body": "LME 3M $12,055.5/t (Dec 11), already in the downside band; SHFE main contract 91,020 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_head": "Where we are now (2026-12-14)",
+    "now_body": "LME 3M $11,758/t (Dec 14), below the downside band's floor; SHFE main contract 90,000 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-11. Not trading advice."
   },
   "refrigerant": {
@@ -220,7 +220,7 @@
       {
         "d": "Latest spot",
         "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,000–56,000 CNY/t",
-        "body": "East China spot, verified 2026-12-11. (ChemPriceHub)"
+        "body": "East China spot, verified 2026-12-14. (ChemPriceHub)"
       },
       {
         "d": "Outlook",
