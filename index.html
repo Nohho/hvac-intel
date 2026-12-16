@@ -311,7 +311,7 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .sparkname{flex:none;width:84px;font-size:13px;font-weight:700;color:var(--navy)}
 .sparkwrap{flex:1;min-width:0;line-height:0}
 .sparklv{flex:none;width:126px;text-align:right;font-size:12px;color:var(--mut)}
-.sparklv b{display:block;font-size:14px;color:var(--ink)}
+.sparklv b{display:block;font-size:14px;color:var(--ink);white-space:nowrap}
 /* 六期草稿：管理态势卡 / 预警影响面行 */
 .sitcard{margin-top:10px}
 .sitcard h3{font-size:15px;margin-top:0}
@@ -553,7 +553,7 @@ zh:{
  evst_rumor:"传闻",evst_notified:"已通知",evst_effective:"已生效",evst_landed:"已落地",evst_expired:"已失效",
  cd_future:"距生效 {n} 天",cd_today:"今日生效",cd_past:"已生效",
  ev_new:"新事件",warn_changed:"今日变化",warn_ongoing:"持续跟踪（无变化）",ev_progress:"今日新进展 · 第{n}天",ev_tracking:"第{n}天 · 上次 {d}",
- sp_title:"关键指标走势",sp_sub:"日度数据 · {a} – {b}",
+ sp_title:"关键指标走势",sp_sub:"日度数据 · {a} – {b} · 美元价不含税、人民币价含税",
  cw_cnt:"专题 · 数据截至 {d} · 状态每周复核",cw_guide:"铜看「波动管理」，冷媒看「政策锁量」。本节收拢两类关键原料的价格走势、机构预测、情景研判与政策节点；日内动态仍见第五节供应商动态，风险提示见第六节预警与建议。",
  cw_status_t:"专题状态 · 四项研判",cw_status_src:"状态灯为研判结论（红=高位/收紧，黄=高波动/拉锯，绿=格局未变），每周复核、事件驱动临时更新；依据见本节各模块。",
  cw_cu_t:"铜价走势 · {r}日度",cw_shfe:"沪铜主力连续 · 日收盘（元/吨，含税）",cw_lme:"LME 3M 铜（美元/吨，不含税）",cw_range:"近一年高 {hi} / 低 {lo}",cw_5d:"近 5 交易日",
@@ -565,7 +565,7 @@ zh:{
  cw_arch_no:"该日期暂无存档（存档自 2026-11-10 起）",
  back_top:"返回顶部",
  cw_u_cny:"元/吨",cw_u_usd:"美元/吨",
- sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨（不含税）",sp_ag:"白银",sp_ag_u:"美元/盎司（不含税）",sp_fx:"美元/人民币",sp_fx_u:"元",sp_steel:"沪钢（螺纹）",sp_steel_u:"元/吨（含税）",
+ sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨",sp_ag:"白银",sp_ag_u:"美元/盎司",sp_fx:"美元/人民币",sp_fx_u:"元",sp_steel:"沪钢（螺纹）",sp_steel_u:"元/吨",
  sit_title:"管理态势 · 近 7 天",
  sit_warn:"近 7 天预警",sit_warn_unit:" 条 · 高紧迫 {h}",
  sit_trend:"较前 7 天 {d} 条（{p}）· {w}",sit_up:"升温",sit_down:"降温",sit_flat:"持平",
@@ -656,7 +656,7 @@ en:{
  evst_rumor:"Rumor",evst_notified:"Announced",evst_effective:"In effect",evst_landed:"Implemented",evst_expired:"Expired",
  cd_future:"Takes effect in {n} days",cd_today:"Takes effect today",cd_past:"In effect",
  ev_new:"New event",warn_changed:"Changed today",warn_ongoing:"Ongoing (unchanged)",ev_progress:"Updated today · day {n}",ev_tracking:"Day {n} · last {d}",
- sp_title:"Key indicator trends",sp_sub:"Daily data · {a} – {b}",
+ sp_title:"Key indicator trends",sp_sub:"Daily data · {a} – {b} · USD ex-tax, CNY incl. tax",
  cw_cnt:"Topic · data as of {d} · status reviewed weekly",cw_guide:"Copper is about managing volatility; refrigerants are about policy-locked supply. This section gathers prices, institutional forecasts, scenarios and policy dates for the two key inputs; intraday moves remain in Section 5 and risk alerts in Section 6.",
  cw_status_t:"Topic status · four assessments",cw_status_src:"Lights are assessments (red = highs/tightening, amber = volatility/standoff, green = pattern unchanged), reviewed weekly and updated on events; evidence in the modules below.",
  cw_cu_t:"Copper prices · {r} daily",cw_shfe:"SHFE copper, continuous · daily close (CNY/t, VAT incl.)",cw_lme:"LME copper 3M (USD/t, ex-tax)",cw_range:"1Y high {hi} / low {lo}",cw_5d:"5 sessions",
@@ -668,7 +668,7 @@ en:{
  cw_arch_no:"No archive for this date (archives start 2026-11-10)",
  back_top:"Back to top",
  cw_u_cny:"CNY/t",cw_u_usd:"USD/t",
- sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t (ex-tax)",sp_ag:"Silver",sp_ag_u:"USD/ozt (ex-tax)",sp_fx:"USD/CNY",sp_fx_u:"CNY",sp_steel:"SHFE Rebar",sp_steel_u:"CNY/t (incl. tax)",
+ sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t",sp_ag:"Silver",sp_ag_u:"USD/ozt",sp_fx:"USD/CNY",sp_fx_u:"CNY",sp_steel:"SHFE Rebar",sp_steel_u:"CNY/t",
  sit_title:"Management Snapshot · Last 7 Days",
  sit_warn:"Warnings — last 7 days",sit_warn_unit:" warnings · {h} high-urgency",
  sit_trend:"vs prior 7 days: {d} ({p}) · {w}",sit_up:"Heating up",sit_down:"Cooling down",sit_flat:"Steady",
