@@ -1535,8 +1535,8 @@ function paintSpark(){
     const pts=(SERIES[d.k]||[]).filter(p=>p&&isFinite(+p.value)&&(!CURDATE||p.date<=CURDATE));
     if(pts.length<2)return;
     const first=pts[0],last=pts[pts.length-1];
-    if(!rngA||first.date<rngA)rngA=first.date;
-    if(!rngB||last.date>rngB)rngB=last.date;
+    if(!rngA||first.date>rngA)rngA=first.date;
+    if(!rngB||last.date<rngB)rngB=last.date;
     const pct=(last.value-first.value)/first.value*100;
     const pcol=pct>0?"#d4695c":pct<0?"#4a9457":"var(--mut)";
     rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap">${sparkSVG(pts)}</span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")} ${esc(d.unit)}</b>${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></div>`);
