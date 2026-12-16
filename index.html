@@ -565,7 +565,7 @@ zh:{
  cw_arch_no:"该日期暂无存档（存档自 2026-11-10 起）",
  back_top:"返回顶部",
  cw_u_cny:"元/吨",cw_u_usd:"美元/吨",
- sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨（不含税）",sp_ag:"白银",sp_ag_u:"美元/盎司（不含税）",sp_fx:"美元/人民币",sp_fx_u:"元",
+ sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨（不含税）",sp_ag:"白银",sp_ag_u:"美元/盎司（不含税）",sp_fx:"美元/人民币",sp_fx_u:"元",sp_steel:"沪钢（螺纹）",sp_steel_u:"元/吨（含税）",
  sit_title:"管理态势 · 近 7 天",
  sit_warn:"近 7 天预警",sit_warn_unit:" 条 · 高紧迫 {h}",
  sit_trend:"较前 7 天 {d} 条（{p}）· {w}",sit_up:"升温",sit_down:"降温",sit_flat:"持平",
@@ -668,7 +668,7 @@ en:{
  cw_arch_no:"No archive for this date (archives start 2026-11-10)",
  back_top:"Back to top",
  cw_u_cny:"CNY/t",cw_u_usd:"USD/t",
- sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t (ex-tax)",sp_ag:"Silver",sp_ag_u:"USD/ozt (ex-tax)",sp_fx:"USD/CNY",sp_fx_u:"CNY",
+ sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t (ex-tax)",sp_ag:"Silver",sp_ag_u:"USD/ozt (ex-tax)",sp_fx:"USD/CNY",sp_fx_u:"CNY",sp_steel:"SHFE Rebar",sp_steel_u:"CNY/t (incl. tax)",
  sit_title:"Management Snapshot · Last 7 Days",
  sit_warn:"Warnings — last 7 days",sit_warn_unit:" warnings · {h} high-urgency",
  sit_trend:"vs prior 7 days: {d} ({p}) · {w}",sit_up:"Heating up",sit_down:"Cooling down",sit_flat:"Steady",
@@ -1526,6 +1526,7 @@ function paintSpark(){
   const defs=[
     {k:"aluminium_lme_usd_t",name:t("sp_alu"),unit:t("sp_alu_u")},
     {k:"silver_usd_oz",name:t("sp_ag"),unit:t("sp_ag_u")},
+    {k:"steel_rb_cny_t",name:t("sp_steel"),unit:t("sp_steel_u")},
     {k:"usdcny",name:t("sp_fx"),unit:t("sp_fx_u"),dec:4}
   ];
   const rows=[];
