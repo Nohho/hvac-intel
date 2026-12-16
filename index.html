@@ -309,7 +309,9 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .sparkrow{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #f0f4f8}
 .sparkrow:last-child{border-bottom:none}
 .sparkname{flex:none;width:84px;font-size:13px;font-weight:700;color:var(--navy)}
-.sparkwrap{flex:1;min-width:0;line-height:0}
+.sparkwrap{flex:1;min-width:0;line-height:0;position:relative;touch-action:pan-y}
+.sparktip{position:absolute;top:-26px;transform:translateX(-50%);background:var(--navy);color:#fff;font-size:12px;line-height:1.4;padding:2px 8px;border-radius:6px;white-space:nowrap;pointer-events:none;display:none;z-index:3}
+.sparkdot{position:absolute;width:8px;height:8px;border-radius:50%;background:#1e86d6;border:2px solid #fff;transform:translate(-50%,-50%);pointer-events:none;display:none;z-index:2}
 .sparklv{flex:none;width:126px;text-align:right;font-size:12px;color:var(--mut)}
 .sparklv b{display:block;font-size:14px;color:var(--ink);white-space:nowrap}
 /* 六期草稿：管理态势卡 / 预警影响面行 */
@@ -1539,11 +1541,32 @@ function paintSpark(){
     if(!rngB||last.date<rngB)rngB=last.date;
     const pct=(last.value-first.value)/first.value*100;
     const pcol=pct>0?"#d4695c":pct<0?"#4a9457":"var(--mut)";
-    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap">${sparkSVG(pts)}</span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")} ${esc(d.unit)}</b>${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></div>`);
+    d._pts=pts;
+    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap" data-k="${d.k}">${sparkSVG(pts)}<span class="sparkdot"></span><span class="sparktip"></span></span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")} ${esc(d.unit)}</b>${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></div>`);
   });
   if(!rows.length){box.style.display="none";box.replaceChildren();return;}
   box.innerHTML=`<h3 style="margin-top:0;font-size:14.5px">${ICO.chart}${t("sp_title")}<span class="rrsub" style="font-weight:400;color:var(--mut);font-size:12px;margin-left:6px">${fmt(t("sp_sub"),{a:mmdd(rngA),b:mmdd(rngB)})}</span></h3>`+rows.join("");
   box.style.display="block";
+  box.querySelectorAll(".sparkwrap").forEach(w=>{
+    const d=defs.find(x=>x.k===w.dataset.k);if(!d||!d._pts)return;
+    const pts=d._pts,tip=w.querySelector(".sparktip"),dot=w.querySelector(".sparkdot");
+    const vs=pts.map(p=>+p.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),rg=(mx-mn)||1;
+    const show=e=>{
+      const r=w.getBoundingClientRect();if(!r.width)return;
+      const fx=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));
+      const i=Math.round(fx*(pts.length-1)),p=pts[i];
+      const px=(2+i*256/(pts.length-1))/260*100;
+      const py=(3+(1-(+p.value-mn)/rg)*42)/48*100;
+      dot.style.left=px+"%";dot.style.top=py+"%";dot.style.display="block";
+      tip.textContent=p.date+" \u00b7 "+(d.dec?Number(p.value).toFixed(d.dec):Number(p.value).toLocaleString("en-US"))+" "+d.unit;
+      tip.style.left=Math.min(88,Math.max(12,px))+"%";tip.style.display="block";
+    };
+    const hide=()=>{tip.style.display="none";dot.style.display="none";};
+    w.addEventListener("pointermove",show);
+    w.addEventListener("pointerdown",show);
+    w.addEventListener("pointerleave",hide);
+    w.addEventListener("pointerup",hide);
+  });
 }
 async function loadSeries(){
   try{
