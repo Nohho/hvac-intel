@@ -1513,13 +1513,13 @@ async function paintSituation(date,dayData){
 /* ---- 关键指标走势（data/series.json；缺失或点数不足时静默隐藏） ---- */
 let SERIES=null,BAI=null,CHP=null,PS=null;
 function sparkSVG(pts){
-  const w=260,h=30;
+  const w=260,h=48;
   const vs=pts.map(p=>+p.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),rg=(mx-mn)||1;
   const X=i=>Math.round(2+i*(w-4)/(pts.length-1)*100)/100;
   const Y=v=>Math.round((3+(1-(v-mn)/rg)*(h-6))*100)/100;
   const line=pts.map((p,i)=>X(i)+","+Y(+p.value)).join(" ");
   const last=pts[pts.length-1];
-  return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${line}" fill="none" stroke="#1e86d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><circle cx="${X(pts.length-1)}" cy="${Y(+last.value)}" r="2.6" fill="#1e86d6"/></svg>`;
+  return `<svg viewBox="0 0 ${w} ${h}" width="100%" height="${h}" preserveAspectRatio="none" aria-hidden="true"><polygon points="${X(0)},${h-1} ${line} ${X(pts.length-1)},${h-1}" fill="rgba(30,134,214,.08)"/><polyline points="${line}" fill="none" stroke="#1e86d6" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke"/><circle cx="${X(pts.length-1)}" cy="${Y(+last.value)}" r="2.6" fill="#1e86d6"/></svg>`;
 }
 function paintSpark(){
   const box=document.getElementById("sparkband");if(!box)return;
