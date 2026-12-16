@@ -1524,10 +1524,10 @@ function sparkSVG(pts){
 function paintSpark(){
   const box=document.getElementById("sparkband");if(!box)return;
   const defs=[
+    {k:"usdcny",name:t("sp_fx"),unit:t("sp_fx_u"),dec:4},
     {k:"aluminium_lme_usd_t",name:t("sp_alu"),unit:t("sp_alu_u")},
     {k:"silver_usd_oz",name:t("sp_ag"),unit:t("sp_ag_u")},
-    {k:"steel_rb_cny_t",name:t("sp_steel"),unit:t("sp_steel_u")},
-    {k:"usdcny",name:t("sp_fx"),unit:t("sp_fx_u"),dec:4}
+    {k:"steel_rb_cny_t",name:t("sp_steel"),unit:t("sp_steel_u")}
   ];
   const rows=[];
   let rngA="",rngB="";
