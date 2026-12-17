@@ -5,7 +5,7 @@
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 2% in a week (SHFE main contract: 93,750 on Dec 9 to 91,500 CNY/t on Dec 16), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 0 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-18"
+      "sub": "Futures fell about 1% in a week (SHFE main contract: 93,950 on Dec 10 to 93,100 CNY/t on Dec 17), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 2,950 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-18"
     },
     {
       "light": "y",
@@ -30,7 +30,7 @@
     "spot_rows": [
       {
         "d": "Spot",
-        "head": "Yangshan premium $420/t (Dec 15)",
+        "head": "SHFE spot premium 2,950 CNY/t",
         "body": "SHFE inventory 40,060 t (week of 2026-12-11, +33.5% WoW); SMM national social inventory above 60,000 t (Dec 14)."
       },
       {
@@ -155,7 +155,7 @@
       }
     ],
     "now_head": "Where we are now (2026-12-16)",
-    "now_body": "LME 3M $11,580/t (Dec 15 close, Westmetall official settlement); Dec 16 intraday $11,738/t, still below the downside band's $12,000/t floor; SHFE main contract 91,500 CNY/t (Dec 16). Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_body": "LME 3M $11,700/t (Dec 16), below the downside band's floor; SHFE main contract 93,100 CNY/t, spot premium 2,950 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-18. Not trading advice."
   },
   "refrigerant": {
