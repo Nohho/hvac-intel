@@ -680,17 +680,24 @@ details.ps summary{min-height:44px;display:flex;align-items:center;color:var(--l
 .cw-tip .neg{color:var(--dn-on-tip)}
 .cw-clonewrap{background:var(--card);box-shadow:0 2px 6px var(--shadow-color)}
 
-/* Trend band: 66px name / 40px line / 96px value column */
-.sparkrow{display:grid;grid-template-columns:66px minmax(0,1fr) 96px;align-items:center;gap:8px;
-  min-height:56px;padding:8px 0;border-bottom:.5px solid var(--sep)}
-.sparkname{width:66px;font-size:var(--fs-footnote);color:var(--label);line-height:1.35}
-.sparkwrap{height:40px}
+/* Trend band: 84px name / 40px line / 96px value column. Name column
+   widened 66->84px (2026-12-17 phone screenshot: 66px stacked CJK names
+   vertically); hover unified with axis charts (dashed guide + cw-tip
+   card centred on its own row, edge-flipping); selection/callout off so
+   iOS long-press shows no selection handles over the line. */
+.sparkrow{display:grid;grid-template-columns:84px minmax(0,1fr) 96px;align-items:center;gap:8px;
+  min-height:56px;padding:8px 0;border-bottom:.5px solid var(--sep);
+  user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.sparkname{width:84px;font-size:var(--fs-footnote);color:var(--label);line-height:1.35;word-break:keep-all}
+.sparkwrap{height:40px;cursor:crosshair}
+.sparkguide{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--label2);
+  transform:translateX(-.5px);pointer-events:none;display:none;z-index:1}
 .sparkwrap svg{height:40px;display:block}
 .sparklv{width:96px;text-align:right;color:var(--label2);font-size:var(--fs-caption);line-height:1.35}
 .sparklv b{display:block;font-size:var(--fs-body);color:var(--label);white-space:nowrap}
 .sparkunit,.sparkmeta{display:block;white-space:nowrap}
-.sparktip{background:var(--tooltip-bg);color:var(--tooltip-fg)}
-.sparkdot{background:var(--blue);border-color:var(--card)}
+.sparktip{top:50%;transform:translateY(-50%);z-index:5}
+.sparkdot{background:var(--blue);border-color:var(--card);z-index:2}
 
 /* Dialog + back-to-top */
 #calsub{background:var(--card);color:var(--label);border-radius:var(--r-lg)}
@@ -1981,6 +1988,25 @@ function chartLegend(items){
   return `<div class="cw-leg">`+items.map(it=>`<span class="lg"><i${it.cls?` class="${it.cls}"`:""}></i>${esc(it.label)}</span>`).join("")+`</div>`;
 }
 function chartIndexFromFraction(fx,count){return Math.round(fx*(count-1));}
+/* Shared hover tooltip (2026-12-17): trend-band sparks and axis charts
+   render the SAME card (big value + date + day change) and flip at the
+   container edge the same way, so hover feel is uniform site-wide. */
+function chartDayPct(pts,i){
+  if(i<=0||!pts[i-1]||!+pts[i-1].value)return null;
+  return (+pts[i].value-+pts[i-1].value)/+pts[i-1].value*100;
+}
+function chartTipHTML(val,unit,date,pct){
+  let chg="";
+  if(pct!==null&&pct!==undefined&&isFinite(pct))
+    chg=` \u00b7 <span class="${pct>=0?"pos":"neg"}">${pct>=0?"+":""}${pct.toFixed(2)}%</span>`;
+  return `<b>${esc(val)} ${esc(unit)}</b><br>${esc(date)}${chg}`;
+}
+function chartTipLeft(px,tw,boxW){
+  let left=px+10;
+  if(left+tw>boxW-4)left=px-tw-10;
+  if(left<4)left=4;
+  return left;
+}
 function chartSparkPos(pts,p,i,o){
   o=o||{};const w=o.width||260,h=o.height||48,padX=o.padX===undefined?2:o.padX,padY=o.padY===undefined?3:o.padY;
   const vs=pts.map(q=>+q.value),mn=Math.min.apply(null,vs),mx=Math.max.apply(null,vs),rg=(mx-mn)||1;
@@ -2068,28 +2094,31 @@ function paintSpark(){
     const pct=(last.value-first.value)/first.value*100;
     const pcol=pct>0?"var(--red)":pct<0?"var(--green)":"var(--label2)";
     d._pts=pts;
-    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap" data-k="${d.k}">${sparkSVG(pts)}<span class="sparkdot"></span><span class="sparktip"></span></span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")}</b><span class="sparkunit">${esc(d.unit)}</span><span class="sparkmeta">${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></span></div>`);
+    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap" data-k="${d.k}">${sparkSVG(pts)}<span class="sparkguide"></span><span class="sparkdot"></span><span class="cw-tip sparktip"></span></span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")}</b><span class="sparkunit">${esc(d.unit)}</span><span class="sparkmeta">${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></span></div>`);
   });
   if(!rows.length){box.style.display="none";box.replaceChildren();return;}
   box.innerHTML=`<h3 style="margin-top:0;font-size:var(--fs-body)">${ICO.chart}${t("sp_title")}<span class="rrsub" style="font-weight:400;color:var(--mut);font-size:var(--fs-caption);margin-left:6px">${fmt(t("sp_sub"),{a:rngA,b:rngB})}</span></h3>`+rows.join("");
   box.style.display="block";
   box.querySelectorAll(".sparkwrap").forEach(w=>{
     const d=defs.find(x=>x.k===w.dataset.k);if(!d||!d._pts)return;
-    const pts=d._pts,tip=w.querySelector(".sparktip"),dot=w.querySelector(".sparkdot");
+    const pts=d._pts,tip=w.querySelector(".sparktip"),dot=w.querySelector(".sparkdot"),guide=w.querySelector(".sparkguide");
     const show=e=>{
       const r=w.getBoundingClientRect();if(!r.width)return;
       const fx=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width));
       const i=chartIndexFromFraction(fx,pts.length),p=pts[i];
       const _pos=chartSparkPos(pts,p,i),px=_pos.x,py=_pos.y;
+      guide.style.left=px+"%";guide.style.display="block";
       dot.style.left=px+"%";dot.style.top=py+"%";dot.style.display="block";
-      tip.textContent=p.date+" \u00b7 "+(d.dec?Number(p.value).toFixed(d.dec):Number(p.value).toLocaleString("en-US"))+" "+d.unit;
-      tip.style.left=Math.min(88,Math.max(12,px))+"%";tip.style.display="block";
+      tip.innerHTML=chartTipHTML(d.dec?Number(p.value).toFixed(d.dec):Number(p.value).toLocaleString("en-US"),d.unit,p.date,chartDayPct(pts,i));
+      tip.style.display="block";
+      tip.style.left=chartTipLeft(px/100*r.width,tip.offsetWidth,r.width)+"px";
     };
-    const hide=()=>{tip.style.display="none";dot.style.display="none";};
+    const hide=()=>{tip.style.display="none";dot.style.display="none";guide.style.display="none";};
     w.addEventListener("pointermove",show);
     w.addEventListener("pointerdown",show);
     w.addEventListener("pointerleave",hide);
     w.addEventListener("pointerup",hide);
+    w.addEventListener("pointercancel",hide);
   });
 }
 async function loadSeries(){
@@ -2268,22 +2297,20 @@ function cwShowTip(cid,i,tmMs){
   if(g.dual){
     html="";
     if(hdOk){
-      let chg="";
-      if(ii>0){const pc=(+p.value-+g.pts[ii-1].value)/+g.pts[ii-1].value*100;chg=` <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;}
+      let chg="";const pc=chartDayPct(g.pts,ii);
+      if(pc!==null)chg=` <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;
       html=`<b>${Number(p.value).toLocaleString("en-US")}</b> ${esc(t("cw_leg_hd"))} · ${esc(p.date.slice(5))}${chg}`;
     }
     if(p2)html+=(html?"<br>":"")+`<b>${Number(p2.value).toLocaleString("en-US")}</b> ${esc(t("cw_leg_bai"))} · ${esc(p2.date.slice(5))}`;
   }else{
-    let chg="";
-    if(ii>0){const pc=(+p.value-+g.pts[ii-1].value)/+g.pts[ii-1].value*100;chg=` · <span class="${pc>=0?"pos":"neg"}">${pc>=0?"+":""}${pc.toFixed(2)}%</span>`;}
-    html=`<b>${Number(p.value).toLocaleString("en-US")} ${esc(g.unit)}</b><br>${esc(p.date)}${chg}`;
+    html=chartTipHTML(Number(p.value).toLocaleString("en-US"),g.unit,p.date,chartDayPct(g.pts,ii));
   }
   tip.innerHTML=html;
   const r=svg.getBoundingClientRect();
   tip.style.display="block";
   const tipY=hdOk?Y:(p2?Y2:Y);
   const px=X/g.w*r.width,py=tipY/g.h*r.height,tw=tip.offsetWidth,th=tip.offsetHeight;
-  let left=px+10;if(left+tw>box.clientWidth-4)left=px-tw-10;if(left<4)left=4;
+  let left=chartTipLeft(px,tw,box.clientWidth);
   let top=py-th-8;if(top<4)top=py+10;
   tip.style.left=left+"px";tip.style.top=top+"px";
 }
