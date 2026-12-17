@@ -383,6 +383,11 @@
      "date": "2026-12-15",
      "change": "2027 年一季度 MLCC 价格谈判结束、厂商报价明显分化（TrendForce 12-14）",
      "text_en": "1Q27 MLCC price negotiations concluded with sharply divergent supplier quotes (TrendForce Dec 14)"
+    },
+    {
+     "date": "2026-12-18",
+     "change": "村田社长称订单远超供应能力，村田/太阳诱电高阶AI料号B/B Ratio升至1.9-2倍，村田预计2027年1月正式调涨。",
+     "text_en": "Murata said orders far exceed supply capacity; Murata/Taiyo Yuden high-end AI MLCC book-to-bill rose to 1.9-2x, and Murata expects a formal price hike in January 2027."
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -707,6 +712,11 @@
      "date": "2026-12-17",
      "change": "沪铜12-16收涨2.02%至91,500元/吨，LME盘中11,738美元/吨；刚果海关扣留45家铜钴矿企出口，大型生产商未列入。",
      "text_en": "SHFE copper closed up 2.02% at RMB 91,500/t on Dec 16, LME intraday $11,738/t; Congo customs held exports from 45 copper/cobalt miners, major producers not included."
+    },
+    {
+     "date": "2026-12-18",
+     "change": "LME三月铜12-17收11,998美元/吨（约+3.1%），沪铜近月收93,100元/吨（+2.65%）；上海现货升水均值回落至2,950元/吨，社会库存升至7万吨上方，刚果扣留未见放行。",
+     "text_en": "LME 3-month copper closed at $11,998/t on Dec 17 (about +3.1%); SHFE near-month copper closed at 93,100 yuan/t (+2.65%); Shanghai spot premium eased to 2,950 yuan/t on average, social inventory rose above 70,000 t, and the Congo export hold showed no sign of release."
     }
    ],
    "title": "铜价历史高位",
@@ -5845,6 +5855,11 @@
      "date": "2026-12-17",
      "change": "TrendForce 12-16现货周报：DDR5周跌5.28%至53.20美元，512Gb TLC NAND晶圆跌6.89%至9.375美元；美光12-17盘后财报待验证。",
      "text_en": "TrendForce Dec 16 spot update: DDR5 down 5.28% weekly to $53.20, 512Gb TLC NAND wafer down 6.89% to $9.375; Micron earnings after close on Dec 17 pending."
+    },
+    {
+     "date": "2026-12-18",
+     "change": "美光FY2027 Q1营收636.1亿美元超指引上限、Q2指引680亿美元；现货DDR4 8Gb跌至39.36美元，合约紧现货松分化加剧。",
+     "text_en": "Micron FY2027 Q1 revenue of $63.61B beat the top of guidance, with Q2 guidance at $68B; DDR4 8Gb spot fell to $39.36, widening the contract-tight/spot-soft divergence."
     }
    ]
   },
@@ -6400,6 +6415,19 @@
      "text_en": "Dec 14 roundup: Power Integrations to raise some prices in 2027Q1, Semtech raised prices from Dec 1, 2026, Altera adjusts Jan 17, 2027, TE global adjustment Jan 4, 2027."
     }
    ]
+  },
+  {
+   "id": "evt-inspur-affiliate-bytedance-2026",
+   "title": "路透：浪潮关联企业向字节跳动供货至少40亿美元服务器",
+   "title_en": "Reuters: Inspur-linked firms shipped at least $4B of servers to ByteDance",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "change": "路透12-16分析货运记录称浪潮关联企业向字节跳动供应至少40亿美元计算设备，约占字节2022年以来进口至东南亚服务器总额40%，报道未认定违法；关联企业规则暂停节点2027-01-10。",
+     "text_en": "Reuters on Dec 16 analyzed shipping records showing Inspur-linked firms supplied at least $4B of computing equipment to ByteDance, about 40% of ByteDance server imports into Southeast Asia since 2022, without finding illegality; the affiliates rule pause node is Jan 10, 2027."
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6411,5 +6439,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-17"
+ "updated": "2026-12-18"
 }
