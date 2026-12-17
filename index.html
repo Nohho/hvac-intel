@@ -720,6 +720,18 @@ footer.site{color:var(--label2)}
   .railsearch input:focus{border-color:var(--blue);background:var(--card);box-shadow:0 0 0 3px var(--focus-ring)}
   .rs-meta{color:var(--label2)}
 }
+
+/* Horizontal scrollers: right-edge fade hints more content (2026-12-17
+   screenshot fix). Alpha mask, so it works on glass/card in light+dark;
+   resident at scroll end (last pill slightly faded) by design. */
+.dpills{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+@media(max-width:1023px){
+  nav.secnav{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+}
+@media (forced-colors:active){.dpills,nav.secnav{-webkit-mask-image:none;mask-image:none}}
+/* Situation cells render labelled placeholders first; async fills replace
+   them, so the wide grid never shows a blank card (2026-12-17 fix). */
+.sit-loading{color:var(--label3)}
 @media print{
   :root{color-scheme:light;--bg:#ffffff;--card:#ffffff;--card2:#ffffff;--label:#111318;
   --label2:#444a54;--heading:#173a5e;--sep:#c9ced8;--line:#c9ced8;--glass:#ffffff}
@@ -1486,7 +1498,7 @@ function renderMain(d){
     +`<div id="supplybase"><div class="card"><div class="loading">${t("sb_loading")}</div></div></div>`;
 
   $("#main").innerHTML=dataErrCard(issues.top)
-   +`<div class="card sitcard" id="sitcard" style="display:none"><h3>${ICO.chart}${t("sit_title")}</h3><div class="sit-grid"><div class="sit-cell" id="sit-warn"></div><div class="sit-cell" id="sit-eff" style="display:none"></div><div class="sit-cell" id="sit-nodes"></div><div class="sit-cell" id="sit-closed" style="display:none"></div><div class="sit-cell" id="sit-thin" style="display:none"></div></div></div>`
+   +`<div class="card sitcard" id="sitcard" style="display:none"><h3>${ICO.chart}${t("sit_title")}</h3><div class="sit-grid"><div class="sit-cell" id="sit-warn"><div class="sit-lab">${t("sit_warn")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-eff"><div class="sit-lab">${t("sit_eff")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-nodes"></div><div class="sit-cell" id="sit-closed"><div class="sit-lab">${t("sit_closed")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-thin"><div class="sit-lab">${t("sit_thin")}</div><div class="sit-big sit-loading">\u2026</div></div></div></div>`
    +`<section class="blk" id="s1">${s1}</section>`
    +`<section class="blk" id="s2">${s2}</section>`
    +`<section class="blk" id="s3">${s3}</section>`
@@ -1704,8 +1716,9 @@ function soleBadge(name){
 /* 态势卡第五格：单一/双来源品类 ∩ 近期风险榜；任一数据未就绪则保持隐藏 */
 async function sitThinCell(){
   const el0=document.getElementById("sit-thin");if(!el0)return;
-  const ss=await soleSourceJson();if(!ss)return;
-  const rr=await riskRankJson();if(!rr)return;
+  const hide=()=>{const e=document.getElementById("sit-thin");if(e)e.style.display="none";};
+  const ss=await soleSourceJson();if(!ss){hide();return;}
+  const rr=await riskRankJson();if(!rr){hide();return;}
   const el=document.getElementById("sit-thin");if(!el)return;
   const risk=new Set((rr.items||[]).map(i=>i.name));
   const rscore={};(rr.items||[]).forEach(i=>{rscore[i.name]=i.score||0;});
@@ -1790,7 +1803,7 @@ function sitDayDiff(a,b){
   const x=p(a),y=p(b);return (x==null||y==null)?null:Math.round((y-x)/86400000);
 }
 function sitEventCells(){
-  if(!EVDATA)return;
+  if(!EVDATA){if(EVFAIL)["sit-eff","sit-closed"].forEach(id=>{const e=document.getElementById(id);if(e)e.style.display="none";});return;}
   const eff=document.getElementById("sit-eff"),cls=document.getElementById("sit-closed");
   if(eff){
     const hits=EVDATA.filter(e=>e.status==="已生效"&&/涨价|调价|提价/.test(String(e.title||"")));
