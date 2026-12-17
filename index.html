@@ -414,8 +414,6 @@ details.ps summary{cursor:pointer;font-size:var(--fs-body);font-weight:700;color
 .cw-clonewrap{position:fixed;left:0;z-index:18;overflow:hidden;pointer-events:none;display:none;background:var(--card);box-shadow:0 2px 6px var(--shadow-color)}
 .cw-clonewrap .cw-table{margin-top:0}
 .infobar{font-size:var(--fs-footnote);color:var(--heading);background:var(--tint);border:1px solid var(--line);border-radius:var(--r-md);padding:8px 12px;margin:10px 0;line-height:1.6}
-.railsearch.msearch{display:none}
-@media(max-width:1023px){.railsearch.msearch{display:block;margin-top:12px}}
 /* ---- 现代化（2026-11-20 · modern-web-guidance 对照） ---- */
 :focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 #s5,#s7,#s8{content-visibility:auto;contain-intrinsic-size:auto 900px}
@@ -512,7 +510,6 @@ header.top .sub{color:var(--label2);font-size:var(--fs-footnote);margin:0 4px 10
 .hdlinks button,.hdlinks a{min-height:40px;display:inline-flex;align-items:center;gap:2px;
   color:var(--blue);font-size:var(--fs-footnote);text-decoration:none;padding:0 8px;border-radius:var(--r-md)}
 .hdlinks button:hover,.hdlinks a:hover{background:var(--fill);color:var(--blue)}
-.railsearch.msearch{margin:4px 0 10px}
 .railsearch input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:var(--r-md);
   padding:0 12px 0 34px;font-size:var(--fs-body);color:var(--label);background:var(--fill)}
 .rs-meta{color:var(--label2);font-size:var(--fs-caption);padding:4px 4px 0}
@@ -747,17 +744,40 @@ footer.site{color:var(--label2)}
   .compact-more{display:none}
   body{background:#ffffff}
 }
+
+/* Search entry shrunk into the glass bar (2026-12-17 user pick):
+   magnifier button in the 52px bar, overlay row under it (fixed, so
+   opening/closing never shifts content). Desktop keeps rail search. */
+#searchbtn{margin-left:auto;flex:none;width:44px;height:44px;min-width:44px;min-height:44px;
+  display:inline-flex;align-items:center;justify-content:center;background:none;border:none;
+  border-radius:var(--r-pill);color:var(--blue);cursor:pointer}
+#searchbtn:hover{background:var(--fill)}
+#searchbtn .ic{width:21px;height:21px}
+.searchrow{position:fixed;top:52px;left:0;right:0;z-index:26;background:var(--glass);
+  backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);
+  border-bottom:.5px solid var(--sep);padding:8px 12px 6px}
+.searchrow[hidden]{display:none}
+.searchrow-in{display:flex;align-items:center;gap:8px;max-width:780px;margin:0 auto}
+.searchrow input{flex:1;min-width:0;min-height:44px;border:1px solid var(--line);
+  border-radius:var(--r-md);padding:0 12px 0 34px;font-size:var(--fs-body);
+  color:var(--label);background:var(--fill);outline:none}
+.searchrow input:focus{border-color:var(--blue);background:var(--card);box-shadow:0 0 0 3px var(--focus-ring)}
+#searchcancel{flex:none;min-height:44px;padding:0 6px;background:none;border:none;
+  color:var(--blue);font-size:var(--fs-body);cursor:pointer}
+.searchrow .rs-meta{max-width:780px;margin:0 auto}
+@media(min-width:1024px){#searchbtn,.searchrow{display:none}}
+@media print{#searchbtn,.searchrow{display:none}}
 </style>
 </head>
 <body>
 <header class="top">
-  <div class="topbar"><h1><span id="t_h1">HVAC/CDU 供应链情报</span><span class="live" id="t_live">每日更新</span><span class="issuepill" id="issuepill" style="display:none"></span></h1></div>
+  <div class="topbar"><h1><span id="t_h1">HVAC/CDU 供应链情报</span><span class="live" id="t_live">每日更新</span><span class="issuepill" id="issuepill" style="display:none"></span></h1><button id="searchbtn" type="button" aria-label="搜索本页内容" title="搜索本页内容" aria-expanded="false" aria-controls="searchrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg></button></div>
+  <div class="searchrow" id="searchrow" hidden><div class="searchrow-in"><input id="railq2" placeholder="搜索本页内容…" autocomplete="off" spellcheck="false"><button id="searchcancel" type="button">取消</button></div><div class="rs-meta" id="rsmeta2"></div></div>
   <div class="hero">
   <div class="sub" id="t_sub">整机、液冷、核心零部件、原材料与电子料 · 每天 06:00（CST）更新</div>
   <div class="headline" id="headline" style="display:none"></div>
   <div class="dpills" id="dpills"></div>
   <div class="hdlinks"><button id="copylink" onclick="copyIssueLink()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>复制本期链接</button><a href="feed.xml" id="t_rss"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><line x1="4" y1="20" x2="4.01" y2="20"/></svg>RSS 订阅</a><button onclick="showCalSub()" id="t_calsub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>日历订阅</button><button id="langbtn" onclick="toggleLang()" title="Switch language / 切换语言">EN</button></div>
-  <div class="railsearch msearch"><input id="railq2" placeholder="搜索本页内容…" autocomplete="off" spellcheck="false"><div class="rs-meta" id="rsmeta2"></div></div>
   </div>
 </header>
 <div class="alertbar" id="alertbar"></div>
@@ -821,7 +841,7 @@ zh:{
  sub:"整机、液冷、核心零部件、原材料与电子料 · 每天 06:00（CST）更新",
  copylink:"复制本期链接",rss:"RSS 订阅",calsub:"日历订阅",langbtn:"EN",
  nav:["行业动态","头条事件","AI虹吸","跨行业传导","供应商动态","铜·冷媒专题","预警与建议","事件时间线","我的供应链"],
- railq_ph:"搜索本页内容…",
+ railq_ph:"搜索本页内容…",search_open:"搜索本页内容",search_cancel:"取消",
  foot1:"HVAC/CDU 供应链情报",foot2:"数据来自每日公开信息核实汇总，仅作供应链研究参考",
  foot3:"不涉及证券买卖建议 · 厂商口径数据已标注，请注意甄别",
  cal_title:"订阅时间锚点日历",cal_desc:"每天早报发布后自动更新，订阅一次即可；每个事件提前一天 9:00 提醒。",
@@ -925,7 +945,7 @@ en:{
  sub:"OEMs, liquid cooling, core components, raw materials & electronics · updated daily 06:00 (CST)",
  copylink:"Copy issue link",rss:"RSS",calsub:"Calendar",langbtn:"中文",
  nav:["Industry","Top Stories","AI Siphon","Cross-Industry","Suppliers","Copper & Refrigerant","Warnings","Timeline","My Supply Chain"],
- railq_ph:"Search this page…",
+ railq_ph:"Search this page…",search_open:"Search this page",search_cancel:"Cancel",
  foot1:"HVAC / CDU Supply Chain Intelligence",foot2:"Compiled from daily verified public sources; for supply-chain research only",
  foot3:"No securities advice · vendor-claim data is labeled — verify independently",
  cal_title:"Subscribe to the time-anchor calendar",cal_desc:"Auto-updates after each daily briefing; subscribe once. Each event reminds one day ahead at 9:00.",
@@ -1035,7 +1055,7 @@ function applyLang(){
   set("t_h1",t("h1"));set("t_live",t("live"));set("t_sub",t("sub"));
   setH("copylink",ICO.link+t("copylink"));setH("t_rss",ICO.rss+t("rss"));setH("t_calsub",ICO.cal+t("calsub"));set("langbtn",t("langbtn"));
   document.querySelectorAll("nav.secnav a .nl").forEach((s,i)=>{const nv=t("nav");if(nv[i])s.textContent=nv[i];});
-  const rq=document.getElementById("railq");if(rq)rq.placeholder=t("railq_ph");const rq2=document.getElementById("railq2");if(rq2)rq2.placeholder=t("railq_ph");
+  const rq=document.getElementById("railq");if(rq)rq.placeholder=t("railq_ph");const rq2=document.getElementById("railq2");if(rq2)rq2.placeholder=t("railq_ph");const sb2=document.getElementById("searchbtn");if(sb2){sb2.setAttribute("aria-label",t("search_open"));sb2.setAttribute("title",t("search_open"));}set("searchcancel",t("search_cancel"));
   set("t_foot1",t("foot1"));set("t_foot2",t("foot2"));set("t_foot3",t("foot3"));
   const bt=document.getElementById("backtop");if(bt){bt.setAttribute("aria-label",t("back_top"));bt.setAttribute("title",t("back_top"));}
   setH("c_title",ICO.cal+t("cal_title"));set("c_desc",t("cal_desc"));set("c_copy",t("cal_copy"));set("c_open",t("cal_open"));
@@ -1246,6 +1266,14 @@ function railJump(dir){
   _MARKS.forEach((m,i)=>m.classList.toggle("cur",i===_MIDX));
   const _det=_MARKS[_MIDX].closest?_MARKS[_MIDX].closest("details"):null;if(_det)_det.open=true;_MARKS[_MIDX].scrollIntoView({behavior:sb(),block:"center"});
 }
+function toggleSearchRow(open){
+  const row=document.getElementById("searchrow"),btn=document.getElementById("searchbtn");
+  if(!row)return;
+  const show=open===undefined?row.hidden:!!open;
+  row.hidden=!show;
+  if(btn)btn.setAttribute("aria-expanded",show?"true":"false");
+  if(show){const i2=document.getElementById("railq2");if(i2)setTimeout(()=>i2.focus(),30);}
+}
 function initRailSearch(){
   const inp=document.getElementById("railq"); if(!inp||inp._wired)return;
   inp._wired=true;
@@ -1256,13 +1284,20 @@ function initRailSearch(){
     if(e.key==="Enter"){e.preventDefault();railJump(e.shiftKey?-1:1);}
     else if(e.key==="Escape"){inp.value="";if(inp2)inp2.value="";clearMarks();inp.blur();}
   });
+  const sbtn=document.getElementById("searchbtn");
+  if(sbtn&&!sbtn._wired){sbtn._wired=true;sbtn.addEventListener("click",()=>toggleSearchRow());}
+  const scx=document.getElementById("searchcancel");
+  if(scx&&!scx._wired){scx._wired=true;scx.addEventListener("click",()=>{
+    if(inp2)inp2.value="";inp.value="";clearMarks();toggleSearchRow(false);
+    if(sbtn)sbtn.focus();
+  });}
   if(inp2&&!inp2._wired){
     inp2._wired=true;
     inp2.addEventListener("input",()=>{inp.value=inp2.value;clearTimeout(_RQT);_RQT=setTimeout(railSearch,220);});
     inp2.addEventListener("keydown",e=>{
       if(e.isComposing)return;
       if(e.key==="Enter"){e.preventDefault();railJump(e.shiftKey?-1:1);}
-      else if(e.key==="Escape"){inp2.value="";inp.value="";clearMarks();inp2.blur();}
+      else if(e.key==="Escape"){inp2.value="";inp.value="";clearMarks();toggleSearchRow(false);}
     });
   }
 }
