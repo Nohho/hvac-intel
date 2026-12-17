@@ -151,6 +151,8 @@ section.blk{scroll-margin-top:60px}
 /* 错误条 */
 .errbar{background:#fdeceb;border:1px solid #f3c1b8;color:#a3271c;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:14px}
 .errbar a{color:#a3271c;font-weight:700}
+.dataerr{line-height:1.55}
+.dataerr .defields{font-size:12.5px;margin-top:4px;word-break:break-all}
 /* 归档折叠 */
 .arch{margin-top:2px}
 .arch summary{font-size:12.5px;color:#dce9f8;cursor:pointer;list-style:none;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);border-radius:14px;padding:5px 12px;display:inline-block}
@@ -525,6 +527,7 @@ zh:{
  strip_min:"约 {n} 分钟读完",
  older:"更早归档（{n}）",
  boot_err:"情报数据加载失败，请稍后刷新重试。",
+ data_err_t:"本区块数据异常，已上报",data_err_b:"以下字段与数据合同不符，本区块内容可能不完整：{fields}",data_err_foot:" · 数据异常 {n} 处",
  load_err_t:"的数据加载失败（",load_err_b:"）。当前显示的可能是旧日期内容。",retry:"点此重试",
  copied:"已复制",copy_prompt:"复制本期链接：",
  rail_match:"{n} 处匹配 · 回车跳转",rail_nomatch:"无匹配",
@@ -628,6 +631,7 @@ en:{
  strip_min:"~{n} min read",
  older:"Older issues ({n})",
  boot_err:"Failed to load briefing data. Please refresh and retry.",
+ data_err_t:"Data issue in this section (reported)",data_err_b:"Fields that do not match the data contract; this section may be incomplete: {fields}",data_err_foot:" · {n} data issues",
  load_err_t:"Failed to load data for ",load_err_b:". What you see may be stale. ",retry:"Retry",
  copied:"Copied",copy_prompt:"Copy this issue's link: ",
  rail_match:"{n} matches · Enter to jump",rail_nomatch:"No matches",
@@ -959,7 +963,107 @@ function slimDigest(h){
   }
   return {txt:h,more:false};
 }
+/* ---- 数据合同自检（2026-12-17 第一期 B 路）：壳加载时校验每日 JSON 依赖字段，
+   字段漂移不再静默空白或整页抛错——有问题的区块顶部出占位卡、页脚计数标记；
+   校验口径与发布门禁 check-shell-fields.py 一致。问题文案只写字段路径，不写数据内容。 ---- */
+function contractIssues(d){
+  const out={top:[],s1:[],s2:[],s3:[],s4:[],s5:[],s6:[]};
+  const isObj=v=>!!v&&typeof v==="object"&&!Array.isArray(v);
+  const isStr=v=>typeof v==="string";
+  const nonEmpty=v=>isStr(v)&&v.trim()!=="";
+  const isDate=v=>isStr(v)&&/^\d{4}-\d{2}-\d{2}$/.test(v);
+  const LEVELS=["高","中","低"];
+  const src=isObj(d)?d:{};
+  if(!isObj(src.meta))out.top.push("meta");
+  else if(!isDate(src.meta.date))out.top.push("meta.date");
+  if(!isObj(src.daily_report))out.top.push("daily_report");
+  const arr=(sec,key)=>{
+    if(!Array.isArray(src[key])){out[sec].push(key);return null;}
+    return src[key];
+  };
+  const item=(sec,key,i,v)=>{
+    if(!isObj(v)){out[sec].push(key+"["+i+"]");return null;}
+    return v;
+  };
+  let a;
+  a=arr("s1","industry_updates");
+  if(a)a.forEach((v,i)=>{const o=item("s1","industry_updates",i,v);
+    if(o&&!nonEmpty(o.title))out.s1.push("industry_updates["+i+"].title");});
+  a=arr("s2","hotspot_events");
+  if(a)a.forEach((v,i)=>{const o=item("s2","hotspot_events",i,v);if(!o)return;
+    if(!nonEmpty(o.title))out.s2.push("hotspot_events["+i+"].title");
+    if(LEVELS.indexOf(o.severity)<0)out.s2.push("hotspot_events["+i+"].severity");
+    if(typeof o.heat!=="number"||!isFinite(o.heat))out.s2.push("hotspot_events["+i+"].heat");});
+  a=arr("s3","siphon_effects");
+  if(a)a.forEach((v,i)=>{const o=item("s3","siphon_effects",i,v);if(!o)return;
+    if(!nonEmpty(o.material))out.s3.push("siphon_effects["+i+"].material");
+    if(!nonEmpty(o.change)&&!nonEmpty(o.detail))out.s3.push("siphon_effects["+i+"].change/detail");});
+  a=arr("s4","cross_industry");
+  if(a)a.forEach((v,i)=>{const o=item("s4","cross_industry",i,v);if(!o)return;
+    if(!nonEmpty(o.industry))out.s4.push("cross_industry["+i+"].industry");
+    if(!nonEmpty(o.chain)&&!nonEmpty(o.link)&&!nonEmpty(o.detail))out.s4.push("cross_industry["+i+"].chain/link/detail");});
+  a=arr("s5","supplier_updates");
+  if(a)a.forEach((v,i)=>{const o=item("s5","supplier_updates",i,v);if(!o)return;
+    ["category","detail","type"].forEach(k=>{
+      if(!isStr(o[k]))out.s5.push("supplier_updates["+i+"]."+k);});});
+  a=arr("s5","company_checklist");
+  if(a)a.forEach((v,i)=>{const o=item("s5","company_checklist",i,v);if(!o)return;
+    ["company","status"].forEach(k=>{
+      if(!isStr(o[k]))out.s5.push("company_checklist["+i+"]."+k);});});
+  a=arr("s6","warnings");
+  if(a)a.forEach((v,i)=>{const o=item("s6","warnings",i,v);if(!o)return;
+    if(!nonEmpty(o.title))out.s6.push("warnings["+i+"].title");
+    if(LEVELS.indexOf(o.urgency)<0)out.s6.push("warnings["+i+"].urgency");
+    if(o.deadline!=null&&o.deadline!==""&&!isDate(o.deadline))out.s6.push("warnings["+i+"].deadline");});
+  a=arr("s6","time_anchors");
+  if(a)a.forEach((v,i)=>{const o=item("s6","time_anchors",i,v);if(!o)return;
+    if(!isDate(o.date))out.s6.push("time_anchors["+i+"].date");
+    if(!nonEmpty(o.event)&&!nonEmpty(o.label))out.s6.push("time_anchors["+i+"].event/label");});
+  return out;
+}
+/* 归一化渲染副本：缺失/非数组顶层字段变空数组、meta/daily_report 变空对象，
+   非法枚举等降级为安全默认值，保证渲染不抛错；原数据不改动。
+   筛选重渲染传入的是归一化副本（CUR），靠 _contractNorm 缓存复用同一份
+   问题清单，占位卡与页脚标记不会在重渲染时消失。 */
+let _contractNorm=null,_contractIssues=null;
+function contractNormalize(d){
+  const isObj=v=>!!v&&typeof v==="object"&&!Array.isArray(v);
+  const src=isObj(d)?d:{};
+  const out=Object.assign({},src);
+  out.meta=isObj(src.meta)?Object.assign({},src.meta):{};
+  if(typeof out.meta.date!=="string")out.meta.date="";
+  out.daily_report=isObj(src.daily_report)?src.daily_report:{};
+  const items=(key,fix)=>{
+    out[key]=Array.isArray(src[key])
+      ?src[key].map(v=>fix(isObj(v)?Object.assign({},v):{})):[];
+  };
+  const str=(o,k)=>{if(typeof o[k]!=="string")o[k]="";};
+  const list=(o,k)=>{if(!Array.isArray(o[k]))o[k]=[];};
+  items("industry_updates",o=>{str(o,"title");return o;});
+  items("hotspot_events",o=>{str(o,"title");
+    if(["高","中","低"].indexOf(o.severity)<0)o.severity="中";
+    if(typeof o.heat!=="number"||!isFinite(o.heat))o.heat=0;
+    list(o,"tags");list(o,"numbers");list(o,"related_warnings");
+    o.sources=(Array.isArray(o.sources)?o.sources:[]).map(x=>isObj(x)?x:{});
+    return o;});
+  items("siphon_effects",o=>{str(o,"material");return o;});
+  items("cross_industry",o=>{str(o,"industry");return o;});
+  items("supplier_updates",o=>{
+    str(o,"category");str(o,"detail");str(o,"type");list(o,"subcategories");
+    return o;});
+  items("company_checklist",o=>{str(o,"company");str(o,"status");return o;});
+  items("warnings",o=>{str(o,"title");list(o,"related_events");return o;});
+  items("time_anchors",o=>{str(o,"date");return o;});
+  return out;
+}
+function dataErrCard(list){
+  if(!list||!list.length)return "";
+  return `<div class="errbar dataerr" role="alert">${ICO.warn}<b>${esc(t("data_err_t"))}</b><div class="defields">${esc(fmt(t("data_err_b"),{fields:list.join(", ")}))}</div></div>`;
+}
 function renderMain(d){
+  const issues=(d&&d===_contractNorm&&_contractIssues)?_contractIssues:contractIssues(d);
+  const issueCount=Object.keys(issues).reduce((n,k)=>n+issues[k].length,0);
+  d=contractNormalize(d);_contractNorm=d;_contractIssues=issues;
   CUR=d;WMAP={};EMAP={};
   d.warnings.forEach(w=>WMAP[w.id]=w);
   d.hotspot_events.forEach(e=>EMAP[e.id]=e);
@@ -994,6 +1098,7 @@ function renderMain(d){
   }).join("");
   const s1ev=bySec("行业动态");
   const s1=secttl("一",t("sec")[0],iu.length+" "+t("u_oneliner")+(s1ev.length?` · ${s1ev.length} `+t("u_relev"):""))
+    +dataErrCard(issues.s1)
     +guide(fmt(t("s1_guide"),{n:iu.length,c:vc?fmt(t("s1_guide_c"),{vc:vc}):""}))
     +`<div class="card"><ul class="inews">${iuList}</ul></div>`
     +(s1ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s1ev.map(e=>evCard(e,true)).join(""):"");
@@ -1008,6 +1113,7 @@ function renderMain(d){
   if(FILTER==="bom")s2ev=s2ev.filter(e=>(e.tags||[]).includes("影响BOM"));
   const top2=s2ev[0];
   const s2=secttl("二",t("sec")[1],s2ev.length+" "+t("u_events"))
+    +dataErrCard(issues.s2)
     +guide(top2?fmt(t("s2_guide"),{title:esc(top2.title),heat:top2.heat}):t("s2_empty"))
     +frows
     +(s2ev.length?s2ev.map(e=>evCard(e)).join(""):`<div class="card"><div class="errmsg">${t("f_empty")}</div></div>`);
@@ -1017,6 +1123,7 @@ function renderMain(d){
   const sip=(d.siphon_effects||[]).map(s=>`<div class="card siphrow"><div class="siph-rail">${sev(s)}<h4>${esc(s.material)}</h4></div><p>${esc(s.change||s.detail)}</p></div>`).join("");
   const s3ev=bySec("数据中心/AI 虹吸效应");
   const s3=secttl("三",t("sec")[2],(d.siphon_effects||[]).length+" "+t("u_materials"))
+    +dataErrCard(issues.s3)
     +guide(fmt(t("s3_guide"),{m:`<b>${(d.siphon_effects||[]).map(s=>esc(s.material)).join("、")}</b>`}))
     +`<div class="siphrows">${sip}</div>`
     +(s3ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s3ev.map(e=>evCard(e,true)).join(""):"");
@@ -1025,6 +1132,7 @@ function renderMain(d){
   const cro=(d.cross_industry||[]).map(c=>`<div class="card"><div class="chain"><div class="nd"><b>${esc(c.industry)}</b></div><div class="arw">→</div><div class="nd">${esc(c.chain||c.link||c.detail)}</div></div></div>`).join("");
   const s4ev=bySec("跨行业传导");
   const s4=secttl("四",t("sec")[3],(d.cross_industry||[]).length+" "+t("u_links"))
+    +dataErrCard(issues.s4)
     +guide(fmt(t("s4_guide"),{m:`<b>${(d.cross_industry||[]).map(c=>esc(c.industry)).join("、")}</b>`}))
     +cro
     +(s4ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s4ev.map(e=>evCard(e,true)).join(""):"");
@@ -1041,6 +1149,7 @@ function renderMain(d){
   const chkHtml=chk.map(c=>`<span class="cchip" title="${esc(c.note||chkLabel(c.status))}"><span class="cic ${c.status==="有实质动态"?"hot":c.status==="无实质动态"?"ok":"bk"}">${c.status==="有实质动态"?ICO.flame:c.status==="无实质动态"?ICO.check:ICO.undo}</span>${esc(coName(c.company))}</span>`).join("");
   const dynCats=[...new Set((d.supplier_updates||[]).filter(s=>s.type!=="排查无异常").map(s=>s.category))];
   const s5=secttl("五",t("sec")[4],(d.supplier_updates||[]).length+" "+t("u_items"))
+    +dataErrCard(issues.s5)
     +guide(fmt(t("s5_guide"),{a:dynCats.length,b:dynCats.map(esc).join("、")||t("s5_none"),c:chk.length,d:hot5.length}))
     +`<div class="card">${sup}</div>`
     +(s5ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s5ev.map(e=>evCard(e,true)).join(""):"")
@@ -1051,6 +1160,7 @@ function renderMain(d){
   const anchors=(d.time_anchors||[]).map(x=>`<div class="anchor">${ICO.clock}<b>${mmdd(x.date)}</b> ${esc(x.event||x.label)}</div>`).join("");
   const firstHigh=highs[0];
   const s6=secttl("六",t("sec")[5],d.warnings.length+" "+t("u_warnings"))
+    +dataErrCard(issues.s6)
     +guide(firstHigh?fmt(t("s6_guide"),{a:highs.length,b:esc(firstHigh.title),c:firstHigh.deadline?fmt(t("s6_dl"),{d:esc(firstHigh.deadline)}):""}):t("s6_none"))
     +(anchors?`<div class="secsub">${ICO.clock}${t("anchors_title")}</div><div class="anchors">${anchors}</div>`:"")
     +playbooksCard(warns)
@@ -1061,8 +1171,8 @@ function renderMain(d){
     +guide(t("s7_guide"))
     +`<div id="supplybase"><div class="card"><div class="loading">${t("sb_loading")}</div></div></div>`;
 
-  $("#main").innerHTML=
-    `<div class="card sitcard" id="sitcard" style="display:none"><h3>${ICO.chart}${t("sit_title")}</h3><div class="sit-grid"><div class="sit-cell" id="sit-warn"></div><div class="sit-cell" id="sit-eff" style="display:none"></div><div class="sit-cell" id="sit-nodes"></div><div class="sit-cell" id="sit-closed" style="display:none"></div><div class="sit-cell" id="sit-thin" style="display:none"></div></div></div>`
+  $("#main").innerHTML=dataErrCard(issues.top)
+   +`<div class="card sitcard" id="sitcard" style="display:none"><h3>${ICO.chart}${t("sit_title")}</h3><div class="sit-grid"><div class="sit-cell" id="sit-warn"></div><div class="sit-cell" id="sit-eff" style="display:none"></div><div class="sit-cell" id="sit-nodes"></div><div class="sit-cell" id="sit-closed" style="display:none"></div><div class="sit-cell" id="sit-thin" style="display:none"></div></div></div>`
    +`<section class="blk" id="s1">${s1}</section>`
    +`<section class="blk" id="s2">${s2}</section>`
    +`<section class="blk" id="s3">${s3}</section>`
@@ -1078,7 +1188,7 @@ function renderMain(d){
      <div style="font-size:14px">${t("m_heat_b")}</div></div>
      <div class="rubric"><h4>${t("m_cov")}</h4>
      <div style="font-size:14px">${t("m_cov_b")}</div></div></section>`;
-  $("#footmeta").textContent=`${d.meta.date} · ${LANG==="en"?"Daily briefing data":"每日早报数据"}`;
+  $("#footmeta").textContent=`${d.meta.date} · ${LANG==="en"?"Daily briefing data":"每日早报数据"}`+(issueCount?fmt(t("data_err_foot"),{n:issueCount}):"");
   renderIssuestrip();
   initSpy();
   const rq=document.getElementById("railq");
