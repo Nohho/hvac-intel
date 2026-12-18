@@ -31,7 +31,7 @@
 :root{color-scheme:light dark;
 --bg:#f2f2f7;--card:#ffffff;--card2:#f7f7fa;--fill:rgba(120,120,128,.12);--fill-solid:#eef0f4;
 --label:#111318;--label2:rgba(60,60,67,.75);--label3:#5c6470;--heading:#173a5e;
---sep:rgba(60,60,67,.18);--line:#c9ced8;--glass:rgba(249,249,251,.94);--glass-border:rgba(60,60,67,.22);
+--sep:rgba(60,60,67,.18);--line:#c9ced8;--glass:rgba(249,249,251,.98);--glass-border:rgba(60,60,67,.22);
 --blue:#0b5cab;--blue-soft:#e8f1fb;--on-accent:#ffffff;
 --red:#d70015;--red-soft:#fdeceb;--red-line:#f3c1b8;
 --orange:#b25000;--amber:#8a6100;--amber-soft:#fff3e0;--amber-line:#ecd9ae;
@@ -445,7 +445,7 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain}
   :root{
   --bg:#000000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(120,120,128,.24);--fill-solid:#2c2c2e;
   --label:#ffffff;--label2:rgba(235,235,245,.72);--label3:rgba(235,235,245,.62);--heading:#d7e9ff;
-  --sep:rgba(84,84,88,.55);--line:#48484a;--glass:rgba(22,22,24,.94);--glass-border:rgba(84,84,88,.65);
+  --sep:rgba(84,84,88,.55);--line:#48484a;--glass:rgba(22,22,24,.98);--glass-border:rgba(84,84,88,.65);
   --blue:#4da3ff;--blue-soft:rgba(64,156,255,.18);--on-accent:#111318;
   --red:#ff6961;--red-soft:rgba(255,69,58,.18);--red-line:rgba(255,69,58,.45);
   --orange:#ff9f0a;--amber:#ffd60a;--amber-soft:rgba(255,159,10,.18);--amber-line:rgba(255,214,10,.4);
@@ -475,8 +475,8 @@ button,input,summary,a{-webkit-tap-highlight-color:transparent}
 /* Header: 52px glass bar + today-first card */
 header.top{background:transparent;color:var(--label);padding:0}
 .topbar{position:sticky;top:0;z-index:25;height:52px;display:flex;align-items:center;gap:8px;
-  padding:0 16px;background:var(--glass);backdrop-filter:blur(18px) saturate(1.6);
-  -webkit-backdrop-filter:blur(18px) saturate(1.6);border-bottom:.5px solid var(--sep)}
+  padding:0 16px;background:var(--glass);backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);border-bottom:.5px solid var(--sep)}
 .topbar h1{font-size:var(--fs-title3);font-weight:700;letter-spacing:0;display:flex;align-items:center;gap:8px;min-width:0}
 #t_h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .live{background:var(--green-soft);color:var(--green);border-radius:var(--r-pill);padding:2px 9px;margin-left:0;flex:none}
@@ -519,8 +519,8 @@ mark.rhl.cur{background:var(--mark-current);color:#111318;box-shadow:0 0 0 2px v
 .freshbar{background:var(--amber-soft);color:var(--amber);border-bottom:.5px solid var(--amber-line)}
 
 /* Section navigation: glass strip under the 52px bar (mobile) */
-nav.secnav{top:52px;z-index:24;background:var(--glass);backdrop-filter:blur(18px) saturate(1.6);
-  -webkit-backdrop-filter:blur(18px) saturate(1.6);border-bottom:.5px solid var(--sep);
+nav.secnav{top:52px;z-index:24;background:var(--glass);backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);border-bottom:.5px solid var(--sep);
   box-shadow:none;padding:8px 12px;scrollbar-width:none}
 nav.secnav a{min-height:40px;display:inline-flex;align-items:center;color:var(--label2);
   border:1px solid var(--line);background:var(--card);border-radius:var(--r-pill);padding:0 14px;font-size:var(--fs-footnote)}
@@ -726,7 +726,7 @@ footer.site{color:var(--label2)}
   .rs-meta{color:var(--label2)}
 }
 
-/* Horizontal scrollers: right-edge fade hints more content on nav only.
+/* Horizontal scrollers: no mask fade hints anywhere (see below).
    Date pills carry NO mask at all (2026-12-18: mask on the scroll
    container, then on its wrapper, both rendered the whole row invisible
    in iPhone in-app browser dark mode while row height stayed; gradient
@@ -739,10 +739,11 @@ footer.site{color:var(--label2)}
   .dpills.dragging{cursor:grabbing}
   .dpill{user-select:none;-webkit-user-select:none}
 }
-@media(max-width:1023px){
-  nav.secnav{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
-}
-@media (forced-colors:active){nav.secnav{-webkit-mask-image:none;mask-image:none}}
+/* secnav carries NO mask either (2026-12-18 acceptance fail: mask on the
+   sticky horizontal scroller rendered the whole capsule row invisible in
+   iPhone in-app browser dark mode -- black gap under topbar, content
+   showing through; same failure as dpills. No mask on any horizontal
+   scroller / sticky chrome; right-edge fade hint dropped for visibility). */
 /* Situation cells render labelled placeholders first; async fills replace
    them, so the wide grid never shows a blank card (2026-12-17 fix). */
 .sit-loading{color:var(--label3)}
@@ -764,7 +765,7 @@ footer.site{color:var(--label2)}
 #searchbtn:hover{background:var(--fill)}
 #searchbtn .ic{width:21px;height:21px}
 .searchrow{position:fixed;top:52px;left:0;right:0;z-index:26;background:var(--glass);
-  backdrop-filter:blur(18px) saturate(1.6);-webkit-backdrop-filter:blur(18px) saturate(1.6);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
   border-bottom:.5px solid var(--sep);padding:8px 12px 6px}
 .searchrow[hidden]{display:none}
 .searchrow-in{display:flex;align-items:center;gap:8px;max-width:780px;margin:0 auto}
