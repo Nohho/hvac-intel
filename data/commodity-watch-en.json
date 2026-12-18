@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 1% in a week (SHFE main contract: 93,950 on Dec 10 to 93,100 CNY/t on Dec 17), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 2,950 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-18"
+      "sub": "Futures fell about 1% in a week (SHFE main contract: 92,180 on Dec 11 to 92,900 CNY/t on Dec 18), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 2,950 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-19"
     },
     {
       "light": "y",
@@ -154,8 +154,8 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-16)",
-    "now_body": "LME 3M $11,700/t (Dec 16), below the downside band's floor; SHFE main contract 93,100 CNY/t, spot premium 2,950 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_head": "Where we are now (2026-12-17)",
+    "now_body": "LME 3M $11,962/t (Dec 17), below the downside band's floor; SHFE main contract 92,900 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-18. Not trading advice."
   },
   "refrigerant": {
@@ -219,8 +219,8 @@
       },
       {
         "d": "Latest spot",
-        "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,000–56,000 CNY/t",
-        "body": "East China spot, verified 2026-12-15. (ChemPriceHub)"
+        "head": "R32 East China 63,500–64,500 CNY/t · R410A 55,500–55,500 CNY/t",
+        "body": "East China spot, verified 2026-12-17. (ChemPriceHub)"
       },
       {
         "d": "Outlook",
