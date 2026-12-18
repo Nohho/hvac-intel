@@ -499,9 +499,9 @@ header.top .sub{color:var(--label2);font-size:var(--fs-footnote);margin:0 4px 10
 .today-row:last-child{border-bottom:none}
 .today-row-t{flex:1;line-height:1.45;text-wrap:pretty}
 .today-row-d{flex:none;color:var(--label2);font-size:var(--fs-caption)}
-.dpills{margin:0 0 4px;padding:2px 0 6px;scrollbar-width:none;align-items:center}
-.dpill{width:52px;height:52px;flex:none;display:inline-flex;align-items:center;justify-content:center;color:var(--label2);
-  border:1px solid var(--line);background:var(--fill-solid);border-radius:50%;padding:0;font-size:var(--fs-footnote);font-variant-numeric:tabular-nums}
+.dpills{margin:0 0 4px;padding:2px 0 6px;scrollbar-width:none}
+.dpill{min-height:40px;display:inline-flex;align-items:center;color:var(--label2);
+  border:1px solid var(--line);background:var(--card);border-radius:var(--r-pill);padding:0 14px;font-size:var(--fs-footnote)}
 .dpill.on{background:var(--blue);color:var(--on-accent);border-color:var(--blue)}
 .arch summary{min-height:40px;display:inline-flex;align-items:center;color:var(--label2);
   border:1px solid var(--line);background:var(--card);border-radius:var(--r-pill);padding:0 14px}
@@ -725,17 +725,14 @@ footer.site{color:var(--label2)}
   .rs-meta{color:var(--label2)}
 }
 
-/* Horizontal scrollers: right-edge fade hints more content. Date pills:
-   mask sits on the non-scrolling .dpillswrap wrapper, never on the
-   .dpills scroll container itself (2026-12-18: mask on the scroll
-   container rendered the whole row invisible in Chromium dark mode).
+/* Horizontal scrollers: right-edge fade hints more content (2026-12-17
    screenshot fix). Alpha mask, so it works on glass/card in light+dark;
    resident at scroll end (last pill slightly faded) by design. */
-.dpillswrap{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
+.dpills{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
 @media(max-width:1023px){
   nav.secnav{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 28px),transparent)}
 }
-@media (forced-colors:active){.dpillswrap,nav.secnav{-webkit-mask-image:none;mask-image:none}}
+@media (forced-colors:active){.dpills,nav.secnav{-webkit-mask-image:none;mask-image:none}}
 /* Situation cells render labelled placeholders first; async fills replace
    them, so the wide grid never shows a blank card (2026-12-17 fix). */
 .sit-loading{color:var(--label3)}
@@ -778,9 +775,9 @@ footer.site{color:var(--label2)}
   <div class="searchrow" id="searchrow" hidden><div class="searchrow-in"><input id="railq2" placeholder="搜索本页内容…" autocomplete="off" spellcheck="false"><button id="searchcancel" type="button">取消</button></div><div class="rs-meta" id="rsmeta2"></div></div>
   <div class="hero">
   <div class="sub" id="t_sub">整机、液冷、核心零部件、原材料与电子料 · 每天 06:00（CST）更新</div>
-  <div class="dpillswrap"><div class="dpills" id="dpills"></div></div>
-  <div class="hdlinks"><button id="copylink" onclick="copyIssueLink()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>复制本期链接</button><a href="feed.xml" id="t_rss"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><line x1="4" y1="20" x2="4.01" y2="20"/></svg>RSS 订阅</a><button onclick="showCalSub()" id="t_calsub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>日历订阅</button><button id="langbtn" onclick="toggleLang()" title="Switch language / 切换语言">EN</button></div>
   <div class="headline" id="headline" style="display:none"></div>
+  <div class="dpills" id="dpills"></div>
+  <div class="hdlinks"><button id="copylink" onclick="copyIssueLink()"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>复制本期链接</button><a href="feed.xml" id="t_rss"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><line x1="4" y1="20" x2="4.01" y2="20"/></svg>RSS 订阅</a><button onclick="showCalSub()" id="t_calsub"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>日历订阅</button><button id="langbtn" onclick="toggleLang()" title="Switch language / 切换语言">EN</button></div>
   </div>
 </header>
 <div class="alertbar" id="alertbar"></div>
