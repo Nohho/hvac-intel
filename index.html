@@ -31,7 +31,7 @@
 :root{color-scheme:light dark;
 --bg:#f2f2f7;--card:#ffffff;--card2:#f7f7fa;--fill:rgba(120,120,128,.12);--fill-solid:#eef0f4;
 --label:#111318;--label2:rgba(60,60,67,.75);--label3:#5c6470;--heading:#173a5e;
---sep:rgba(60,60,67,.18);--line:#c9ced8;--glass:rgba(249,249,251,.82);--glass-border:rgba(60,60,67,.22);
+--sep:rgba(60,60,67,.18);--line:#c9ced8;--glass:rgba(249,249,251,.94);--glass-border:rgba(60,60,67,.22);
 --blue:#0b5cab;--blue-soft:#e8f1fb;--on-accent:#ffffff;
 --red:#d70015;--red-soft:#fdeceb;--red-line:#f3c1b8;
 --orange:#b25000;--amber:#8a6100;--amber-soft:#fff3e0;--amber-line:#ecd9ae;
@@ -445,7 +445,7 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain}
   :root{
   --bg:#000000;--card:#1c1c1e;--card2:#2c2c2e;--fill:rgba(120,120,128,.24);--fill-solid:#2c2c2e;
   --label:#ffffff;--label2:rgba(235,235,245,.72);--label3:rgba(235,235,245,.62);--heading:#d7e9ff;
-  --sep:rgba(84,84,88,.55);--line:#48484a;--glass:rgba(22,22,24,.82);--glass-border:rgba(84,84,88,.65);
+  --sep:rgba(84,84,88,.55);--line:#48484a;--glass:rgba(22,22,24,.94);--glass-border:rgba(84,84,88,.65);
   --blue:#4da3ff;--blue-soft:rgba(64,156,255,.18);--on-accent:#111318;
   --red:#ff6961;--red-soft:rgba(255,69,58,.18);--red-line:rgba(255,69,58,.45);
   --orange:#ff9f0a;--amber:#ffd60a;--amber-soft:rgba(255,159,10,.18);--amber-line:rgba(255,214,10,.4);
@@ -780,9 +780,10 @@ footer.site{color:var(--label2)}
 </style>
 </head>
 <body>
-<header class="top">
+<!-- topbar/searchrow are body-level siblings of header: sticky inside header.top was clipped by the header box, so the 52px bar scrolled away and secnav (top:52px) floated with a content gap above it (2026-12-18) -->
   <div class="topbar"><h1><span id="t_h1">HVAC/CDU 供应链情报</span><span class="live" id="t_live">每日更新</span><span class="issuepill" id="issuepill" style="display:none"></span></h1><button id="searchbtn" type="button" aria-label="搜索本页内容" title="搜索本页内容" aria-expanded="false" aria-controls="searchrow"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.5" y2="16.5"/></svg></button></div>
   <div class="searchrow" id="searchrow" hidden><div class="searchrow-in"><input id="railq2" placeholder="搜索本页内容…" autocomplete="off" spellcheck="false"><button id="searchcancel" type="button">取消</button></div><div class="rs-meta" id="rsmeta2"></div></div>
+<header class="top">
   <div class="hero">
   <div class="sub" id="t_sub">整机、液冷、核心零部件、原材料与电子料 · 每天 06:00（CST）更新</div>
   <div class="dpillswrap"><div class="dpills" id="dpills"></div></div>
@@ -1312,18 +1313,54 @@ function initRailSearch(){
     });
   }
 }
-function initSpy(){
-  if(!("IntersectionObserver" in window))return;
-  if(_SPY)_SPY.disconnect();
-  _SPY=new IntersectionObserver(es=>{
-    es.forEach(e=>{if(e.isIntersecting){
-      document.querySelectorAll("nav.secnav a").forEach(a=>
-        a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id));
-    }});
-  },{rootMargin:"-30% 0px -60% 0px"});
-  ["s1","s2","s3","s4","s5","s6","s7","s8","s9"].forEach(id=>{
-    const s=document.getElementById(id); if(s)_SPY.observe(s);
+let _SPY_CUR="",_SPY_MANUAL=0,_SPY_WIRED=false;
+function spySetActive(id){
+  if(id===_SPY_CUR)return;
+  _SPY_CUR=id;
+  let act=null;
+  document.querySelectorAll("nav.secnav a").forEach(a=>{
+    const on=a.getAttribute("href")==="#"+id;
+    a.classList.toggle("on",on);
+    if(on)act=a;
   });
+  const nav=document.getElementById("secnav");
+  if(!act||!nav)return;
+  /* Auto-scroll the capsule row to the active section (mobile horizontal
+     nav only; desktop rail is vertical). Skip while the user is manually
+     swiping the row so we never fight their finger. */
+  if(nav.scrollWidth<=nav.clientWidth+4)return;
+  if(Date.now()-_SPY_MANUAL<1500)return;
+  const left=Math.max(0,act.offsetLeft-(nav.clientWidth-act.offsetWidth)/2);
+  nav.scrollTo({left:left,behavior:sb()});
+}
+function spyUpdate(){
+  const ids=["s1","s2","s3","s4","s5","s9","s6","s7","s8"];
+  let cur="";
+  for(const id of ids){
+    const el=document.getElementById(id);
+    if(el&&el.getBoundingClientRect().top<=140)cur=id;
+  }
+  if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4)cur="s8";
+  spySetActive(cur);
+}
+function initSpy(){
+  const nav=document.getElementById("secnav");
+  if(nav&&!_SPY_WIRED){
+    _SPY_WIRED=true;
+    ["pointerdown","touchstart","wheel"].forEach(ev=>
+      nav.addEventListener(ev,()=>{_SPY_MANUAL=Date.now();},{passive:true}));
+    nav.addEventListener("click",e=>{
+      const a=e.target&&e.target.closest?e.target.closest("a[href^='#s']"):null;
+      if(a){_SPY_MANUAL=0;spySetActive(a.getAttribute("href").slice(1));}
+    });
+    let tick=false;
+    window.addEventListener("scroll",()=>{
+      if(tick)return;tick=true;
+      requestAnimationFrame(()=>{tick=false;spyUpdate();});
+    },{passive:true});
+    window.addEventListener("resize",spyUpdate);
+  }
+  spyUpdate();
 }
 function supType(s){if(LANG!=="en")return s;if(s.includes("已生效"))return t("st_hiked");if(s.includes("涨价"))return t("st_hike");if(s.includes("价格"))return t("st_price");if(s.includes("交期"))return t("st_lead");if(s.includes("缺货")||s.includes("产能紧张"))return t("st_tight");if(s.includes("无异常"))return t("st_ok");if(s.includes("风险")||s.includes("贸易壁垒"))return t("st_risk");if(s.includes("实质动态")||s.includes("轮查结论"))return t("st_active");if(s.includes("并购"))return t("st_ma");if(s.includes("投产")||s.includes("产能投资"))return t("st_capex");return s;}
 /* ---- EN 渲染层译名字典（2026-10-22 四处漏译修复）：仅 EN 模式显示层查表，数据字段/键一律不动；查不到回退原名，ZH 模式零变化 ---- */
@@ -2402,7 +2439,7 @@ function cwCloneEl(){
 }
 function cwSyncHeads(){
   const nav=document.querySelector("nav.secnav");
-  const navH=(nav&&getComputedStyle(nav).position==="sticky")?nav.offsetHeight:0;
+  const navH=(nav&&getComputedStyle(nav).position==="sticky")?52+nav.offsetHeight:0; /* sticky chrome = 52px topbar + secnav */
   const tables=Array.from(document.querySelectorAll("#cwbox .cw-table")).filter(tb=>tb.querySelector("thead"));
   let act=null;
   for(const tb of tables){
