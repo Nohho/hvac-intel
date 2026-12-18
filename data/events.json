@@ -388,6 +388,11 @@
      "date": "2026-12-18",
      "change": "村田社长称订单远超供应能力，村田/太阳诱电高阶AI料号B/B Ratio升至1.9-2倍，村田预计2027年1月正式调涨。",
      "text_en": "Murata said orders far exceed supply capacity; Murata/Taiyo Yuden high-end AI MLCC book-to-bill rose to 1.9-2x, and Murata expects a formal price hike in January 2027."
+    },
+    {
+     "date": "2026-12-19",
+     "change": "村田计划五年投入1兆日元扩产MLCC且称仍有上修空间，已对代理商调涨价格；高阶追料与通用现货松动、库存消化并存。",
+     "text_en": "Murata plans 1 trillion yen of MLCC expansion over five years with room to raise it, and has raised distributor prices; high-end shortages coexist with softer generic spot prices and inventory digestion."
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -717,6 +722,11 @@
      "date": "2026-12-18",
      "change": "LME三月铜12-17收11,998美元/吨（约+3.1%），沪铜近月收93,100元/吨（+2.65%）；上海现货升水均值回落至2,950元/吨，社会库存升至7万吨上方，刚果扣留未见放行。",
      "text_en": "LME 3-month copper closed at $11,998/t on Dec 17 (about +3.1%); SHFE near-month copper closed at 93,100 yuan/t (+2.65%); Shanghai spot premium eased to 2,950 yuan/t on average, social inventory rose above 70,000 t, and the Congo export hold showed no sign of release."
+    },
+    {
+     "date": "2026-12-19",
+     "change": "沪铜主力12-18收92,900元/吨（+0.85%），LME三月铜盘中11,956美元/吨，仓单续降、洋山升水420美元/吨。",
+     "text_en": "SHFE main copper closed at 92,900 yuan/t on Dec 18 (+0.85%); LME 3-month copper traded at $11,956/t intraday, warrants kept falling and the Yangshan premium held at $420/t."
     }
    ],
    "title": "铜价历史高位",
@@ -1362,6 +1372,11 @@
      "date": "2026-12-07",
      "change": "电子布 12 月再涨（7628 厚布 +1~1.5 元/米、薄布 +2.5~3 元/米），行业预计 CCL 供应紧至 2027 年",
      "text_en": "Electronic glass fabric rose again in December (7628 heavy fabric +RMB 1-1.5/m, thin fabric +RMB 2.5-3/m); the industry expects CCL supply to stay tight into 2027"
+    },
+    {
+     "date": "2026-12-19",
+     "change": "标准FR-4交期拉至12-16周、价同比涨逾350%，M6/M7材料6-9个月；法人估高阶ABF 2027年缺口恐扩至15%。",
+     "text_en": "Standard FR-4 lead times stretched to 12-16 weeks with prices up over 350% YoY, M6/M7 materials at 6-9 months; brokers estimate the high-end ABF gap could widen to 15% in 2027."
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -3413,6 +3428,11 @@
      "date": "2026-12-17",
      "change": "ChemPriceHub 12-15华东R32 63,500-64,500元/吨持平，开工率约40%、配额近乎用尽；企业报价68,000元/吨与成交价差仍大。",
      "text_en": "ChemPriceHub Dec 15 Huadong R32 RMB 63,500-64,500/t flat, operating rate near 40% and quotas nearly exhausted; producer quotes at RMB 68,000/t still above traded levels."
+    },
+    {
+     "date": "2026-12-19",
+     "change": "ChemPriceHub 12-11至17周华东R32一般报价63,500-64,500元/吨、R410A周均价55,500元/吨持平；企业报价68,000元/吨与成交价差仍大。",
+     "text_en": "ChemPriceHub Dec 11-17: Huadong R32 general offers RMB 63,500-64,500/t and R410A weekly average RMB 55,500/t flat; producer quotes at RMB 68,000/t remain above traded levels."
     }
    ]
   },
@@ -5860,6 +5880,11 @@
      "date": "2026-12-18",
      "change": "美光FY2027 Q1营收636.1亿美元超指引上限、Q2指引680亿美元；现货DDR4 8Gb跌至39.36美元，合约紧现货松分化加剧。",
      "text_en": "Micron FY2027 Q1 revenue of $63.61B beat the top of guidance, with Q2 guidance at $68B; DDR4 8Gb spot fell to $39.36, widening the contract-tight/spot-soft divergence."
+    },
+    {
+     "date": "2026-12-19",
+     "change": "中国买家传削减三星/SK海力士多年期采购承诺，中国服务器DRAM现货较峰值跌约三分之一；16Gb现货52.50美元接近11月合约价51美元，128Gb NAND合约价11月跌近8%至28.17美元。",
+     "text_en": "Chinese buyers reportedly seek to cut multi-year Samsung/SK hynix commitments; China server DRAM spot fell about one-third from its peak; 16Gb spot at $52.50 neared the November contract price of $51, and 128Gb NAND contract fell nearly 8% in November to $28.17."
     }
    ]
   },
@@ -6439,5 +6464,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-18"
+ "updated": "2026-12-19"
 }
