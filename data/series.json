@@ -2,11 +2,6 @@
   "note": "口径：LME 铜/铝均为 3 月期收盘价（美元/吨，Westmetall 历史表 \"3 months\" 列）；美元/人民币为中国外汇交易中心人民币汇率中间价（USD/CNY，4 位小数）。早报明写值（src=brief）优先；公开源（src=westmetall / chinamoney / conv）补缺失日期，且重叠日期相对偏差 >0.5% 时改用公开源值（早报原值保留在该点的 brief_value 字段）。白银：Westmetall Fine Silver 定盘（欧元/公斤）经欧洲央行 EUR/USD 参考汇率换算为美元/盎司（×31.1035/1000），src=conv。第九节专题大图另用近 1 年窗口序列：沪铜主力连续日收盘（新浪期货转上期所数据，src=sina）与 LME 铜 3M 近 1 年（Westmetall，src=westmetall）。冷媒现货：早报每日核实的华东 R32/R410A 现货区间中间价（元/吨，src=brief；区间 low/high 记于各点），滚动近 1 年窗口。重叠日期已交叉核对，偏差明细见 gen-series.py 运行输出。",
   "copper_lme_usd_t": [
     {
-      "date": "2025-12-18",
-      "value": 11730,
-      "src": "westmetall"
-    },
-    {
       "date": "2025-12-19",
       "value": 11839,
       "src": "westmetall"
@@ -1273,14 +1268,14 @@
       "date": "2026-12-17",
       "value": 11962,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-18",
+      "value": 11920,
+      "src": "westmetall"
     }
   ],
   "aluminium_lme_usd_t": [
-    {
-      "date": "2025-12-18",
-      "value": 2898,
-      "src": "westmetall"
-    },
     {
       "date": "2025-12-19",
       "value": 2945,
@@ -2540,14 +2535,14 @@
       "date": "2026-12-17",
       "value": 2706,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-18",
+      "value": 2713,
+      "src": "westmetall"
     }
   ],
   "usdcny": [
-    {
-      "date": "2025-12-18",
-      "value": 7.0583,
-      "src": "chinamoney"
-    },
     {
       "date": "2025-12-19",
       "value": 7.055,
@@ -5028,11 +5023,6 @@
   ],
   "copper_shfe_cny_t": [
     {
-      "date": "2025-12-18",
-      "value": 92600,
-      "src": "sina"
-    },
-    {
       "date": "2025-12-19",
       "value": 93180,
       "src": "sina"
@@ -6244,11 +6234,6 @@
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-12-18",
-      "value": 11730,
-      "src": "westmetall"
-    },
     {
       "date": "2025-12-19",
       "value": 11839,
@@ -7508,14 +7493,14 @@
       "date": "2026-12-17",
       "value": 11962,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-18",
+      "value": 11920,
+      "src": "westmetall"
     }
   ],
   "steel_rb_cny_t": [
-    {
-      "date": "2025-12-18",
-      "value": 3125,
-      "src": "sina"
-    },
     {
       "date": "2025-12-19",
       "value": 3119,
