@@ -6453,6 +6453,58 @@
      "text_en": "Reuters on Dec 16 analyzed shipping records showing Inspur-linked firms supplied at least $4B of computing equipment to ByteDance, about 40% of ByteDance server imports into Southeast Asia since 2022, without finding illegality; the affiliates rule pause node is Jan 10, 2027."
     }
    ]
+  },
+  {
+   "id": "evt-micron-hbm-2027-soldout",
+   "title": "美光2027年HBM已售罄、DRAM供需比2026年更紧",
+   "title_en": "Micron 2027 HBM sold out; DRAM tighter than 2026",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "change": "美光法说会称2027年HBM售罄、FY2027约80%出货锁定且无中国战略客户",
+     "text_en": "Micron said 2027 HBM is sold out, ~80% of FY2027 shipments locked, no Chinese strategic customers"
+    }
+   ]
+  },
+  {
+   "id": "evt-bis-entity-list-dec2026",
+   "title": "BIS实体清单12-18生效新增47个实体",
+   "title_en": "BIS entity list adds 47 entities effective Dec 18",
+   "status": "已生效",
+   "timeline": [
+    {
+     "date": "2026-12-18",
+     "change": "新增47个实体含12家中企，在途货物例外至2027-01-19",
+     "text_en": "47 entities added incl. 12 Chinese firms; in-transit exception until 2027-01-19"
+    }
+   ]
+  },
+  {
+   "id": "evt-hitachi-modular-ai-dc",
+   "title": "日立模块化AI数据中心标准模型",
+   "title_en": "Hitachi modular AI data center standard model",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "change": "6MW最小单元、风冷加液冷混合，支持Vera Rubin NVL72，目标FY2027建成首个项目",
+     "text_en": "6MW minimum unit, hybrid air/liquid cooling, Vera Rubin NVL72, first project targeted FY2027"
+    }
+   ]
+  },
+  {
+   "id": "evt-karman-cooling-raise",
+   "title": "Karman 3.2亿美元B轮融资建冷却产能",
+   "title_en": "Karman raises $320M to expand cooling capacity",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-19",
+     "change": "Vertiv等参投，计划年产2GW冷却设备工厂，2027年夏季首批交付",
+     "text_en": "Vertiv among investors; 2GW cooling plant planned, first deliveries summer 2027"
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
