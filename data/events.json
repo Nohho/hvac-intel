@@ -393,6 +393,11 @@
      "date": "2026-12-19",
      "change": "村田计划五年投入1兆日元扩产MLCC且称仍有上修空间，已对代理商调涨价格；高阶追料与通用现货松动、库存消化并存。",
      "text_en": "Murata plans 1 trillion yen of MLCC expansion over five years with room to raise it, and has raised distributor prices; high-end shortages coexist with softer generic spot prices and inventory digestion."
+    },
+    {
+     "date": "2026-12-20",
+     "change": "德意志银行12-15渠道调研称MLCC紧缺恶化，分销渠道覆盖样本交期上限达80周（样本上限、非原厂统一交期）。",
+     "text_en": "Deutsche Bank Dec 15 channel survey: MLCC shortage worsening, distribution sample lead times up to 80 weeks (sample cap, not a uniform factory lead time)."
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -727,6 +732,11 @@
      "date": "2026-12-19",
      "change": "沪铜主力12-18收92,900元/吨（+0.85%），LME三月铜盘中11,956美元/吨，仓单续降、洋山升水420美元/吨。",
      "text_en": "SHFE main copper closed at 92,900 yuan/t on Dec 18 (+0.85%); LME 3-month copper traded at $11,956/t intraday, warrants kept falling and the Yangshan premium held at $420/t."
+    },
+    {
+     "date": "2026-12-18",
+     "change": "SHFE铜仓单单日减少9,365吨至13,406吨，洋山升水420美元/吨，LME铜现金结算11,866美元/吨、三月价11,920美元/吨。",
+     "text_en": "SHFE copper warrants fell 9,365t in one day to 13,406t; Yangshan premium $420/t; LME copper cash settlement $11,866/t, 3-month $11,920/t."
     }
    ],
    "title": "铜价历史高位",
@@ -1377,6 +1387,11 @@
      "date": "2026-12-19",
      "change": "标准FR-4交期拉至12-16周、价同比涨逾350%，M6/M7材料6-9个月；法人估高阶ABF 2027年缺口恐扩至15%。",
      "text_en": "Standard FR-4 lead times stretched to 12-16 weeks with prices up over 350% YoY, M6/M7 materials at 6-9 months; brokers estimate the high-end ABF gap could widen to 15% in 2027."
+    },
+    {
+     "date": "2026-12-20",
+     "change": "Fusion Worldwide 12月刊称PCB交期超过52周，德银称PCB紧缺在恶化。",
+     "text_en": "Fusion Worldwide December issue: PCB lead times over 52 weeks; Deutsche Bank says the PCB shortage is worsening."
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -5885,6 +5900,11 @@
      "date": "2026-12-19",
      "change": "中国买家传削减三星/SK海力士多年期采购承诺，中国服务器DRAM现货较峰值跌约三分之一；16Gb现货52.50美元接近11月合约价51美元，128Gb NAND合约价11月跌近8%至28.17美元。",
      "text_en": "Chinese buyers reportedly seek to cut multi-year Samsung/SK hynix commitments; China server DRAM spot fell about one-third from its peak; 16Gb spot at $52.50 neared the November contract price of $51, and 128Gb NAND contract fell nearly 8% in November to $28.17."
+    },
+    {
+     "date": "2026-12-20",
+     "change": "SK海力士CEO称现货下滑未影响合约价；DDR4 8Gb现货39.36美元较9月底跌15%、周均价连跌9周，TLC 512Gb现货9.38美元。",
+     "text_en": "SK hynix CEO said spot declines have not affected contract prices; DDR4 8Gb spot $39.36, down 15% from late September with 9 straight weekly declines; TLC 512Gb spot $9.38."
     }
    ]
   },
@@ -6505,6 +6525,19 @@
      "text_en": "Vertiv among investors; 2GW cooling plant planned, first deliveries summer 2027"
     }
    ]
+  },
+  {
+   "id": "evt-texas-puct-large-load-billing",
+   "title": "德州PUCT大负荷输电计费规则：85%峰值计费180个月",
+   "title_en": "Texas PUCT large-load transmission billing rule: 85% of peak for 180 months",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-17",
+     "change": "PUCT通过大负荷输电计费规则，75MW及以上大负荷按不低于签约峰值需求85%计费、连续180个月，2027-01-06生效，ERCOT分摊由4CP改为12CP。",
+     "text_en": "PUCT adopted the large-load transmission billing rule: loads of 75MW+ billed on at least 85% of contracted peak demand for 180 months, effective Jan 6, 2027; ERCOT allocation moves from 4CP to 12CP."
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6516,5 +6549,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-21"
 }
