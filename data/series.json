@@ -3737,6 +3737,11 @@
       "date": "2026-12-18",
       "value": 6.706,
       "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 6.7083,
+      "src": "chinamoney"
     }
   ],
   "silver_usd_oz": [
@@ -5004,6 +5009,11 @@
       "date": "2026-12-18",
       "value": 41.87,
       "src": "conv"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 42.06,
+      "src": "conv"
     }
   ],
   "copper_shfe_cny_t": [
@@ -6210,6 +6220,11 @@
     {
       "date": "2026-12-18",
       "value": 92900,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 92220,
       "src": "sina"
     }
   ],
@@ -8680,6 +8695,11 @@
       "date": "2026-12-18",
       "value": 2947,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 2940,
+      "src": "sina"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -8787,6 +8807,13 @@
       "low": 63500,
       "high": 64500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 65750,
+      "low": 65500,
+      "high": 66000,
+      "src": "brief"
     }
   ],
   "refrigerant_r410a_cny_t": [
@@ -8873,22 +8900,29 @@
       "low": 55500,
       "high": 55500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-21",
+      "value": 60500,
+      "low": 60000,
+      "high": 61000,
+      "src": "brief"
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-12-17",
+    "date": "2026-12-21",
     "region": "华东",
-    "outlet": "ChemPriceHub",
+    "outlet": "百川盈孚",
     "items": [
       {
         "name": "R32",
-        "low": 63500,
-        "high": 64500
+        "low": 65500,
+        "high": 66000
       },
       {
         "name": "R410A",
-        "low": 55500,
-        "high": 55500
+        "low": 60000,
+        "high": 61000
       }
     ]
   }
