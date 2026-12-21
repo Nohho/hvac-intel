@@ -737,6 +737,11 @@
      "date": "2026-12-18",
      "change": "SHFE铜仓单单日减少9,365吨至13,406吨，洋山升水420美元/吨，LME铜现金结算11,866美元/吨、三月价11,920美元/吨。",
      "text_en": "SHFE copper warrants fell 9,365t in one day to 13,406t; Yangshan premium $420/t; LME copper cash settlement $11,866/t, 3-month $11,920/t."
+    },
+    {
+     "date": "2026-12-22",
+     "change": "12-21铜重回12,000美元上方：LME盘中12,180美元/吨，沪铜收92,220元/吨，洋山升水450美元/吨，现货升水3,150元/吨",
+     "text_en": "Dec 21 copper back above $12,000: LME intraday $12,180/t, SHFE close CNY92,220/t, Yangshan premium $450/t, spot premium CNY3,150/t"
     }
    ],
    "title": "铜价历史高位",
@@ -1063,6 +1068,11 @@
      "date": "2026-12-13",
      "change": "IDC 12-10 发布 Q3 全球服务器收入 2,276 亿美元、同比 +97.3% 创纪录，均价 +54.2%，明言 DRAM/NAND 涨价与组件配置为涨价主因；现货 DDR5 16Gb 12-11 报 55.00 美元、30 日 -8.7% 连跌五周，与合约价分化。",
      "text_en": "IDC reported Dec 10 that Q3 global server revenue hit a record $227.6B, up 97.3% YoY, with average prices up 54.2%, citing DRAM/NAND price hikes and component configurations as the main drivers; spot DDR5 16Gb fell to $55.00 on Dec 11, down 8.7% in 30 days for a fifth weekly decline, diverging from contract prices."
+    },
+    {
+     "date": "2026-12-22",
+     "change": "12-21 KB证券判断存储短缺延续至2028年，美光2028年供应一半已签约",
+     "text_en": "Dec 21 KB Securities sees memory shortage lasting to 2028; half of Micron 2028 supply already contracted"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -3448,6 +3458,11 @@
      "date": "2026-12-19",
      "change": "ChemPriceHub 12-11至17周华东R32一般报价63,500-64,500元/吨、R410A周均价55,500元/吨持平；企业报价68,000元/吨与成交价差仍大。",
      "text_en": "ChemPriceHub Dec 11-17: Huadong R32 general offers RMB 63,500-64,500/t and R410A weekly average RMB 55,500/t flat; producer quotes at RMB 68,000/t remain above traded levels."
+    },
+    {
+     "date": "2026-12-22",
+     "change": "12-21巨化R125报价70,000元/吨创年内新高，R32/R134a报价68,000元/吨，市场价R32 65,500-66,000元/吨",
+     "text_en": "Dec 21 Juhua R125 offer CNY70,000/t at year high, R32/R134a offers CNY68,000/t, R32 market CNY65,500-66,000/t"
     }
    ]
   },
@@ -6536,6 +6551,19 @@
      "date": "2026-12-17",
      "change": "PUCT通过大负荷输电计费规则，75MW及以上大负荷按不低于签约峰值需求85%计费、连续180个月，2027-01-06生效，ERCOT分摊由4CP改为12CP。",
      "text_en": "PUCT adopted the large-load transmission billing rule: loads of 75MW+ billed on at least 85% of contracted peak demand for 180 months, effective Jan 6, 2027; ERCOT allocation moves from 4CP to 12CP."
+    }
+   ]
+  },
+  {
+   "id": "evt-trane-bac-acquisition-2026",
+   "title": "特灵67.5亿美元收购Baltimore Aircoil",
+   "title_en": "Trane to acquire Baltimore Aircoil for $6.75 billion",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-22",
+     "change": "12-21签署最终协议，净价62.3亿美元，预计2027年二季度末交割",
+     "text_en": "Definitive agreement signed Dec 21, net price $6.23 billion, closing expected late Q2 2027"
     }
    ]
   }
