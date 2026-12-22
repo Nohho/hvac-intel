@@ -398,6 +398,11 @@
      "date": "2026-12-20",
      "change": "德意志银行12-15渠道调研称MLCC紧缺恶化，分销渠道覆盖样本交期上限达80周（样本上限、非原厂统一交期）。",
      "text_en": "Deutsche Bank Dec 15 channel survey: MLCC shortage worsening, distribution sample lead times up to 80 weeks (sample cap, not a uniform factory lead time)."
+    },
+    {
+     "date": "2026-12-23",
+     "change": "村田CEO 12-21受访称AI数据中心用电子元件订单远超生产能力，年产量约1.5万亿颗、份额约40%，计划投资约1万亿日元扩产（路透12-22）",
+     "text_en": "Murata CEO said Dec 21 AI data-center component orders far exceed production capacity; annual MLCC output ~1.5 trillion units, ~40% share, ~JPY1 trillion expansion planned (Reuters Dec 22)"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -742,6 +747,11 @@
      "date": "2026-12-22",
      "change": "12-21铜重回12,000美元上方：LME盘中12,180美元/吨，沪铜收92,220元/吨，洋山升水450美元/吨，现货升水3,150元/吨",
      "text_en": "Dec 21 copper back above $12,000: LME intraday $12,180/t, SHFE close CNY92,220/t, Yangshan premium $450/t, spot premium CNY3,150/t"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "12-22铜盘面跌破12,000美元（LME盘中11,942美元/吨、沪铜收91,150元/吨），但洋山升水升至480美元/吨、现货升水均价3,400元/吨，仓单两个交易日减半至11,375吨",
+     "text_en": "Dec 22 copper slipped below $12,000 (LME intraday $11,942/t, SHFE close CNY91,150/t) while Yangshan premium rose to $480/t and spot premium averaged CNY3,400/t; SHFE warrants halved in two sessions to 11,375t"
     }
    ],
    "title": "铜价历史高位",
@@ -1073,6 +1083,11 @@
      "date": "2026-12-22",
      "change": "12-21 KB证券判断存储短缺延续至2028年，美光2028年供应一半已签约",
      "text_en": "Dec 21 KB Securities sees memory shortage lasting to 2028; half of Micron 2028 supply already contracted"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "DDR5 16Gb现货12-21报50.83美元跌破11月合约价51美元，12-22打印50.17美元，合约价未跌",
+     "text_en": "DDR5 16Gb spot fell to $50.83 on Dec 21, below the November contract price of $51, printing $50.17 on Dec 22; contract prices unchanged"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1867,6 +1882,11 @@
      "date": "2026-10-16",
      "change": "日系三大光刻胶厂（JSR/东京应化/信越化学）10-1起全球涨价：全品类新订单+15%、高端ArF系列长协+16%~22%（与非网10-16）",
      "text_en": "Japan's three major photoresist makers (JSR / Tokyo Ohka / Shin-Etsu Chemical) raise prices globally from Oct 1: new orders +15% across all categories, high-end ArF-series LTAs +16%~22% (EEFocus, Oct 16)"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "环球晶12-21宣布2027年全尺寸硅晶圆产能几乎售罄、订单能见度至2027Q4，新长约价全面调涨、2027年1月起陆续生效（工商时报12-22）",
+     "text_en": "GlobalWafers announced Dec 21 its 2027 silicon wafer capacity across all sizes is nearly sold out, visibility to Q4 2027, new LTA prices raised across the board effective from Jan 2027 (Commercial Times Dec 22)"
     }
    ],
    "title": "硅晶圆/光刻胶涨价循环",
@@ -6447,6 +6467,11 @@
      "date": "2026-12-16",
      "change": "ERCOT 12-14停止审查Batch Zero外大负荷输电项目，并网收紧扩至得州。",
      "text_en": "ERCOT on Dec 14 stopped reviewing large-load transmission projects outside Batch Zero, extending grid tightening to Texas."
+    },
+    {
+     "date": "2026-12-23",
+     "change": "WSJ 12-21报道PJM警告最早2027年夏季可能需受控停电，约47GW已签并网协议项目未投运",
+     "text_en": "WSJ reported Dec 21 PJM warns controlled outages may be needed as early as summer 2027; ~47GW of signed interconnection projects not yet in service"
     }
    ]
   },
@@ -6564,6 +6589,37 @@
      "date": "2026-12-22",
      "change": "12-21签署最终协议，净价62.3亿美元，预计2027年二季度末交割",
      "text_en": "Definitive agreement signed Dec 21, net price $6.23 billion, closing expected late Q2 2027"
+    },
+    {
+     "date": "2026-12-23",
+     "change": "12-22补出经营细节：BAC在手订单约15亿美元，FY2027预计收入约18亿美元、数据中心约占60%",
+     "text_en": "Dec 22 operating details: BAC backlog ~$1.5B, FY2027 revenue expected ~$1.8B with data centers ~60%"
+    }
+   ]
+  },
+  {
+   "id": "evt-epdm-antidumping-renewal-2026",
+   "title": "EPDM三元乙丙橡胶反倾销税续征5年",
+   "title_en": "EPDM antidumping duties renewed for 5 years",
+   "status": "已生效",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "change": "商务部2026年第69号公告：自2026-12-20起对原产美国/韩国/欧盟EPDM续征反倾销税5年，美国214.9%-222.0%、韩国12.5%-24.5%、欧盟14.7%-31.7%",
+     "text_en": "MOFCOM Announcement No.69 of 2026: antidumping duties on EPDM from the US/Korea/EU renewed for 5 years from Dec 20, 2026; US 214.9%-222.0%, Korea 12.5%-24.5%, EU 14.7%-31.7%"
+    }
+   ]
+  },
+  {
+   "id": "evt-anthracite-section232-2026",
+   "title": "美国232无烟煤100%关税2027-01-11生效",
+   "title_en": "US Section 232 anthracite coal 100% tariff effective Jan 11, 2027",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-23",
+     "change": "白宫12-21文告：进口无烟煤100%从价关税，欧盟/日韩台等上限15%、英国10%，2027-01-11生效",
+     "text_en": "White House proclamation Dec 21: 100% ad valorem tariff on imported anthracite coal, capped at 15% for EU/Japan/Korea/Taiwan etc. and 10% for the UK, effective Jan 11, 2027"
     }
    ]
   }
@@ -6577,5 +6633,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-21"
+ "updated": "2026-12-23"
 }
