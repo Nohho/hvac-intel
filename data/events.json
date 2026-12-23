@@ -403,6 +403,11 @@
      "date": "2026-12-23",
      "change": "村田CEO 12-21受访称AI数据中心用电子元件订单远超生产能力，年产量约1.5万亿颗、份额约40%，计划投资约1万亿日元扩产（路透12-22）",
      "text_en": "Murata CEO said Dec 21 AI data-center component orders far exceed production capacity; annual MLCC output ~1.5 trillion units, ~40% share, ~JPY1 trillion expansion planned (Reuters Dec 22)"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "12-23淡季涨价信号：三星电机拒绝降价、约六成产能长约锁定，日系对ODM直接调价，CSP跳过ODM直签2027年长约（电子发烧友网12-23）",
+     "text_en": "Dec 23 off-season price signals: Samsung Electro-Mechanics refused price cuts with ~60% capacity locked by LTAs; Japanese makers raised ODM prices directly; some CSPs signed 2027 LTAs bypassing ODMs"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -752,6 +757,11 @@
      "date": "2026-12-23",
      "change": "12-22铜盘面跌破12,000美元（LME盘中11,942美元/吨、沪铜收91,150元/吨），但洋山升水升至480美元/吨、现货升水均价3,400元/吨，仓单两个交易日减半至11,375吨",
      "text_en": "Dec 22 copper slipped below $12,000 (LME intraday $11,942/t, SHFE close CNY91,150/t) while Yangshan premium rose to $480/t and spot premium averaged CNY3,400/t; SHFE warrants halved in two sessions to 11,375t"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "12-23沪铜收90,850元/吨跌0.98%，洋山升水480美元/吨逼近纪录，上海1月较2月高2,390元/吨",
+     "text_en": "Dec 23 SHFE copper closed CNY90,850/t down 0.98%; Yangshan premium $480/t near record; Shanghai January traded CNY2,390/t over February"
     }
    ],
    "title": "铜价历史高位",
@@ -1088,6 +1098,11 @@
      "date": "2026-12-23",
      "change": "DDR5 16Gb现货12-21报50.83美元跌破11月合约价51美元，12-22打印50.17美元，合约价未跌",
      "text_en": "DDR5 16Gb spot fell to $50.83 on Dec 21, below the November contract price of $51, printing $50.17 on Dec 22; contract prices unchanged"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "DDR5现货12-22报50.17美元周跌4.44%、12月累跌16%，512Gb TLC晶圆周跌收窄至1.48%报9.236美元，合约价未跌（TrendForce口径12-23）",
+     "text_en": "DDR5 spot fell to $50.17 on Dec 22, down 4.44% on week and 16% in December; 512Gb TLC wafer weekly fall narrowed to 1.48% at $9.236; contract prices unchanged (TrendForce Dec 23)"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1417,6 +1432,11 @@
      "date": "2026-12-20",
      "change": "Fusion Worldwide 12月刊称PCB交期超过52周，德银称PCB紧缺在恶化。",
      "text_en": "Fusion Worldwide December issue: PCB lead times over 52 weeks; Deutsche Bank says the PCB shortage is worsening."
+    },
+    {
+     "date": "2026-12-24",
+     "change": "12-23家电双层PCB峰值约1,100元/平方米、现仍涨约60%；建滔年内至少八轮调价，FR-4含税价约150元/张升至约400元/张，7628电子布15.7元/米（SMM/证券时报12-23）",
+     "text_en": "Dec 23 home-appliance double-layer PCB peaked ~CNY1,100/m2 and remains up ~60%; Kingboard raised CCL/prepreg at least eight times this year, FR-4 tax-inclusive price rose from ~CNY150 to ~CNY400/sheet, 7628 cloth CNY15.7/m (SMM/Securities Times Dec 23)"
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -3483,6 +3503,11 @@
      "date": "2026-12-22",
      "change": "12-21巨化R125报价70,000元/吨创年内新高，R32/R134a报价68,000元/吨，市场价R32 65,500-66,000元/吨",
      "text_en": "Dec 21 Juhua R125 offer CNY70,000/t at year high, R32/R134a offers CNY68,000/t, R32 market CNY65,500-66,000/t"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "12-23企业报价R32/R134a区间68,000-70,000元/吨、R125 70,000元/吨；1-10月出口量降19%、R32出口均价涨24%，2027年配额与2026年持平",
+     "text_en": "Dec 23 offers: R32/R134a CNY68,000-70,000/t, R125 CNY70,000/t; Jan-Oct export volume down 19% while R32 export average price rose 24%; 2027 quota unchanged from 2026"
     }
    ]
   },
@@ -4304,6 +4329,11 @@
      "date": "2026-12-15",
      "change": "沪铝主力跌 2.61% 至 18,860 元/吨，LME 铝现货升水走阔至约 334 美元/吨、库存 208,675 吨为 36 年低位（12-14）",
      "text_en": "SHFE aluminum fell 2.61% to CNY 18,860/t while the LME cash premium widened to about USD 334/t and stocks hit a 36-year low of 208,675t (Dec 14)"
+    },
+    {
+     "date": "2026-12-24",
+     "change": "12-23沪铝收18,765元/吨跌2.29%，长江现货19,470-19,510元/吨跌250元、升水收窄至150-190元/吨；上期所周库存82,757吨创逾三年新低",
+     "text_en": "Dec 23 SHFE aluminum closed CNY18,765/t down 2.29%; Yangtze spot CNY19,470-19,510/t down CNY250, premium narrowed to CNY150-190/t; SHFE weekly stocks 82,757t, over-three-year low"
     }
    ],
    "title": "铝现货升水创 36 年纪录、LME 库存 1990 年以来最低",
@@ -6633,5 +6663,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
