@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 1% in a week (SHFE main contract: 90,000 on Dec 15 to 91,150 CNY/t on Dec 22), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 3,400 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-23"
+      "sub": "Futures fell about 1% in a week (SHFE main contract: 91,500 on Dec 16 to 90,850 CNY/t on Dec 23), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 3,400 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-24"
     },
     {
       "light": "y",
@@ -154,8 +154,8 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-21)",
-    "now_body": "LME 3M $12,031/t (Dec 21), already in the downside band; SHFE main contract 91,150 CNY/t, spot premium 3,400 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_head": "Where we are now (2026-12-22)",
+    "now_body": "LME 3M $11,910/t (Dec 22), below the downside band's floor; SHFE main contract 90,850 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-18. Not trading advice."
   },
   "refrigerant": {
