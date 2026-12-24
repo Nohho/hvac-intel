@@ -762,6 +762,11 @@
      "date": "2026-12-24",
      "change": "12-23沪铜收90,850元/吨跌0.98%，洋山升水480美元/吨逼近纪录，上海1月较2月高2,390元/吨",
      "text_en": "Dec 23 SHFE copper closed CNY90,850/t down 0.98%; Yangshan premium $480/t near record; Shanghai January traded CNY2,390/t over February"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "12-24 LME三月铜提前收盘报道价涨1.1%至12,061美元/吨重返1.2万美元，洋山升水500美元/吨平纪录，沪铜收91,870元/吨涨0.97%，Los Bronces停产再延15个工作日",
+     "text_en": "Dec 24 LME 3-month copper rose 1.1% to $12,061/t in early-close reporting, back above $12,000; Yangshan premium hit $500/t, tying the record; SHFE copper closed at 91,870 yuan/t, up 0.97%; Los Bronces suspension extended 15 business days"
     }
    ],
    "title": "铜价历史高位",
@@ -1103,6 +1108,11 @@
      "date": "2026-12-24",
      "change": "DDR5现货12-22报50.17美元周跌4.44%、12月累跌16%，512Gb TLC晶圆周跌收窄至1.48%报9.236美元，合约价未跌（TrendForce口径12-23）",
      "text_en": "DDR5 spot fell to $50.17 on Dec 22, down 4.44% on week and 16% in December; 512Gb TLC wafer weekly fall narrowed to 1.48% at $9.236; contract prices unchanged (TrendForce Dec 23)"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "三星/SK海力士内存长约据报延至7年，SK锁定2027-2028年50%以上产能（原厂未正式确认）；TrendForce预计2027Q1 DRAM涨势放缓",
+     "text_en": "Samsung/SK hynix memory LTAs reportedly extended to 7 years, SK locking over 50% of 2027-2028 capacity (not officially confirmed); TrendForce expects DRAM price gains to slow in 2027Q1"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1437,6 +1447,11 @@
      "date": "2026-12-24",
      "change": "12-23家电双层PCB峰值约1,100元/平方米、现仍涨约60%；建滔年内至少八轮调价，FR-4含税价约150元/张升至约400元/张，7628电子布15.7元/米（SMM/证券时报12-23）",
      "text_en": "Dec 23 home-appliance double-layer PCB peaked ~CNY1,100/m2 and remains up ~60%; Kingboard raised CCL/prepreg at least eight times this year, FR-4 tax-inclusive price rose from ~CNY150 to ~CNY400/sheet, 7628 cloth CNY15.7/m (SMM/Securities Times Dec 23)"
+    },
+    {
+     "date": "2026-12-25",
+     "change": "11月G75电子纱28,900元/吨环比涨11.6%、同比涨214%；PCB协会判断供应紧张至少至2027年上半年",
+     "text_en": "November G75 electronic yarn at 28,900 yuan/t, up 11.6% MoM and 214% YoY; PCB association sees tight supply at least through 2027H1"
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -3210,6 +3225,11 @@
      "date": "2026-11-12",
      "change": "USTR 11-11/12 确认 301 海运费暂停延至 2027-01-09（中国籍船舶及中国建造船舶相关服务费、岸桥等货物装卸设备附加关税继续暂停）；中方对等港口费暂停延至 2027-01-10；178 项 301 排除延至 2027-01-09（联邦公报 91 FR 72610）。",
      "text_en": "USTR confirmed on Nov 11-12 that the Section 301 maritime fee suspension runs through Jan 9, 2027 (service fees on China-linked vessels and additional duties on ship-to-shore cranes and other cargo-handling equipment stay suspended); China's reciprocal port-fee suspension runs through Jan 10, 2027; the 178 Section 301 exclusions run through Jan 9, 2027 (Federal Register 91 FR 72610)."
+    },
+    {
+     "date": "2026-12-25",
+     "change": "美方12-23宣布、中方12-24确认贸易休兵延长六个月至2027-07-10；301排除/海事费/稀土/关联企业规则暂停的实施公告尚未发布，现行通知仍至2027-01-09/01-10",
+     "text_en": "US announced Dec 23 and China confirmed Dec 24 a six-month trade-truce extension to Jul 10, 2027; implementing notices for Section 301 exclusions, port fees, rare-earth and affiliates-rule pauses not yet published, current notices run to Jan 9-10, 2027"
     }
    ],
    "title": "釜山习特会：对华关税57%→47%、稀土管制暂停一年",
@@ -4910,6 +4930,11 @@
      "date": "2026-11-28",
      "change": "暂停期自今日 11-28 起生效、延至 2027-01-27；对美军事用户/军事用途禁令继续有效，暂停不等于放行。",
      "text_en": "The suspension takes effect today, Nov 28, extended to 2027-01-27; the ban on US military end-users and military end-uses remains in force - a suspension is not a lifting."
+    },
+    {
+     "date": "2026-12-25",
+     "change": "商务部12-23通报两家企业违规出口金属镓被罚约4.45亿元和7,355.18万元，管制执法落地",
+     "text_en": "MOFCOM on Dec 23 reported two firms fined about 445M yuan and 73.55M yuan for illicit gallium exports; export-control enforcement landed"
     }
    ],
    "title": "镓/锗/锑对美出口禁令暂停延至 2027-01-27（商务部 2026 年第 59 号公告）",
@@ -6528,6 +6553,11 @@
      "date": "2026-12-16",
      "change": "中电网12-14汇总：Power Integrations 2027Q1部分提价，Semtech 2026-12-01已涨价，Altera 2027-01-17调价，TE 2027-01-04全球价格调整。",
      "text_en": "Dec 14 roundup: Power Integrations to raise some prices in 2027Q1, Semtech raised prices from Dec 1, 2026, Altera adjusts Jan 17, 2027, TE global adjustment Jan 4, 2027."
+    },
+    {
+     "date": "2026-12-25",
+     "change": "12-23汇总：十余家自动化厂商2027-01-01调价，PLC不足10%至40%、变频器5%-20%、伺服3%至20%以上，ABB传动PLC/I/O/HMI涨8%，保价多以交付节点为准",
+     "text_en": "Dec 23 roundup: 10+ automation vendors raise prices from Jan 1, 2027 - PLC under 10% to 40%, drives 5%-20%, servo 3% to over 20%, ABB Motion PLC/I/O/HMI +8%; price protection mostly tied to delivery date"
     }
    ]
   },
@@ -6663,5 +6693,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
