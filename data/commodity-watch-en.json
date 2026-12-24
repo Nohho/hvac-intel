@@ -30,7 +30,7 @@
     "spot_rows": [
       {
         "d": "Spot",
-        "head": "SHFE spot premium 3,400 CNY/t (Dec 22) · Yangshan premium $480/t (Dec 22–23)",
+        "head": "SHFE spot premium 3,850 CNY/t",
         "body": "SHFE copper warehouse receipts 11,375 t (2026-12-21, halved in two sessions); SMM national social inventory above 60,000 t (Dec 14)."
       },
       {
@@ -155,7 +155,7 @@
       }
     ],
     "now_head": "Where we are now (2026-12-23)",
-    "now_body": "LME 3M $11,922.50/t (Dec 23 intraday), still below the downside band's $12,000/t floor; SHFE main contract closed at 90,850 CNY/t on Dec 23. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "now_body": "LME 3M $11,911/t (Dec 23), below the downside band's floor; SHFE main contract 91,870 CNY/t, spot premium 3,850 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
     "src": "Source: synthesis of the public institutional forecasts above; weekly review · 2026-12-25. Not trading advice."
   },
   "refrigerant": {
