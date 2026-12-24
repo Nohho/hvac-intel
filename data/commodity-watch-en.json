@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "status": [
     {
       "light": "y",
       "title": "Copper · Near term",
       "big": "High-volatility standoff",
-      "sub": "Futures fell about 1% in a week (SHFE main contract: 91,500 on Dec 16 to 90,850 CNY/t on Dec 23), ranging 90,000–92,180 CNY/t; LME closed at $11,580/t on Dec 15 after touching a one-year intraday low of $11,490.50/t. The spot premium is 3,400 CNY/t (near flat; it flipped to a 200–800 CNY/t discount on Dec 7), far below the Nov 19 record of 7,250 CNY/t. The Yangshan premium held at $420/t (Dec 15) — physical tightness has not eased with futures. Updated 2026-12-24"
+      "sub": "Board down, physical tighter: SHFE main contract 92,900 CNY/t (Dec 18 close) to 92,220 (Dec 21, when LME 3M touched $12,180/t intraday) to 90,850 (Dec 23 close); LME 3M $11,922.50/t intraday Dec 23. Yangshan premium rose to $450/t on Dec 21 and $480/t on Dec 22–23, near the mid-November $500 record; SMM spot premium averaged 3,400 CNY/t (Dec 22) and SHFE warehouse receipts halved in two sessions to 11,375 t (Dec 21). Updated 2026-12-25"
     },
     {
       "light": "y",
       "title": "Copper · 2027",
       "big": "Wide range at high levels",
-      "sub": "Institutional 2027 average forecasts span 11,750–15,400 USD/t and the gap has widened (Goldman Sachs 15,400 vs J.P. Morgan 11,750); spot at 11,580 USD/t (Dec 15 close) has fallen below the bottom of the range and under the downside band's 12,000 USD/t floor. Refined output is in slight surplus while mine supply stays tight — not a trending decline. Weekly review · 2026-12-18"
+      "sub": "Institutional 2027 average forecasts span 11,750–15,400 USD/t (Goldman Sachs 15,400 vs J.P. Morgan 11,750), with no institutional update this week; LME 3M at $11,922.50/t intraday on Dec 23 remains below the downside band's 12,000 USD/t floor and near J.P. Morgan's average. Small refined surplus, tight mine supply — not a trending decline. Weekly review · 2026-12-25"
     },
     {
       "light": "g",
       "title": "Refrigerants · Policy",
       "big": "2027 supply rigidity unchanged",
-      "sub": "China's 2027 HFC quota total matches 2026 (production quota 1.853bn tCO2e); the first cut lands in 2029. New R22 multi-split units are banned from production from 2027-01-01, so sellers keep pricing power. Weekly review · 2026-12-18"
+      "sub": "China's 2027 HFC quota total matches 2026 (production quota 1.853bn tCO2e); the first cut lands in 2029. New R22 multi-split units are banned from production from 2027-01-01, so sellers keep pricing power. No new policy in the four-region framework this week (the UK's Dec 15 consultation response proposes faster cuts from 2028; outside this framework). Weekly review · 2026-12-25"
     },
     {
       "light": "r",
       "title": "Refrigerants · Prices",
       "big": "Contract prices at record highs",
-      "sub": "2026 contract prices rose quarter by quarter — Q3 R32 about 66,600 CNY/t and R134a about 68,400 CNY/t; Q4 reference prices unchanged (R32 65,600, R410A 60,500 CNY/t). On Dec 11 major producers raised ex-works offers (R32 domestic 68,000, R134a 68,000, R125 70,000 CNY/t) while East China spot R32 held at 63,500–64,500 CNY/t (Dec 15, ChemPriceHub) — the offer-to-transaction gap remains wide. Q1 2027 contract talks start in mid-to-late December; flat to slightly higher, with upside risk rising. Weekly review · 2026-12-18"
+      "sub": "2026 contract prices rose quarter by quarter — Q3 R32 about 66,600 CNY/t and R134a about 68,400 CNY/t; Q4 reference prices unchanged (R32 65,600, R410A 60,500 CNY/t). Producer offers rose further: Dec 23 enterprise offers put R32/R134a at 68,000–70,000 and R125 at 70,000 CNY/t; market prices followed, with Baichuan Dec 21 at R32 65,500–66,000 and R410A 60,000–61,000 CNY/t — East China R32 has broken above 65,000 CNY/t. Q1 2027 contract talks start in mid-to-late December; flat to slightly higher, upside risk rising. Weekly review · 2026-12-25"
     }
   ],
   "copper": {
     "spot_rows": [
       {
         "d": "Spot",
-        "head": "SHFE spot premium 3,400 CNY/t",
-        "body": "SHFE inventory 40,060 t (week of 2026-12-11, +33.5% WoW); SMM national social inventory above 60,000 t (Dec 14)."
+        "head": "SHFE spot premium 3,400 CNY/t (Dec 22) · Yangshan premium $480/t (Dec 22–23)",
+        "body": "SHFE copper warehouse receipts 11,375 t (2026-12-21, halved in two sessions); SMM national social inventory above 60,000 t (Dec 14)."
       },
       {
         "d": "Basis",
@@ -102,7 +102,7 @@
         "upd": "Long-term outlook"
       }
     ],
-    "src": "Sources: World Bank Commodity Markets Outlook (Oct 2026), Cochilco Q3 report, ICSG (2026-10-14); bank forecasts as reported by public media, not the original reports. Reviewed weekly; 2026-12-18 review found no institutional updates (last update 2026-11-27: J.P. Morgan cut its 2027 average 13,800 → 11,750 (Nov 24 outlook); Goldman Sachs held 15,400 and added a Dec-2027 figure of 15,600 (Nov 12 outlook)).",
+    "src": "Sources: World Bank Commodity Markets Outlook (Oct 2026), Cochilco Q3 report, ICSG (2026-10-14); bank forecasts as reported by public media, not the original reports. Reviewed weekly; 2026-12-25 review found no institutional updates (last update 2026-11-27: J.P. Morgan cut its 2027 average 13,800 → 11,750 (Nov 24 outlook); Goldman Sachs held 15,400 and added a Dec-2027 figure of 15,600 (Nov 12 outlook)).",
     "links": [
       {
         "label": "World Bank October outlook (via Mining.com)",
@@ -154,9 +154,9 @@
         "cur": false
       }
     ],
-    "now_head": "Where we are now (2026-12-22)",
-    "now_body": "LME 3M $11,910/t (Dec 22), below the downside band's floor; SHFE main contract 90,850 CNY/t. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
-    "src": "Source: in-house synthesis of the public institutional forecasts above; weekly review · 2026-12-18. Not trading advice."
+    "now_head": "Where we are now (2026-12-23)",
+    "now_body": "LME 3M $11,922.50/t (Dec 23 intraday), still below the downside band's $12,000/t floor; SHFE main contract closed at 90,850 CNY/t on Dec 23. Scenario bands are H1-2027 projections, not price targets; reviewed weekly against actuals.",
+    "src": "Source: synthesis of the public institutional forecasts above; weekly review · 2026-12-25. Not trading advice."
   },
   "refrigerant": {
     "grades": [
@@ -215,7 +215,7 @@
       {
         "d": "Q4 ref.",
         "head": "R32 65,600 CNY/t · R410A 60,500 CNY/t",
-        "body": "Q4 contract reference prices (Longzhong, Nov 19); on Dec 11 major producers raised ex-works offers (R32 domestic 68,000, R134a 68,000, R125 70,000 CNY/t); Q1 2027 contract talks start in mid-to-late December."
+        "body": "Q4 contract reference prices (Longzhong, Nov 19); producer offers raised Dec 11 rose further by Dec 23 (R32/R134a enterprise offers 68,000–70,000, R125 70,000 CNY/t); Q1 2027 contract talks start in mid-to-late December."
       },
       {
         "d": "Latest spot",
@@ -291,7 +291,7 @@
         "body": "China's first quota cut meets the US step-down to 30% of baseline; quota front-running is possible into 2029 and structural high prices persist."
       }
     ],
-    "src": "Sources: MEE 2027 HFC quota plan (2026-10-15), US EPA AIM Act notices, EU F-gas regulation (compiled in the research report; weekly review · 2026-12-18). These dates also feed Section 6 anchors and the calendar subscription.",
+    "src": "Sources: MEE 2027 HFC quota plan (2026-10-15), US EPA AIM Act notices, EU F-gas regulation (compiled in the research report; weekly review · 2026-12-25). These dates also feed Section 6 anchors and the calendar subscription.",
     "links": [
       {
         "label": "MEE · 2027 HFC quota plan (PDF, Chinese)",
