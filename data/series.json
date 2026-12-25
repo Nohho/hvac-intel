@@ -2,11 +2,6 @@
   "note": "口径：LME 铜/铝均为 3 月期收盘价（美元/吨，Westmetall 历史表 \"3 months\" 列）；美元/人民币为中国外汇交易中心人民币汇率中间价（USD/CNY，4 位小数）。早报明写值（src=brief）优先；公开源（src=westmetall / chinamoney / conv）补缺失日期，且重叠日期相对偏差 >0.5% 时改用公开源值（早报原值保留在该点的 brief_value 字段）。白银：Westmetall Fine Silver 定盘（欧元/公斤）经欧洲央行 EUR/USD 参考汇率换算为美元/盎司（×31.1035/1000），src=conv。第九节专题大图另用近 1 年窗口序列：沪铜主力连续日收盘（新浪期货转上期所数据，src=sina）与 LME 铜 3M 近 1 年（Westmetall，src=westmetall）。冷媒现货：早报每日核实的华东 R32/R410A 现货区间中间价（元/吨，src=brief；区间 low/high 记于各点），滚动近 1 年窗口。重叠日期已交叉核对，偏差明细见 gen-series.py 运行输出。",
   "copper_lme_usd_t": [
     {
-      "date": "2025-12-24",
-      "value": 12220,
-      "src": "westmetall"
-    },
-    {
       "date": "2025-12-29",
       "value": 12270.5,
       "src": "westmetall"
@@ -1277,11 +1272,6 @@
   ],
   "aluminium_lme_usd_t": [
     {
-      "date": "2025-12-24",
-      "value": 2959,
-      "src": "westmetall"
-    },
-    {
       "date": "2025-12-29",
       "value": 2958,
       "src": "westmetall"
@@ -2544,11 +2534,6 @@
   ],
   "usdcny": [
     {
-      "date": "2025-12-24",
-      "value": 7.0471,
-      "src": "chinamoney"
-    },
-    {
       "date": "2025-12-25",
       "value": 7.0392,
       "src": "chinamoney"
@@ -3756,6 +3741,11 @@
     {
       "date": "2026-12-24",
       "value": 6.704,
+      "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 6.7004,
       "src": "chinamoney"
     }
   ],
@@ -5043,11 +5033,6 @@
   ],
   "copper_shfe_cny_t": [
     {
-      "date": "2025-12-24",
-      "value": 96100,
-      "src": "sina"
-    },
-    {
       "date": "2025-12-25",
       "value": 96210,
       "src": "sina"
@@ -6256,14 +6241,14 @@
       "date": "2026-12-24",
       "value": 91870,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 92830,
+      "src": "sina"
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-12-24",
-      "value": 12220,
-      "src": "westmetall"
-    },
     {
       "date": "2025-12-29",
       "value": 12270.5,
@@ -7527,11 +7512,6 @@
   ],
   "steel_rb_cny_t": [
     {
-      "date": "2025-12-24",
-      "value": 3136,
-      "src": "sina"
-    },
-    {
       "date": "2025-12-25",
       "value": 3127,
       "src": "sina"
@@ -8740,6 +8720,11 @@
       "date": "2026-12-24",
       "value": 2958,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-25",
+      "value": 2973,
+      "src": "sina"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -8854,6 +8839,13 @@
       "low": 65500,
       "high": 66000,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 64000,
+      "low": 63500,
+      "high": 64500,
+      "src": "brief"
     }
   ],
   "refrigerant_r410a_cny_t": [
@@ -8947,22 +8939,29 @@
       "low": 60000,
       "high": 61000,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 56500,
+      "low": 56500,
+      "high": 56500,
+      "src": "brief"
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-12-21",
+    "date": "2026-12-24",
     "region": "华东",
-    "outlet": "百川盈孚",
+    "outlet": "ChemPriceHub",
     "items": [
       {
         "name": "R32",
-        "low": 65500,
-        "high": 66000
+        "low": 63500,
+        "high": 64500
       },
       {
         "name": "R410A",
-        "low": 60000,
-        "high": 61000
+        "low": 56500,
+        "high": 56500
       }
     ]
   }
