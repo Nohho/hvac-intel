@@ -408,6 +408,11 @@
      "date": "2026-12-24",
      "change": "12-23淡季涨价信号：三星电机拒绝降价、约六成产能长约锁定，日系对ODM直接调价，CSP跳过ODM直签2027年长约（电子发烧友网12-23）",
      "text_en": "Dec 23 off-season price signals: Samsung Electro-Mechanics refused price cuts with ~60% capacity locked by LTAs; Japanese makers raised ODM prices directly; some CSPs signed 2027 LTAs bypassing ODMs"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "UBS分销监测截至12-05：MLCC单价指数四周涨3%、村田涨6%、三星电机库存量降10%",
+     "text_en": "UBS distributor monitor to Dec 5: MLCC unit price index up 3% over four weeks, Murata up 6%, SEMCO inventory volume down 10%"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -767,6 +772,11 @@
      "date": "2026-12-25",
      "change": "12-24 LME三月铜提前收盘报道价涨1.1%至12,061美元/吨重返1.2万美元，洋山升水500美元/吨平纪录，沪铜收91,870元/吨涨0.97%，Los Bronces停产再延15个工作日",
      "text_en": "Dec 24 LME 3-month copper rose 1.1% to $12,061/t in early-close reporting, back above $12,000; Yangshan premium hit $500/t, tying the record; SHFE copper closed at 91,870 yuan/t, up 0.97%; Los Bronces suspension extended 15 business days"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "12-25沪铜主力收92,830元/吨涨1.63%，长江现货99,320元/吨、升水扩至4,180元/吨，上期所库存腰斩至19,493吨、仓单8,519吨",
+     "text_en": "Dec 25 SHFE copper closed at 92,830 yuan/t, up 1.63%; Changjiang spot 99,320 yuan/t with premium widening to 4,180 yuan/t; SHFE stocks halved to 19,493 tonnes, warrants 8,519 tonnes"
     }
    ],
    "title": "铜价历史高位",
@@ -3528,6 +3538,11 @@
      "date": "2026-12-24",
      "change": "12-23企业报价R32/R134a区间68,000-70,000元/吨、R125 70,000元/吨；1-10月出口量降19%、R32出口均价涨24%，2027年配额与2026年持平",
      "text_en": "Dec 23 offers: R32/R134a CNY68,000-70,000/t, R125 CNY70,000/t; Jan-Oct export volume down 19% while R32 export average price rose 24%; 2027 quota unchanged from 2026"
+    },
+    {
+     "date": "2026-12-26",
+     "change": "ChemPriceHub 12-18至12-24周报华东R32市场报价63,500-64,500元/吨、R410A周均价56,500元/吨；氟务在线12-25企业报价R32主流价68,000元/吨",
+     "text_en": "ChemPriceHub Dec 18-24 weekly: East China R32 market quotes 63,500-64,500 yuan/t, R410A weekly average 56,500 yuan/t; Fuwuzaixian Dec 25 factory offers put R32 mainstream at 68,000 yuan/t"
     }
    ]
   },
@@ -6682,6 +6697,19 @@
      "text_en": "White House proclamation Dec 21: 100% ad valorem tariff on imported anthracite coal, capped at 15% for EU/Japan/Korea/Taiwan etc. and 10% for the UK, effective Jan 11, 2027"
     }
    ]
+  },
+  {
+   "id": "evt-us-chip-export-controls-act-2026",
+   "title": "美国出口管制现代化法案S.6088待签署",
+   "title_en": "US Export Controls Modernization Act S.6088 awaiting signature",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-26",
+     "change": "参议院12-20一致同意、众议院12-21以331比0通过，特朗普12-24称将签署；Blackwell级对华许可被禁止，H200许可须提前15天通知国会，期限2027-01-01",
+     "text_en": "Senate passed by unanimous consent Dec 20, House 331-0 on Dec 21; Trump said Dec 24 he will sign. Blackwell-class licenses for China barred, H200 licenses need 15 days' notice to Congress; deadline Jan 1, 2027"
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6693,5 +6721,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-25"
+ "updated": "2026-12-26"
 }
