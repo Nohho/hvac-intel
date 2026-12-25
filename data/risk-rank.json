@@ -1,96 +1,96 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "window_days": 30,
   "items": [
     {
       "name": "电容",
-      "score": 87,
+      "score": 86,
       "hits": 34,
-      "sample": "MLCC淡季涨价：三星电机拒绝降价、约六成产能长约锁定，日系对ODM直接调价；村田/国巨/华新科窗口内无新调价函"
+      "sample": "UBS监测MLCC分销单价指数四周涨3%、村田涨6%、三星电机库存量降10%；无新调价函"
     },
     {
       "name": "PCB Boards",
-      "score": 57,
-      "hits": 27,
+      "score": 56,
+      "hits": 26,
       "sample": "无新一轮调价函；11月G75电子纱28,900元/吨环比+11.6%、同比+214%，铜基板由10元/平方英尺涨至20元以上"
     },
     {
-      "name": "IGBT Modules",
-      "score": 44,
-      "hits": 17,
-      "sample": "TI 2027年1月再涨、部分料交期52-64周，ST交期逾50周"
+      "name": "Copper & Silver",
+      "score": 42,
+      "hits": 42,
+      "sample": "沪铜主力收92,830元/吨涨1.63%，长江现货99,320元/吨、升水4,180元/吨，上期所库存19,493吨"
     },
     {
-      "name": "Copper & Silver",
-      "score": 41,
-      "hits": 41,
-      "sample": "沪铜12-24收91,870元/吨涨0.97%，SMM现货升水均值3,850元/吨扩大275元，洋山升水500美元/吨平纪录"
+      "name": "IGBT Modules",
+      "score": 42,
+      "hits": 16,
+      "sample": "TI 2027年1月再涨、部分料交期52-64周，ST交期逾50周"
     },
     {
       "name": "Plate - Steel",
       "score": 40,
       "hits": 30,
-      "sample": "沪银12-24收10,136元/千克涨2.87%，螺纹钢收2,958元/吨跌0.17%"
+      "sample": "沪银主力收10,035元/千克涨1.05%；螺纹钢主力收2,973元/吨跌0.07%"
     },
     {
       "name": "Refrigerant",
       "score": 34,
       "hits": 30,
-      "sample": "12-24无新华东现货区间，最新市场价仍为百川12-21 R32 65,500-66,000、R410A 60,000-61,000元/吨；华东R134a开工率接近40%，氢氟酸招"
+      "sample": "ChemPriceHub周报华东R32市场报价63,500-64,500元/吨、R410A周均价涨1,000元至56,500元/吨，R32开工率约40%；企业报价R32主流价68,"
     },
     {
       "name": "Hot Roll Steel, Coil & Sheet",
-      "score": 33,
-      "hits": 23,
+      "score": 32,
+      "hits": 22,
       "sample": "螺纹钢收2,967元/吨+0.13%基本持平；美国HRC 1,365美元/吨连涨20周、钢板厂停接新单至2027Q2"
     },
     {
       "name": "Aluminum Fin Stock",
       "score": 30,
       "hits": 30,
-      "sample": "沪铝12-24收18,545元/吨跌2.68%，长江现货19,060-19,100元/吨跌410元、升水115-155元/吨，月度跌幅约15.69%"
+      "sample": "沪铝主力收18,200元/吨跌2.52%，长江A00铝18,640元/吨、升水缩至130元/吨，LME四度收紧铝规则"
     },
     {
       "name": "Magnets",
       "score": 30,
       "hits": 30,
-      "sample": "氧化镨钕12-24均价73.49万元/吨跌0.09万元、成交样本稀薄；钕铁硼废料回收镨钕730-735元/公斤稳定"
+      "sample": "镨钕氧化物73.5万元/吨持平、镨钕金属90.5万元/吨持平，氧化镨/氧化钕各降2,500元/吨"
     },
     {
-      "name": "存储器",
-      "score": 27,
-      "hits": 27,
-      "sample": "512Gb TLC晶圆12-21现货9.236美元周跌1.48%卖家挺价；TrendForce预计2027Q1 DRAM涨势放缓（机构预测）"
+      "name": "Transformers (Large)",
+      "score": 28,
+      "hits": 12,
+      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
+    },
+    {
+      "name": "Transformers (Small)",
+      "score": 28,
+      "hits": 12,
+      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
     },
     {
       "name": "Circuit Breakers",
       "score": 26,
       "hits": 10,
-      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器品类涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
+      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
     },
     {
       "name": "Contactors",
       "score": 26,
       "hits": 10,
-      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器品类涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
+      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
     },
     {
       "name": "Relay",
       "score": 26,
       "hits": 10,
-      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器品类涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
+      "sample": "ABB传动PLC/I/O/HMI 2027-01-01涨8%，变频器涨5%-20%；施耐德ComPacT NSX特价订单最后提货2026-12-31"
     },
     {
-      "name": "Transformers (Large)",
-      "score": 25,
-      "hits": 11,
-      "sample": "ABB 2 亿美元扩欧洲断路器产能、数据中心订单翻倍；思源电气中标巴基斯坦高压设备合同"
-    },
-    {
-      "name": "Transformers (Small)",
-      "score": 25,
-      "hits": 11,
-      "sample": "ABB 2 亿美元扩欧洲断路器产能、数据中心订单翻倍；思源电气中标巴基斯坦高压设备合同"
+      "name": "存储器",
+      "score": 26,
+      "hits": 26,
+      "sample": "512Gb TLC晶圆12-21现货9.236美元周跌1.48%卖家挺价；TrendForce预计2027Q1 DRAM涨势放缓（机构预测）"
     }
   ]
 }
