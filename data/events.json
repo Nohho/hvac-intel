@@ -777,6 +777,11 @@
      "date": "2026-12-26",
      "change": "12-25沪铜主力收92,830元/吨涨1.63%，长江现货99,320元/吨、升水扩至4,180元/吨，上期所库存腰斩至19,493吨、仓单8,519吨",
      "text_en": "Dec 25 SHFE copper closed at 92,830 yuan/t, up 1.63%; Changjiang spot 99,320 yuan/t with premium widening to 4,180 yuan/t; SHFE stocks halved to 19,493 tonnes, warrants 8,519 tonnes"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "沪铜12-25夜盘涨1.68%，SMM现货升水4,000-4,300元/吨、洋山升水525美元/吨创新高；Los Bronces停产延15个工作日至1月中",
+     "text_en": "SHFE copper rose 1.68% in the Dec 25 night session; SMM spot premium 4,000-4,300 yuan/t, Yangshan premium hit a record $525/t; Los Bronces halt extended 15 business days to mid-January"
     }
    ],
    "title": "铜价历史高位",
@@ -1123,6 +1128,11 @@
      "date": "2026-12-25",
      "change": "三星/SK海力士内存长约据报延至7年，SK锁定2027-2028年50%以上产能（原厂未正式确认）；TrendForce预计2027Q1 DRAM涨势放缓",
      "text_en": "Samsung/SK hynix memory LTAs reportedly extended to 7 years, SK locking over 50% of 2027-2028 capacity (not officially confirmed); TrendForce expects DRAM price gains to slow in 2027Q1"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "内存长约据报延至7年、其余客户配额仅申请量六至七成；博世称DDR涨价带来逾20亿欧元新增成本",
+     "text_en": "Memory LTAs reportedly extended to 7 years, other customers get only 60-70% of requested allocation; Bosch puts DDR price rises at over EUR 2bn in added cost"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1462,6 +1472,11 @@
      "date": "2026-12-25",
      "change": "11月G75电子纱28,900元/吨环比涨11.6%、同比涨214%；PCB协会判断供应紧张至少至2027年上半年",
      "text_en": "November G75 electronic yarn at 28,900 yuan/t, up 11.6% MoM and 214% YoY; PCB association sees tight supply at least through 2027H1"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "CCL交期拉长至2-3周、高端料4-6个月，华正一单一价保供不保价（证券时报12-23调研）",
+     "text_en": "CCL lead times stretched to 2-3 weeks, high-end grades 4-6 months; Huazheng pricing order-by-order, supply guaranteed but not price (Securities Times Dec 23)"
     }
    ],
    "title": "PCB/CCL 新一轮涨价潮（10-5 起）",
@@ -6573,6 +6588,11 @@
      "date": "2026-12-25",
      "change": "12-23汇总：十余家自动化厂商2027-01-01调价，PLC不足10%至40%、变频器5%-20%、伺服3%至20%以上，ABB传动PLC/I/O/HMI涨8%，保价多以交付节点为准",
      "text_en": "Dec 23 roundup: 10+ automation vendors raise prices from Jan 1, 2027 - PLC under 10% to 40%, drives 5%-20%, servo 3% to over 20%, ABB Motion PLC/I/O/HMI +8%; price protection mostly tied to delivery date"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "1月调价簇倒计时5天；三菱电机PLC涨10%-40%、机器人涨20%-25%，多数2027-04-02生效",
+     "text_en": "January price cluster five days from taking effect; Mitsubishi Electric PLC +10%-40% and robots +20%-25%, mostly from Apr 2, 2027"
     }
    ]
   },
@@ -6708,6 +6728,11 @@
      "date": "2026-12-26",
      "change": "参议院12-20一致同意、众议院12-21以331比0通过，特朗普12-24称将签署；Blackwell级对华许可被禁止，H200许可须提前15天通知国会，期限2027-01-01",
      "text_en": "Senate passed by unanimous consent Dec 20, House 331-0 on Dec 21; Trump said Dec 24 he will sign. Blackwell-class licenses for China barred, H200 licenses need 15 days' notice to Congress; deadline Jan 1, 2027"
+    },
+    {
+     "date": "2026-12-27",
+     "change": "中方外交部12-24、商务部12-25警告法案实施将有反制；特朗普称保留总统裁量，签署期限2027-01-01剩5天",
+     "text_en": "China foreign ministry Dec 24 and commerce ministry Dec 25 warned of countermeasures; Trump said he retains presidential discretion; signing deadline Jan 1, 2027, five days away"
     }
    ]
   }
@@ -6721,5 +6746,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-26"
+ "updated": "2026-12-27"
 }
