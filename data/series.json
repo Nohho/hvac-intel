@@ -2534,11 +2534,6 @@
   ],
   "usdcny": [
     {
-      "date": "2025-12-26",
-      "value": 7.0358,
-      "src": "chinamoney"
-    },
-    {
       "date": "2025-12-29",
       "value": 7.0331,
       "src": "chinamoney"
@@ -5028,11 +5023,6 @@
   ],
   "copper_shfe_cny_t": [
     {
-      "date": "2025-12-26",
-      "value": 98720,
-      "src": "sina"
-    },
-    {
       "date": "2025-12-29",
       "value": 98860,
       "src": "sina"
@@ -7501,11 +7491,6 @@
     }
   ],
   "steel_rb_cny_t": [
-    {
-      "date": "2025-12-26",
-      "value": 3118,
-      "src": "sina"
-    },
     {
       "date": "2025-12-29",
       "value": 3130,
