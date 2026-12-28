@@ -1268,6 +1268,11 @@
       "date": "2026-12-23",
       "value": 11911,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 12000,
+      "src": "westmetall"
     }
   ],
   "aluminium_lme_usd_t": [
@@ -2530,6 +2535,11 @@
       "date": "2026-12-23",
       "value": 2669,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 2639,
+      "src": "westmetall"
     }
   ],
   "usdcny": [
@@ -3736,6 +3746,11 @@
     {
       "date": "2026-12-25",
       "value": 6.7004,
+      "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 6.7017,
       "src": "chinamoney"
     }
   ],
@@ -6226,6 +6241,11 @@
       "date": "2026-12-25",
       "value": 92830,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 93080,
+      "src": "sina"
     }
   ],
   "copper_lme_1y_usd_t": [
@@ -7488,6 +7508,11 @@
       "date": "2026-12-23",
       "value": 11911,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 12000,
+      "src": "westmetall"
     }
   ],
   "steel_rb_cny_t": [
@@ -8694,6 +8719,11 @@
     {
       "date": "2026-12-25",
       "value": 2973,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 2969,
       "src": "sina"
     }
   ],
