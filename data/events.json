@@ -787,6 +787,11 @@
      "date": "2026-12-28",
      "change": "中泰期货12-27周报：电解铜社库降至4.98万吨、上期所库存0.85万吨，现货升水4,000-4,300元/吨延续",
      "text_en": "Zhongtai Futures Dec 27 weekly: cathode social stocks fell to 49,800 tonnes, SHFE stocks 8,500 tonnes; spot premium 4,000-4,300 yuan/t persists"
+    },
+    {
+     "date": "2026-12-28",
+     "change": "长江现货1#铜101,500元/吨涨2,180元，升水4,400-4,800元/吨，上期所库存19,493吨创2021-12-24以来新低",
+     "text_en": "Changjiang spot No.1 copper rose 2,180 yuan to 101,500 yuan/t, premium 4,400-4,800 yuan/t; SHFE stocks fell to 19,493 t, lowest since 2021-12-24"
     }
    ],
    "title": "铜价历史高位",
@@ -6608,6 +6613,11 @@
      "date": "2026-12-28",
      "change": "AMD自适应/嵌入式产品调价2026-12-27已生效（覆盖存量订单，幅度未公布）；ST/NXP与自动化电气件2027-01-01调价倒计时4天",
      "text_en": "AMD adaptive/embedded price adjustment took effect Dec 27, 2026 (covering backlog, size undisclosed); ST/NXP and automation price rises on Jan 1, 2027 are four days away"
+    },
+    {
+     "date": "2026-12-28",
+     "change": "TI再发涨价通知2027-01-01执行新价，ADI全产品组合2027-02-21起涨12%",
+     "text_en": "TI issued another price notice effective 2027-01-01; ADI to raise all products 12% from 2027-02-21"
     }
    ]
   },
@@ -6753,6 +6763,24 @@
      "date": "2026-12-28",
      "change": "截至12-27未见一手签署公告，签署期限2027-01-01剩4天",
      "text_en": "As of Dec 27 no first-party signing announcement seen; signing deadline Jan 1, 2027 is four days away"
+    },
+    {
+     "date": "2026-12-28",
+     "change": "特朗普12-27改口不签署也不否决S.6088，2027-01-01自动成法",
+     "text_en": "Trump said on Dec 27 he would neither sign nor veto S.6088; it becomes law automatically on 2027-01-01"
+    }
+   ]
+  },
+  {
+   "id": "evt-skhynix-hbm4e-2026",
+   "title": "SK海力士HBM4E提前量产供认证样件",
+   "title_en": "SK hynix starts HBM4E mass production for qualification samples",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-27",
+     "change": "宣布HBM4E完成开发并量产，首发8层32GB，向客户供生产级认证样件",
+     "text_en": "Announced HBM4E development complete and in mass production, first 8-high 32GB, supplying production-grade qualification samples"
     }
    ]
   }
