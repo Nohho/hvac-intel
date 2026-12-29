@@ -792,6 +792,11 @@
      "date": "2026-12-28",
      "change": "长江现货1#铜101,500元/吨涨2,180元，升水4,400-4,800元/吨，上期所库存19,493吨创2021-12-24以来新低",
      "text_en": "Changjiang spot No.1 copper rose 2,180 yuan to 101,500 yuan/t, premium 4,400-4,800 yuan/t; SHFE stocks fell to 19,493 t, lowest since 2021-12-24"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "长江现货1#铜回落至99,700元/吨（午间、跌1,800元），但近月2701对2702升水扩至3,780元/吨、上期所仓单降至6,662吨、洋山铜溢价创纪录550美元/吨，近端挤仓未解",
+     "text_en": "Changjiang spot 1# copper fell to RMB 99,700/t (midday, -1,800), but the nearby 2701-2702 spread widened to RMB 3,780/t, SHFE warrants fell to 6,662t and the Yangshan premium hit a record USD 550/t; the nearby squeeze is unresolved"
     }
    ],
    "title": "铜价历史高位",
@@ -2211,6 +2216,11 @@
      "date": "2026-11-20",
      "change": "网传年内第七次涨价函（FR-4 覆铜板统一 +10%，PP 半固化片厚布 +10%/薄布 +20%），未经建滔官网证实，且与\"年内已八轮\"口径冲突、待核实。",
      "text_en": "A purported seventh price-hike letter of the year circulated online (FR-4 CCL +10% across thicknesses, PP prepreg +10% thick cloth / +20% thin cloth), unconfirmed by Kingboard's official site and conflicting with the \"eight rounds this year\" count; pending verification."
+    },
+    {
+     "date": "2026-12-28",
+     "change": "建滔积层板年内第九轮涨价：FR-4全系+10%、半固化片厚布+10%/薄布+20%，即日接单执行；7628电子布约16元/米、年内涨约286%",
+     "text_en": "Kingboard Laminates 9th hike of the year: FR-4 CCL +10% across the board, prepreg +10% thick cloth / +20% thin cloth, effective on new orders immediately; 7628 e-cloth at about RMB 16/m, up about 286% this year"
     }
    ]
   },
@@ -4320,6 +4330,11 @@
      "date": "2026-11-10",
      "change": "联想发布\"万全混合词元工厂\"品牌并与张家口市政府签约落地首个母本工厂，初期规划 1.5 万 P 异构算力集群、约 100MW 智算中心，词元年产量超 2000 万亿，配套智算中心 PUE 低于 1.1、采用全栈液冷",
      "text_en": "Lenovo launched the \"Wanquan hybrid token factory\" brand and signed with the Zhangjiakou municipal government for the first mother factory: an initial 15,000-P heterogeneous compute cluster and about 100MW AI compute center, annual token output above 2,000 trillion, with a PUE below 1.1 and full-stack liquid cooling"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "酒泉万全混合词元工厂发布并签约揭牌：万卡级异构算力集群、全栈液冷、PUE≤1.10（规划口径），为张家口母本工厂后全国布局第一站",
+     "text_en": "Jiuquan Wanquan hybrid token factory launched and unveiled: a 10,000-card heterogeneous compute cluster, full-stack liquid cooling, PUE at or below 1.10 (planning figures); first national-layout site after the Zhangjiakou mother factory"
     }
    ],
    "subcategories": [],
@@ -6060,6 +6075,11 @@
      "date": "2026-12-01",
      "change": "同飞股份液冷温控项目12-01在河北三河经济开发区奠基，继11-16苏州南方总部项目奠基后\"北方总部 + 南方总部\"双总部加速落地。",
      "text_en": "Tongfei broke ground on its liquid-cooling temperature-control project in the Sanhe Economic Development Zone, Hebei, on Dec 1, accelerating its dual-headquarters layout after the Suzhou southern headquarters project broke ground on Nov 16."
+    },
+    {
+     "date": "2026-12-29",
+     "change": "同飞与三河经济开发区管委会正式签订智算液冷温控项目协议，总投资约6.5亿元、拟用地约155亩，开工后24个月内竣工投产",
+     "text_en": "Tongfei formally signed the intelligent-computing liquid-cooling temperature-control project agreement with the Sanhe Economic Development Zone committee: about RMB 650M investment, about 155 mu of land, completion and production within 24 months after construction starts"
     }
    ]
   },
@@ -6138,6 +6158,11 @@
      "date": "2026-11-30",
      "change": "丹佛斯11月版Tech Insider宣布MT22~MT160（电机代码6/7）停产，由MTZ替代，最后下单日2026-12-30。",
      "text_en": "Danfoss November Tech Insider announced the MT22-MT160 range (motor codes 6/7) is discontinued, replaced by MTZ, with last orders due Dec 30, 2026."
+    },
+    {
+     "date": "2026-12-30",
+     "change": "最后下单日2026-12-30到期，此后不再接受MT22-MT160新生产订单，MTZ替代推进（油品改175PZ POE油）",
+     "text_en": "Last order date Dec 30, 2026 reached; no new production orders for MT22-MT160 accepted afterwards, MTZ replacement proceeds (oil changes to 175PZ POE)"
     }
    ]
   },
@@ -6768,6 +6793,11 @@
      "date": "2026-12-28",
      "change": "特朗普12-27改口不签署也不否决S.6088，2027-01-01自动成法",
      "text_en": "Trump said on Dec 27 he would neither sign nor veto S.6088; it becomes law automatically on 2027-01-01"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "距2027-01-01自动成法只剩2天，走向无变化：Blackwell级禁许可、H200级许可提前15天通知国会",
+     "text_en": "Two days left until it becomes law automatically on Jan 1, 2027; no change in direction: Blackwell-class licenses barred, H200 licenses need 15 days notice to Congress"
     }
    ]
   },
@@ -6783,6 +6813,27 @@
      "text_en": "Announced HBM4E development complete and in mass production, first 8-high 32GB, supplying production-grade qualification samples"
     }
    ]
+  },
+  {
+   "id": "evt-hfcs-quota-2027-allocation",
+   "seeded": false,
+   "status": "已通知",
+   "title": "生态环境部公示2027年度HFCs生产/进口配额核发",
+   "title_en": "MEE publishes 2027 HFC production/import quota allocations for comment",
+   "subcategories": [
+    "Refrigerant"
+   ],
+   "tags": [
+    "影响BOM",
+    "政策"
+   ],
+   "timeline": [
+    {
+     "date": "2026-12-28",
+     "change": "生态环境部12-28公示2027年度HFCs生产与进口配额核发情况，公示期至2027-01-04",
+     "text_en": "The Ministry of Ecology and Environment published the 2027 HFC production and import quota allocations on Dec 28, with the comment period running to Jan 4, 2027"
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6794,5 +6845,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-28"
+ "updated": "2026-12-30"
 }
