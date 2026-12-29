@@ -3752,6 +3752,11 @@
       "date": "2026-12-28",
       "value": 6.7017,
       "src": "chinamoney"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 6.7002,
+      "src": "chinamoney"
     }
   ],
   "silver_usd_oz": [
@@ -5034,6 +5039,21 @@
       "date": "2026-12-23",
       "value": 40.71,
       "src": "conv"
+    },
+    {
+      "date": "2026-12-24",
+      "value": 41.75,
+      "src": "conv"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 40.86,
+      "src": "conv"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 41.73,
+      "src": "conv"
     }
   ],
   "copper_shfe_cny_t": [
@@ -6245,6 +6265,11 @@
     {
       "date": "2026-12-28",
       "value": 93080,
+      "src": "sina"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 91720,
       "src": "sina"
     }
   ],
@@ -8725,6 +8750,11 @@
       "date": "2026-12-28",
       "value": 2969,
       "src": "sina"
+    },
+    {
+      "date": "2026-12-29",
+      "value": 2940,
+      "src": "sina"
     }
   ],
   "refrigerant_r32_cny_t": [
@@ -8834,14 +8864,14 @@
       "src": "brief"
     },
     {
-      "date": "2026-12-21",
-      "value": 65750,
-      "low": 65500,
-      "high": 66000,
+      "date": "2026-12-24",
+      "value": 64000,
+      "low": 63500,
+      "high": 64500,
       "src": "brief"
     },
     {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "value": 64000,
       "low": 63500,
       "high": 64500,
@@ -8934,22 +8964,22 @@
       "src": "brief"
     },
     {
-      "date": "2026-12-21",
-      "value": 60500,
-      "low": 60000,
-      "high": 61000,
-      "src": "brief"
-    },
-    {
       "date": "2026-12-24",
       "value": 56500,
       "low": 56500,
       "high": 56500,
       "src": "brief"
+    },
+    {
+      "date": "2026-12-28",
+      "value": 56500,
+      "low": 56000,
+      "high": 57000,
+      "src": "brief"
     }
   ],
   "refrigerant_spot_latest": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "region": "华东",
     "outlet": "ChemPriceHub",
     "items": [
@@ -8960,9 +8990,47 @@
       },
       {
         "name": "R410A",
-        "low": 56500,
-        "high": 56500
+        "low": 56000,
+        "high": 57000
       }
     ]
+  },
+  "percentiles": {
+    "usdcny": {
+      "pct": 0,
+      "n": 243,
+      "date": "2026-12-29",
+      "value": 6.7002
+    },
+    "aluminium_lme_usd_t": {
+      "pct": 0,
+      "n": 253,
+      "date": "2026-12-24",
+      "value": 2639
+    },
+    "silver_usd_oz": {
+      "pct": 2,
+      "n": 259,
+      "date": "2026-12-29",
+      "value": 41.73
+    },
+    "steel_rb_cny_t": {
+      "pct": 0,
+      "n": 243,
+      "date": "2026-12-29",
+      "value": 2940
+    },
+    "copper_shfe_cny_t": {
+      "pct": 3,
+      "n": 243,
+      "date": "2026-12-29",
+      "value": 91720
+    },
+    "copper_lme_1y_usd_t": {
+      "pct": 5,
+      "n": 253,
+      "date": "2026-12-24",
+      "value": 12000
+    }
   }
 }
