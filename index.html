@@ -898,7 +898,7 @@ zh:{
  copied:"已复制",copy_prompt:"复制本期链接：",
  rail_match:"{n} 处匹配 · 回车跳转",rail_nomatch:"无匹配",
  siphon_eased:"缓解",siphon_pressure:"承压",siphon_watch:"关注",
- st_hiked:"涨价（已生效）",st_hike:"涨价",st_price:"价格更新",st_ok:"排查无异常",st_risk:"经营风险",st_lead:"交期",st_tight:"供应紧张",st_active:"有实质动态",st_ma:"并购",st_capex:"产能投资",
+ st_hiked:"涨价（已生效）",st_hike:"涨价",st_eol:"停产/EOL",st_price:"价格更新",st_ok:"排查无异常",st_risk:"经营风险",st_lead:"交期",st_tight:"供应紧张",st_active:"有实质动态",st_ma:"并购",st_capex:"产能投资",
  sb_title:"供应链画像",sb_snapshot:"快照",sb_u1:"家供应商",sb_u2:"个元器件",
  sup_hit:"近 7 天情报命中供应链：<b>{x}</b> 条动态 · 涉及 <b>{m}</b> 个品类",sup_hit_none:"近 7 天无命中动态",cat_badge:"{d}天动态 {h} 条 · 风险 {s}",ss_single:"单一来源",ss_dual:"双来源",
  sb_note:"仅品类 / maker 口径聚合，不含供应商名称",
@@ -922,7 +922,7 @@ zh:{
  tl_guide:"涨价、停产、交期等关键事件全程跟踪：共 <b>{n}</b> 个事件，<b>{a}</b> 个进行中，按最近进展排序。",
  tl_expand:"展开全部 {n} 个节点",tl_loading:"正在加载事件时间线…",tl_pending:"事件数据待补",
  evst_rumor:"传闻",evst_notified:"已通知",evst_effective:"已生效",evst_landed:"已落地",evst_expired:"已失效",
- cd_future:"距生效 {n} 天",cd_today:"今日生效",cd_past:"已生效",
+ cd_future:"距生效 {n} 天",cd_future1:"距生效 {n} 天",cd_today:"今日生效",cd_past:"已生效",
  ev_new:"新事件",warn_changed:"今日变化",warn_ongoing:"持续跟踪（无变化）",ev_progress:"今日新进展 · 第{n}天",ev_tracking:"第{n}天 · 上次 {d}",
  sp_title:"关键指标走势",sp_sub:"日度数据 · 过去一年（{a} – {b}）· 美元价不含税、人民币价含税",
  cw_cnt:"专题 · 数据截至 {d} · 状态每周复核",cw_guide:"铜看「波动管理」，冷媒看「政策锁量」。本节收拢两类关键原料的价格走势、机构预测、情景研判与政策节点；日内动态仍见第五节供应商动态，风险提示见第六节预警与建议。",
@@ -937,11 +937,11 @@ zh:{
  back_top:"返回顶部",
  cw_u_cny:"元/吨",cw_u_usd:"美元/吨",
  sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨",sp_ag:"白银",sp_ag_u:"美元/盎司",sp_fx:"美元/人民币",sp_fx_u:"元",sp_steel:"沪钢（螺纹）",sp_steel_u:"元/吨",
- sit_title:"管理态势 · 近 7 天",
+ sit_title:"管理态势 · 近 7 天",pct_1y:"一年分位 {p}",
  sit_warn:"近 7 天预警",sit_warn_unit:" 条 · 高紧迫 {h}",
  sit_trend:"较前 7 天 {d} 条（{p}）· {w}",sit_up:"升温",sit_down:"降温",sit_flat:"持平",
  sit_eff:"已生效涨价",sit_eff_unit:" 起",sit_eff_sub:"覆盖 {m} 个子品类",
- sit_nodes:"近期生效节点",sit_in_days:"{n} 天后",sit_today:"今日",sit_nodes_none:"近期无到期节点",
+ sit_nodes:"近期生效节点",sit_in_days:"{n} 天后",sit_in_day1:"{n} 天后",sit_today:"今日",sit_nodes_none:"近期无到期节点",
  sit_closed:"事件收尾",sit_closed_unit:" 件",sit_closed_sub:"已落地 {a} · 已失效 {b}",
  sit_thin:"单薄来源 × 近期风险",sit_thin_unit:" 个品类",sit_thin_none:"近期无交叉",
  warn_scope:"涉及子品类（{n}）：{list}",
@@ -1002,7 +1002,7 @@ en:{
  copied:"Copied",copy_prompt:"Copy this issue's link: ",
  rail_match:"{n} matches · Enter to jump",rail_nomatch:"No matches",
  siphon_eased:"Eased",siphon_pressure:"Under pressure",siphon_watch:"Watch",
- st_hiked:"Price hike (effective)",st_hike:"Price hike",st_price:"Price update",st_ok:"No anomalies",st_risk:"Business risk",st_lead:"Lead time",st_tight:"Tight supply",st_active:"Material update",st_ma:"M&A",st_capex:"Capacity investment",
+ st_hiked:"Price hike (effective)",st_hike:"Price hike",st_eol:"Discontinuation / EOL",st_price:"Price update",st_ok:"No anomalies",st_risk:"Business risk",st_lead:"Lead time",st_tight:"Tight supply",st_active:"Material update",st_ma:"M&A",st_capex:"Capacity investment",
  sb_title:"Supply-chain profile",sb_snapshot:"snapshot",sb_u1:"suppliers",sb_u2:"components",
  sup_hit:"Intel hits on your supply chain (last 7d): <b>{x}</b> items · <b>{m}</b> categories",sup_hit_none:"No hits in the last 7 days",cat_badge:"{h} hits in {d}d · risk {s}",ss_single:"Single source",ss_dual:"Dual source",
  sb_note:"Aggregated by category / maker only; no supplier names",
@@ -1026,7 +1026,7 @@ en:{
  tl_guide:"Full-lifecycle tracking of key events — price hikes, EOLs, lead times: <b>{n}</b> events, <b>{a}</b> active, sorted by latest development.",
  tl_expand:"Show all {n} updates",tl_loading:"Loading event timeline…",tl_pending:"Event data pending",
  evst_rumor:"Rumor",evst_notified:"Announced",evst_effective:"In effect",evst_landed:"Implemented",evst_expired:"Expired",
- cd_future:"Takes effect in {n} days",cd_today:"Takes effect today",cd_past:"In effect",
+ cd_future:"Takes effect in {n} days",cd_future1:"Takes effect in {n} day",cd_today:"Takes effect today",cd_past:"In effect",
  ev_new:"New event",warn_changed:"Changed today",warn_ongoing:"Ongoing (unchanged)",ev_progress:"Updated today · day {n}",ev_tracking:"Day {n} · last {d}",
  sp_title:"Key indicator trends",sp_sub:"Daily data · past year ({a} – {b}) · USD ex-tax, CNY incl. tax",
  cw_cnt:"Topic · data as of {d} · status reviewed weekly",cw_guide:"Copper is about managing volatility; refrigerants are about policy-locked supply. This section gathers prices, institutional forecasts, scenarios and policy dates for the two key inputs; intraday moves remain in Section 5 and risk alerts in Section 6.",
@@ -1041,11 +1041,11 @@ en:{
  back_top:"Back to top",
  cw_u_cny:"CNY/t",cw_u_usd:"USD/t",
  sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t",sp_ag:"Silver",sp_ag_u:"USD/ozt",sp_fx:"USD/CNY",sp_fx_u:"CNY",sp_steel:"SHFE Rebar",sp_steel_u:"CNY/t",
- sit_title:"Management Snapshot · Last 7 Days",
+ sit_title:"Management Snapshot · Last 7 Days",pct_1y:"1Y pctile {p}",
  sit_warn:"Warnings — last 7 days",sit_warn_unit:" warnings · {h} high-urgency",
  sit_trend:"vs prior 7 days: {d} ({p}) · {w}",sit_up:"Heating up",sit_down:"Cooling down",sit_flat:"Steady",
  sit_eff:"Price hikes in effect",sit_eff_unit:" hikes",sit_eff_sub:"Covering {m} subcategories",
- sit_nodes:"Upcoming effective dates",sit_in_days:"in {n} days",sit_today:"today",sit_nodes_none:"No upcoming deadlines",
+ sit_nodes:"Upcoming effective dates",sit_in_days:"in {n} days",sit_in_day1:"in {n} day",sit_today:"today",sit_nodes_none:"No upcoming deadlines",
  sit_closed:"Events closed",sit_closed_unit:" closed",sit_closed_sub:"Implemented {a} · Expired {b}",
  sit_thin:"Thin sourcing × live risk",sit_thin_unit:" categories",sit_thin_none:"No overlap recently",
  warn_scope:"Subcategories ({n}): {list}",
@@ -1084,7 +1084,7 @@ const heatColor=h=>h>=90?"var(--red)":h>=80?"var(--orange)":h>=70?"var(--amber)"
 const mmdd=d=>String(d||"").slice(5);
 let WMAP={},EMAP={},CUR=null,FILTER="all";
 
-const TAG_EN={"涨价":"Price Hike","数据中心":"Data Center","存储":"Memory","原材料":"Raw Materials","功率器件":"Power Devices","技术路线":"Technology","被动元件":"Passive Components","产能投资":"Capacity Investment","并购":"M&A","液冷":"Liquid Cooling","MLCC":"MLCC","PCB":"PCB","跨行业传导":"Cross-Industry","覆铜板":"CCL","CCL":"CCL","战略合作":"Partnership","产能":"Capacity","铜":"Copper","交期":"Lead Time","预警":"Alert","环保合规":"Env. Compliance","制冷剂":"Refrigerant","新能源车":"EV","变压器":"Transformers","Tier B 轮查":"Tier B Scan","电网":"Power Grid","消费电子":"Consumer Electronics","智能家居":"Smart Home","整机传导":"System-Level Impact","供应商风险":"Supplier Risk","Vertiv":"Vertiv","CDU":"CDU","模拟IC":"Analog IC","连接器":"Connectors","供应链出海":"Overseas Expansion","成本传导":"Cost Pass-Through","产能紧张":"Tight Capacity","订单":"Orders","合规":"Compliance","VSD/逆变器":"VSD / Inverter","光伏":"Solar PV","停产":"Discontinuation","EOL":"EOL","需求":"Demand","缺货":"Shortage","MCU":"MCU","整机":"Systems","压缩机":"Compressors","电机":"Motors","北美":"North America","芯片":"Chips","关税":"Tariffs","空调":"Air Conditioners","关税政策":"Tariff Policy","稀土":"Rare Earths","财报":"Earnings","芯片与半导体":"Chips & Semiconductors","出口管制":"Export Controls","加息":"Rate Hike","宏观":"Macro","液冷与热管理":"Liquid Cooling & Thermal Management","PCBA/电子代工":"PCBA / Electronic Manufacturing Services","电机风机与传感控制":"Motors, Fans & Sensing Controls","价格":"Price","公司动态":"Company News","排查无异常":"No Anomalies"};
+const TAG_EN={"涨价":"Price Hike","数据中心":"Data Center","存储":"Memory","原材料":"Raw Materials","功率器件":"Power Devices","技术路线":"Technology","被动元件":"Passive Components","产能投资":"Capacity Investment","并购":"M&A","液冷":"Liquid Cooling","MLCC":"MLCC","PCB":"PCB","跨行业传导":"Cross-Industry","覆铜板":"CCL","CCL":"CCL","战略合作":"Partnership","产能":"Capacity","铜":"Copper","交期":"Lead Time","预警":"Alert","环保合规":"Env. Compliance","制冷剂":"Refrigerant","新能源车":"EV","变压器":"Transformers","Tier B 轮查":"Tier B Scan","电网":"Power Grid","消费电子":"Consumer Electronics","智能家居":"Smart Home","整机传导":"System-Level Impact","供应商风险":"Supplier Risk","Vertiv":"Vertiv","CDU":"CDU","模拟IC":"Analog IC","连接器":"Connectors","供应链出海":"Overseas Expansion","成本传导":"Cost Pass-Through","产能紧张":"Tight Capacity","订单":"Orders","合规":"Compliance","VSD/逆变器":"VSD / Inverter","光伏":"Solar PV","停产":"Discontinuation","EOL":"EOL","需求":"Demand","缺货":"Shortage","MCU":"MCU","整机":"Systems","压缩机":"Compressors","电机":"Motors","北美":"North America","芯片":"Chips","关税":"Tariffs","空调":"Air Conditioners","关税政策":"Tariff Policy","稀土":"Rare Earths","财报":"Earnings","芯片与半导体":"Chips & Semiconductors","出口管制":"Export Controls","加息":"Rate Hike","宏观":"Macro","液冷与热管理":"Liquid Cooling & Thermal Management","PCBA/电子代工":"PCBA / Electronic Manufacturing Services","电机风机与传感控制":"Motors, Fans & Sensing Controls","价格":"Price","公司动态":"Company News","排查无异常":"No Anomalies","供应紧张":"Tight Supply","价格分化":"Price Divergence"};
 function tagName(s){return LANG==="en"?(TAG_EN[s]||TAXNAME_EN[s]||s):s;}
 function tags(tt){return (tt||[]).map(x=>x==="突发"?`<span class="tag-burst">${ICO.bolt}${esc(t("tag_burst"))}</span>`:x==="影响BOM"?`<span class="tag-bom">${esc(t("tag_bom"))}</span>`:`<span class="tag">${esc(tagName(x))}</span>`).join("");}
 
@@ -1098,7 +1098,7 @@ function evCard(e,compact){
       ?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.outlet)}</a>`
       :`${esc(s.outlet)}`;
     const dt=s.date?`<span class="sdate"> · ${esc(mmdd(s.date))}</span>`:"";
-    return badge+body+dt;}).join("；");
+    return badge+body+dt;}).join(LANG==="en"?"; ":"；");
   const wc=(e.related_warnings||[]).filter(w=>WMAP[w])
     .map(w=>`<button class="chip" onclick="goId('${w}')">${ICO.warn}${esc(WMAP[w].title.slice(0,13))}…</button>`).join("");
   return `<article class="card" id="${e.id}">
@@ -1194,7 +1194,7 @@ function cdBadge(dl){
   const cm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(CURDATE);
   if(!cm)return "";
   const days=Math.round((t1-Date.UTC(+cm[1],+cm[2]-1,+cm[3]))/86400000);
-  if(days>0){var ft=fmt(t("cd_future"),{n:days});if(days===1)ft=ft.replace("days","day");return `<span class="cd cd-f">${ft}</span>`;}
+  if(days>0){var ft=fmt(t(days===1?"cd_future1":"cd_future"),{n:days});return `<span class="cd cd-f">${ft}</span>`;}
   if(days===0)return `<span class="cd cd-t">${t("cd_today")}</span>`;
   return `<span class="cd cd-p">${t("cd_past")}</span>`;
 }
@@ -1227,8 +1227,12 @@ function renderIssuestrip(){
   const no=days.indexOf(CURDATE)+1;
   const evs=CUR.hotspot_events||[], warns=CUR.warnings||[];
   let fh=0; evs.forEach(e=>(e.sources||[]).forEach(s=>{if(s.first_party)fh++;}));
-  const chars=JSON.stringify(CUR).length;
-  const mins=Math.max(1,Math.round(chars/900));
+  const raw=JSON.stringify(CUR);
+  /* 阅读时长：中文按 JSON 字符数/900（原口径不变）；英文按词数/200wpm 计，
+     避免英文版因译文字符膨胀虚高（2026-12-29 实测同篇 EN 7470 词 -> 37 分钟 vs ZH 33 分钟） */
+  const mins=LANG==="en"
+    ?Math.max(1,Math.round(((raw.match(/[A-Za-z0-9]+/g)||[]).length)/200))
+    :Math.max(1,Math.round(raw.length/900));
   const el=$("#issuestrip");
   el.style.display="grid";
   const supp=(CUR.supplier_updates||[]).length;
@@ -1363,7 +1367,7 @@ function initSpy(){
   }
   spyUpdate();
 }
-function supType(s){if(LANG!=="en")return s;if(s.includes("已生效"))return t("st_hiked");if(s.includes("涨价"))return t("st_hike");if(s.includes("价格"))return t("st_price");if(s.includes("交期"))return t("st_lead");if(s.includes("缺货")||s.includes("产能紧张"))return t("st_tight");if(s.includes("无异常"))return t("st_ok");if(s.includes("风险")||s.includes("贸易壁垒"))return t("st_risk");if(s.includes("实质动态")||s.includes("轮查结论"))return t("st_active");if(s.includes("并购"))return t("st_ma");if(s.includes("投产")||s.includes("产能投资"))return t("st_capex");return s;}
+function supType(s){if(LANG!=="en")return s;if(s.includes("已生效"))return t("st_hiked");if(s.includes("停产")||s.includes("EOL"))return t("st_eol");if(s.includes("供应紧张"))return t("st_tight");if(s.includes("涨价"))return t("st_hike");if(s.includes("价格"))return t("st_price");if(s.includes("交期"))return t("st_lead");if(s.includes("缺货")||s.includes("产能紧张"))return t("st_tight");if(s.includes("无异常"))return t("st_ok");if(s.includes("风险")||s.includes("贸易壁垒"))return t("st_risk");if(s.includes("实质动态")||s.includes("轮查结论"))return t("st_active");if(s.includes("并购"))return t("st_ma");if(s.includes("投产")||s.includes("产能投资"))return t("st_capex");return s;}
 /* ---- EN 渲染层译名字典（2026-10-22 四处漏译修复）：仅 EN 模式显示层查表，数据字段/键一律不动；查不到回退原名，ZH 模式零变化 ---- */
 const COMPANY_EN={"江森自控/约克":"Johnson Controls / York","江森自控":"Johnson Controls","开利":"Carrier","特灵":"Trane","大金":"Daikin","美的":"Midea","格力":"Gree","海尔":"Haier","日立/约克":"Hitachi / York","日立":"Hitachi","英维克":"Envicool","申菱环境":"Shenling","申菱":"Shenling","高澜股份":"Goaland","同飞股份":"Tongfei","浪潮信息":"Inspur","联想":"Lenovo","松下":"Panasonic","三星":"Samsung","三菱电机":"Mitsubishi Electric","LG":"LG","Vertiv":"Vertiv"};
 function coName(s){return LANG==="en"?(COMPANY_EN[s]||s):s;}
@@ -1540,7 +1544,7 @@ function renderMain(d){
   const s3ev=bySec("数据中心/AI 虹吸效应");
   const s3=secttl("三",t("sec")[2],(d.siphon_effects||[]).length+" "+t("u_materials"))
     +dataErrCard(issues.s3)
-    +guide(fmt(t("s3_guide"),{m:`<b>${(d.siphon_effects||[]).map(s=>esc(s.material)).join("、")}</b>`}))
+    +guide(fmt(t("s3_guide"),{m:`<b>${(d.siphon_effects||[]).map(s=>esc(s.material)).join(LANG==="en"?", ":"、")}</b>`}))
     +`<div class="siphrows">${sip}</div>`
     +(s3ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s3ev.map(e=>evCard(e,true)).join(""):"");
 
@@ -1549,7 +1553,7 @@ function renderMain(d){
   const s4ev=bySec("跨行业传导");
   const s4=secttl("四",t("sec")[3],(d.cross_industry||[]).length+" "+t("u_links"))
     +dataErrCard(issues.s4)
-    +guide(fmt(t("s4_guide"),{m:`<b>${(d.cross_industry||[]).map(c=>esc(c.industry)).join("、")}</b>`}))
+    +guide(fmt(t("s4_guide"),{m:`<b>${(d.cross_industry||[]).map(c=>esc(c.industry)).join(LANG==="en"?", ":"、")}</b>`}))
     +cro
     +(s4ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s4ev.map(e=>evCard(e,true)).join(""):"");
 
@@ -1567,7 +1571,7 @@ function renderMain(d){
   const dynCats=[...new Set((d.supplier_updates||[]).filter(s=>s.type!=="排查无异常").map(s=>s.category))];
   const s5=secttl("五",t("sec")[4],(d.supplier_updates||[]).length+" "+t("u_items"))
     +dataErrCard(issues.s5)
-    +guide(fmt(t("s5_guide"),{a:dynCats.length,b:dynCats.map(esc).join("、")||t("s5_none"),c:chk.length,d:hot5.length}))
+    +guide(fmt(t("s5_guide"),{a:dynCats.length,b:dynCats.map(esc).join(LANG==="en"?", ":"、")||t("s5_none"),c:chk.length,d:hot5.length}))
     +`<div class="card">${sup}</div>`
     +(s5ev.length?`<div class="secsub">${t("rel_ev")}</div>`+s5ev.map(e=>evCard(e,true)).join(""):"")
     +`<div class="card"><h3 style="margin-top:0;font-size:var(--fs-body)">${fmt(t("s5_check_t"),{n:chk.length})}</h3><div class="checkchips">${chkHtml}</div></div>`;
@@ -1817,8 +1821,9 @@ async function sitThinCell(){
   const sep=LANG==="en"?", ":"、";
   let list=cross.slice(0,5).join(sep);
   if(cross.length>5)list+=(LANG==="en"?", etc.":"等");
-  el.innerHTML=`<div class="sit-lab">${t("sit_thin")}</div><div class="sit-big">${cross.length}<small>${t("sit_thin_unit")}</small></div><div class="sit-sub">${cross.length?esc(list):t("sit_thin_none")}</div>`;
+  el.innerHTML=`<div class="sit-lab">${t("sit_thin")}</div><div class="sit-big">${cross.length} <small>${t("sit_thin_unit")}</small></div><div class="sit-sub">${cross.length?esc(list):t("sit_thin_none")}</div>`;
   el.style.display="";
+  nfAnimate(el,cross.length);
 }
 
 async function renderRiskRank(){
@@ -1874,7 +1879,9 @@ function paintTimeline(){
   }).join("");
   box.innerHTML=head(fmt(t("tl_cnt"),{n:items.length}))+guide(fmt(t("tl_guide"),{n:items.length,a:active}))+cards;
 }
+let EVLOAD=false;
 async function loadEvents(){
+  if(EVLOAD)return;EVLOAD=true;
   try{
     const r=await fetch("data/events.json");
     if(!r.ok)throw 0;
@@ -1885,10 +1892,51 @@ async function loadEvents(){
   sitEventCells();
   paintWarnScope();paintEvTrack();paintWarnGroups();
 }
+/* events.json 懒加载（2026-12-29）：522KB 全量事件库不再 boot 时同步拉。
+   取舍：跟踪徽章/预警影响面/态势收尾格都吃 EVDATA，但它们本就是异步补画
+   （槽位先空、数据到才填），故全量 fetch 整体后移，触发取三者最早：
+   时间线进入视口 1200px 内 / 首次滚动过 600px / 空闲 4s 兜底。
+   无 IntersectionObserver 的环境（含门禁 vm 沙箱）保持旧行为立即加载。
+   loadEvents 幂等，语言切换与 #date 永久链接不依赖它。 */
+function initLazyEvents(){
+  const box=document.getElementById("timeline");
+  if(!box||typeof IntersectionObserver!=="function"){loadEvents();return;}
+  let done=false;
+  const fire=()=>{if(done)return;done=true;try{io.disconnect();}catch(e){}window.removeEventListener("scroll",onScroll);loadEvents();};
+  const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting))fire();},{rootMargin:"1200px 0px"});
+  const onScroll=()=>{if(window.scrollY>600)fire();};
+  io.observe(box);
+  window.addEventListener("scroll",onScroll,{passive:true});
+  if(window.requestIdleCallback)requestIdleCallback(()=>fire(),{timeout:4000});
+  else setTimeout(fire,4000);
+}
 
 /* ---- 六期草稿：管理态势卡（近 7 天预警懒加载统计 + 事件库聚合）/ 预警影响面 ----
    数据来源：第 1 格懒加载 data/<date>.json（SIT_CACHE 跨切换复用）；第 2、4 格与影响面行复用 EVDATA（loadEvents 同一份，不重复 fetch） */
 let SIT_CACHE={},SIT_SEQ=0;
+/* NumberFlow 式数字滚动（2026-12-29 改版候选落地）：态势卡大数字在切期重渲且
+   数值真实变化时，从旧值滚动到新值（easeOutCubic, 近似 cubic-bezier(0.33,1,0.68,1)）。
+   首帧无旧值直接落值不做入场动画；reduced-motion 或无 rAF 时直接落值。
+   prev 存持久格子元素上（innerHTML 重渲不丢），只改 .sit-big 的首文本节点，
+   不触碰数值列定宽/不折行（那是走势带的事）。 */
+function nfAnimate(cell,val){
+  if(!cell)return;
+  const big=cell.querySelector?cell.querySelector(".sit-big"):null;
+  if(!big||!big.firstChild)return;
+  const node=big.firstChild,prev=cell._nfVal;
+  cell._nfVal=val;
+  if(prev===undefined||prev===null||prev===val||(RMQ&&RMQ.matches)||typeof requestAnimationFrame!=="function"){
+    node.textContent=String(val);return;
+  }
+  const t0=performance.now(),dur=550,from=prev,to=val;
+  const step=now=>{
+    if(cell._nfVal!==to)return; /* 期间又切期，弃帧 */
+    const k=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-k,3);
+    node.textContent=String(Math.round(from+(to-from)*e));
+    if(k<1)requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
 function sitDayDiff(a,b){
   const p=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s||""));return m?Date.UTC(+m[1],+m[2]-1,+m[3]):null;};
   const x=p(a),y=p(b);return (x==null||y==null)?null:Math.round((y-x)/86400000);
@@ -1901,13 +1949,15 @@ function sitEventCells(){
     if(hits.length){
       const subs=new Set();hits.forEach(e=>(e.subcategories||[]).forEach(s=>subs.add(s)));
       eff.style.display="";
-      eff.innerHTML=`<div class="sit-lab">${t("sit_eff")}</div><div class="sit-big">${hits.length}<small>${t("sit_eff_unit")}</small></div><div class="sit-sub">${fmt(t("sit_eff_sub"),{m:subs.size})}</div>`;
+      eff.innerHTML=`<div class="sit-lab">${t("sit_eff")}</div><div class="sit-big">${hits.length} <small>${t("sit_eff_unit")}</small></div><div class="sit-sub">${fmt(t("sit_eff_sub"),{m:subs.size})}</div>`;
+      nfAnimate(eff,hits.length);
     }else eff.style.display="none";
   }
   if(cls){
     const a=EVDATA.filter(e=>e.status==="已落地").length,b=EVDATA.filter(e=>e.status==="已失效").length;
     cls.style.display="";
-    cls.innerHTML=`<div class="sit-lab">${t("sit_closed")}</div><div class="sit-big">${a+b}<small>${t("sit_closed_unit")}</small></div><div class="sit-sub">${fmt(t("sit_closed_sub"),{a:a,b:b})}</div>`;
+    cls.innerHTML=`<div class="sit-lab">${t("sit_closed")}</div><div class="sit-big">${a+b} <small>${t("sit_closed_unit")}</small></div><div class="sit-sub">${fmt(t("sit_closed_sub"),{a:a,b:b})}</div>`;
+    nfAnimate(cls,a+b);
   }
   sitThinCell();
 }
@@ -2002,9 +2052,9 @@ async function paintSituation(date,dayData){
   const nbox=document.getElementById("sit-nodes");
   if(nbox)nbox.innerHTML=`<div class="sit-lab">${t("sit_nodes")}</div><div style="margin-top:3px">`
     +(nodes.length?nodes.map(w=>{const x=sitDayDiff(date,w.deadline);
-      const xs=x===0?t("sit_today"):fmt(t("sit_in_days"),{n:x});
-      const tt=String(w.title||"");const cut=tt.length>20?tt.slice(0,20)+"…":tt;
-      return `<div class="sit-node">${esc(w.deadline)} ${esc(cut)}（${xs}）</div>`;}).join("")
+      const xs=x===0?t("sit_today"):fmt(t(x===1?"sit_in_day1":"sit_in_days"),{n:x});
+      /* 2026-12-29: 不再 20 字截断（曾把「最后下单」日期切进省略号），全文渲染靠 .sit-node 自然折行，日期在行首恒可见 */
+      return `<div class="sit-node">${esc(w.deadline)} ${esc(String(w.title||""))}${LANG==="en"?"(":"（"}${xs}${LANG==="en"?")":"）"}</div>`;}).join("")
     :`<div class="sit-node">${t("sit_nodes_none")}</div>`)+`</div>`;
   sitEventCells();
   paintWarnScope();paintEvTrack();paintWarnGroups();
@@ -2037,7 +2087,7 @@ async function paintSituation(date,dayData){
     }
   }
   const cell=document.getElementById("sit-warn");
-  if(cell)cell.innerHTML=`<div class="sit-lab">${t("sit_warn")}</div><div class="sit-big">${R.tot}<small>${fmt(t("sit_warn_unit"),{h:R.hi})}</small></div>${trend}`;
+  if(cell){cell.innerHTML=`<div class="sit-lab">${t("sit_warn")}</div><div class="sit-big">${R.tot} <small>${fmt(t("sit_warn_unit"),{h:R.hi})}</small></div>${trend}`;nfAnimate(cell,R.tot);}
 }
 
 /* ---- unified line chart component (refactor phase 3) ----
@@ -2158,6 +2208,14 @@ function chartAxisSVG(o){
 }
 /* ---- 关键指标走势（data/series.json；缺失或点数不足时静默隐藏） ---- */
 let SERIES=null,BAI=null,CHP=null,PS=null;
+/* 历史分位（2026-12-29 新增）：分位由 gen-series.py 在数据侧算好写入
+   series.json 的 percentiles{key:{pct,n,date,value}}，壳只读现成字段；
+   字段缺失（样本 <60 未生成）即不显示、不报错。 */
+function pctTxt(k){
+  const P=SERIES&&SERIES.percentiles?SERIES.percentiles[k]:null;
+  return (P&&isFinite(+P.pct))?fmt(t("pct_1y"),{p:Math.round(+P.pct)}):"";
+}
+function pctSuffix(k){const x=pctTxt(k);return x?" · "+x:"";}
 function sparkSVG(pts){return lineChartSVG({mode:"spark",pts:pts,height:40});}
 function paintSpark(){
   const box=document.getElementById("sparkband");if(!box)return;
@@ -2178,7 +2236,7 @@ function paintSpark(){
     const pct=(last.value-first.value)/first.value*100;
     const pcol=pct>0?"var(--red)":pct<0?"var(--green)":"var(--label2)";
     d._pts=pts;
-    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap" data-k="${d.k}">${sparkSVG(pts)}<span class="sparkguide"></span><span class="sparkdot"></span><span class="cw-tip sparktip"></span></span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")}</b><span class="sparkunit">${esc(d.unit)}</span><span class="sparkmeta">${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span></span></div>`);
+    rows.push(`<div class="sparkrow"><span class="sparkname">${esc(d.name)}</span><span class="sparkwrap" data-k="${d.k}">${sparkSVG(pts)}<span class="sparkguide"></span><span class="sparkdot"></span><span class="cw-tip sparktip"></span></span><span class="sparklv"><b>${d.dec?Number(last.value).toFixed(d.dec):Number(last.value).toLocaleString("en-US")}</b><span class="sparkunit">${esc(d.unit)}</span><span class="sparkmeta">${esc(mmdd(last.date))} · <span style="color:${pcol};font-weight:700">${pct>=0?"+":""}${pct.toFixed(2)}%</span></span>${pctTxt(d.k)?`<span class="sparkmeta">${pctTxt(d.k)}</span>`:""}</span></div>`);
   });
   if(!rows.length){box.style.display="none";box.replaceChildren();return;}
   box.innerHTML=`<h3 style="margin-top:0;font-size:var(--fs-body)">${ICO.chart}${t("sp_title")}<span class="rrsub" style="font-weight:400;color:var(--mut);font-size:var(--fs-caption);margin-left:6px">${fmt(t("sp_sub"),{a:rngA,b:rngB})}</span></h3>`+rows.join("");
@@ -2242,13 +2300,13 @@ function cwSpark3(vals){return lineChartSVG({mode:"mini",vals:vals});}
 function cwLinks(m){
   return (m.links||[]).map(l=>` · <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`).join("");
 }
-function cwStatLine(pts,ranged){
+function cwStatLine(pts,ranged,pk){
   const last=pts[pts.length-1];
   const vs=pts.map(p=>+p.value),mx=Math.max.apply(null,vs),mn=Math.min.apply(null,vs);
   const p5=pts[pts.length-6]||pts[0];
   const pct=(last.value-p5.value)/p5.value*100;
   const col=pct>0?"var(--red)":pct<0?"var(--green)":"var(--label2)";
-  return `<b>${Number(last.value).toLocaleString("en-US")}</b> · ${mmdd(last.date)} · ${fmt(t(ranged?"cw_range_r":"cw_range"),{hi:Number(mx).toLocaleString("en-US"),lo:Number(mn).toLocaleString("en-US")})} · ${t("cw_5d")} <span style="color:${col};font-weight:700">${pct>=0?"+":""}${pct.toFixed(1)}%</span>`;
+  return `<b>${Number(last.value).toLocaleString("en-US")}</b> · ${mmdd(last.date)} · ${fmt(t(ranged?"cw_range_r":"cw_range"),{hi:Number(mx).toLocaleString("en-US"),lo:Number(mn).toLocaleString("en-US")})} · ${t("cw_5d")} <span style="color:${col};font-weight:700">${pct>=0?"+":""}${pct.toFixed(1)}%</span>${pk?pctSuffix(pk):""}`;
 }
 function psRows(){
   if(!PS||!PS.sources||!PS.sources.length)return "";
@@ -2288,9 +2346,9 @@ function paintCw(){
     +`</div><div class="src">${t("cw_status_src")}</div></div>`;
   h+=`<div class="card cw-card"><h3 id="cwcut">${ICO.chart}${fmt(t("cw_cu_t"),{r:t("cw_r_"+CW_RANGE.toLowerCase())})}</h3>`
     +`<div class="cw-rbtns" role="group"><button class="cw-rbtn${CW_RANGE==="1M"?" on":""}" type="button" data-r="1M">${t("cw_r_1m")}</button><button class="cw-rbtn${CW_RANGE==="3M"?" on":""}" type="button" data-r="3M">${t("cw_r_3m")}</button><button class="cw-rbtn${CW_RANGE==="1Y"?" on":""}" type="button" data-r="1Y">${t("cw_r_1y")}</button></div>`
-    +(hasCharts?`<div class="cw-chartlab"><span class="cl">${t("cw_shfe")}</span><span class="cv" id="cwsl1">${cwStatLine(shfe,CW_RANGE!=="1Y")}</span></div>`
+    +(hasCharts?`<div class="cw-chartlab"><span class="cl">${t("cw_shfe")}</span><span class="cv" id="cwsl1">${cwStatLine(shfe,CW_RANGE!=="1Y","copper_shfe_cny_t")}</span></div>`
     +`<div id="cwc1" tabindex="0" role="img" aria-label="${esc(t("cw_shfe"))}"></div>`
-    +`<div class="cw-chartlab"><span class="cl">${t("cw_lme")}</span><span class="cv" id="cwsl2">${cwStatLine(lme1y,CW_RANGE!=="1Y")}</span></div>`
+    +`<div class="cw-chartlab"><span class="cl">${t("cw_lme")}</span><span class="cv" id="cwsl2">${cwStatLine(lme1y,CW_RANGE!=="1Y","copper_lme_1y_usd_t")}</span></div>`
     +`<div id="cwc2" tabindex="0" role="img" aria-label="${esc(t("cw_lme"))}"></div>`
     :"")
     +(d.copper.spot_rows||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
@@ -2305,8 +2363,8 @@ function paintCw(){
     +d.refrigerant.grades.map(g=>`<tr><td><b>${esc(g.name)}</b></td><td class="n">${Number(g.q[0]).toLocaleString("en-US")}</td><td class="n">${Number(g.q[1]).toLocaleString("en-US")}</td><td class="n"><b>${g.approx?t("cw_approx"):""}${Number(g.q[2]).toLocaleString("en-US")}</b></td><td>${cwSpark3(g.q)}</td><td class="n" style="color:var(--red);font-weight:700">${esc(g.chg)}</td></tr>`).join("")
     +`</tbody></table></div>`
     +(hasRf?`<div class="cw-chartlab"><span class="cl">${t("cw_rf_spot")}</span><span class="cv">${esc((rfL.date||"").slice(5))}${rfL.outlet?" · "+esc(rfL.outlet):""}</span></div>`
-    +`<div class="cw-chartlab"><span class="cl">R32</span><span class="cv">${rfRange("R32")}</span></div>`+(bai32.length>=2?chartLegend([{label:t("cw_leg_hd")},{cls:"d",label:t("cw_leg_bai")}]):"")+`<div id="cwc3" tabindex="0" role="img" aria-label="R32 ${esc(t("cw_rf_spot"))}"></div>`
-    +`<div class="cw-chartlab"><span class="cl">R410A</span><span class="cv">${rfRange("R410A")}</span></div>`+(bai410a.length>=2?chartLegend([{cls:"a",label:t("cw_leg_hd")},{cls:"d a",label:t("cw_leg_bai")}]):"")+`<div id="cwc4" tabindex="0" role="img" aria-label="R410A ${esc(t("cw_rf_spot"))}"></div>`:"")
+    +`<div class="cw-chartlab"><span class="cl">R32</span><span class="cv">${rfRange("R32")}${pctSuffix("refrigerant_r32_cny_t")}</span></div>`+(bai32.length>=2?chartLegend([{label:t("cw_leg_hd")},{cls:"d",label:t("cw_leg_bai")}]):"")+`<div id="cwc3" tabindex="0" role="img" aria-label="R32 ${esc(t("cw_rf_spot"))}"></div>`
+    +`<div class="cw-chartlab"><span class="cl">R410A</span><span class="cv">${rfRange("R410A")}${pctSuffix("refrigerant_r410a_cny_t")}</span></div>`+(bai410a.length>=2?chartLegend([{cls:"a",label:t("cw_leg_hd")},{cls:"d a",label:t("cw_leg_bai")}]):"")+`<div id="cwc4" tabindex="0" role="img" aria-label="R410A ${esc(t("cw_rf_spot"))}"></div>`:"")
     +(baiRows.length?`<div class="src">${fmt(t("cw_bai_src"),{d:(BAI.updated||"")})}</div>`:"")
     +(chpRows.length?`<div class="cw-chartlab"><span class="cl">${t("cw_chp_t")}</span><span class="cv">${esc((chpW.week||"").slice(5))}</span></div><div class="cw-twrap"><table class="cw-table chp"><colgroup><col style="width:22%"><col style="width:20%"><col style="width:20%"><col style="width:18%"><col style="width:20%"></colgroup><thead><tr><th>${t("cw_chp_h_prod")}</th><th class="n">${t("cw_chp_h_price")}</th><th class="n">${t("cw_chp_h_prev")}</th><th class="n">${t("cw_chp_h_chg")}</th><th>${t("cw_chp_h_date")}</th></tr></thead><tbody>`
     +chpRows.map(k=>{const v=+chpW.prices[k],p=chpP&&chpP.prices&&isFinite(+chpP.prices[k])?+chpP.prices[k]:null,c=chpW.chg?chpW.chg[k]:null;return `<tr><td><b>${esc(LANG==="en"?((CHP.names_en||{})[k]||k):k)}</b></td><td class="n"><b>${v.toLocaleString("en-US")}</b></td><td class="n">${p==null?"—":p.toLocaleString("en-US")}</td><td class="n">${c==null?"—":(c===0?"0":(c>0?"+":"")+Number(c).toLocaleString("en-US"))}</td><td>${esc((chpW.week||"").slice(5))}</td></tr>`;}).join("")
@@ -2420,8 +2478,8 @@ function cwOnPoint(e){
 function paintCwCharts(){
   const c=cwCutSeries();
   const ct=document.getElementById("cwcut");if(ct)ct.innerHTML=ICO.chart+fmt(t("cw_cu_t"),{r:t("cw_r_"+CW_RANGE.toLowerCase())});
-  const s1=document.getElementById("cwsl1");if(s1)s1.innerHTML=c.shfe.length>=5?cwStatLine(c.shfe,CW_RANGE!=="1Y"):"";
-  const s2=document.getElementById("cwsl2");if(s2)s2.innerHTML=c.lme1y.length>=5?cwStatLine(c.lme1y,CW_RANGE!=="1Y"):"";
+  const s1=document.getElementById("cwsl1");if(s1)s1.innerHTML=c.shfe.length>=5?cwStatLine(c.shfe,CW_RANGE!=="1Y","copper_shfe_cny_t"):"";
+  const s2=document.getElementById("cwsl2");if(s2)s2.innerHTML=c.lme1y.length>=5?cwStatLine(c.lme1y,CW_RANGE!=="1Y","copper_lme_1y_usd_t"):"";
   const c1=document.getElementById("cwc1");if(c1){c1.innerHTML=c.shfe.length>=5?cwChart(c.shfe,"var(--blue)",c1.clientWidth,1,"c1",t("cw_u_cny")):"";cwTipEl(c1);}
   const c2=document.getElementById("cwc2");if(c2){c2.innerHTML=c.lme1y.length>=5?cwChart(c.lme1y,"var(--heading)",c2.clientWidth,1,"c2",t("cw_u_usd")):"";cwTipEl(c2);}
   const c3=document.getElementById("cwc3");if(c3){c3.innerHTML=c.r32.length>=2?cwChart(c.r32,"var(--blue)",c3.clientWidth,0.6,"c3",t("cw_u_cny"),c.bai32.length>=2?c.bai32:null):"";cwTipEl(c3);}
@@ -2607,7 +2665,7 @@ async function boot(){
     await loadDay(start);
     syncBt();
     renderRiskRank();
-    loadEvents();
+    initLazyEvents();
     loadSeries();
     loadCw();
     cwInitUI();
