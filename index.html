@@ -778,6 +778,59 @@ footer.site{color:var(--label2)}
 .searchrow .rs-meta{max-width:780px;margin:0 auto}
 @media(min-width:1024px){#searchbtn,.searchrow{display:none}}
 @media print{#searchbtn,.searchrow{display:none}}
+
+/* 品类档案视图（2026-12-29）：#catview 覆盖视图，语义色只经变量 */
+#catview{max-width:1060px;margin:0 auto;padding:0 14px 30px}
+.catwrap{padding-top:10px}
+.cathead{margin:6px 0 10px}
+.catback{background:var(--card);color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:var(--fs-caption);cursor:pointer;min-height:40px}
+.cattitle{font-size:var(--fs-title);color:var(--heading);margin:12px 0 2px;line-height:1.25}
+.catsub{color:var(--label);font-size:var(--fs-caption)}
+.catmeta{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}
+.catchip{display:inline-block;background:var(--fill);color:var(--label);border-radius:999px;padding:3px 10px;font-size:var(--fs-caption);font-variant-numeric:tabular-nums}
+.catchip.risk{background:var(--blue-soft);color:var(--blue)}
+.catchip.warn{background:var(--amber-soft);color:var(--amber)}
+.catsearch{margin:10px 0}
+.catsearch input{width:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:var(--fs-body);color:var(--ink);min-height:44px}
+.catrow{display:flex;width:100%;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;margin:0 0 8px;cursor:pointer;text-align:left;min-height:48px}
+.catrow-main{flex:1;min-width:0}
+.catrow-name{display:block;font-size:var(--fs-body);color:var(--heading);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.catrow-sub{display:block;font-size:var(--fs-caption);color:var(--label);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.catrow-chips{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.catrow-arrow{color:var(--label);font-size:18px}
+.catblock{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:13px 14px;margin:10px 0}
+.catblock-t{font-size:var(--fs-headline);color:var(--heading);margin:0 0 9px}
+.catstatus{font-size:var(--fs-body);color:var(--ink);line-height:1.55}
+.catnote{font-size:var(--fs-caption);color:var(--label);margin-bottom:8px}
+.catnone{font-size:var(--fs-body);color:var(--label);padding:4px 0}
+.catloading{font-size:var(--fs-body);color:var(--label);padding:30px 0;text-align:center}
+.catchart-lab{font-size:var(--fs-caption);color:var(--label);margin:8px 0 2px;font-variant-numeric:tabular-nums}
+.catpct{margin-left:8px;color:var(--blue)}
+.catchart{width:100%}
+.catitems{display:flex;flex-direction:column;gap:8px}
+.catitem{display:flex;gap:8px;align-items:baseline;font-size:var(--fs-body)}
+.catitem-lab{flex:none;background:var(--fill);color:var(--label);border-radius:6px;padding:2px 8px;font-size:var(--fs-caption)}
+.catitem-v{flex:1;color:var(--ink);line-height:1.5}
+.catitem-d{flex:none;color:var(--label);font-size:var(--fs-caption);font-variant-numeric:tabular-nums}
+.catwarn{border-top:1px solid var(--line);padding:9px 0}
+.catwarn:first-of-type{border-top:none;padding-top:2px}
+.catwarn-t{font-size:var(--fs-body);color:var(--heading);font-weight:600;line-height:1.5;display:flex;gap:7px;align-items:baseline;flex-wrap:wrap}
+.catdl{color:var(--amber);font-size:var(--fs-caption);font-weight:600}
+.catwarn-a{font-size:var(--fs-body);color:var(--ink);line-height:1.55;margin-top:3px}
+.catwarn-s{font-size:var(--fs-caption);margin-top:3px}
+.catwarn-s a{color:var(--blue)}
+.catev{display:flex;align-items:center;gap:8px;border-top:1px solid var(--line);padding:9px 0}
+.catev:first-of-type{border-top:none;padding-top:2px}
+.catev-main{flex:1;min-width:0}
+.catev-t{display:block;font-size:var(--fs-body);color:var(--ink);line-height:1.5}
+.catev-meta{display:block;font-size:var(--fs-caption);color:var(--label)}
+.catgoto{flex:none;background:var(--fill);color:var(--blue);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:var(--fs-caption);cursor:pointer;min-height:40px}
+.catsole{display:flex;gap:12px;align-items:center}
+.catsolenum{font-size:30px;font-weight:700;color:var(--heading);font-variant-numeric:tabular-nums}
+.catsole-t{font-size:var(--fs-body);color:var(--ink);line-height:1.55}
+.catlink{background:none;border:none;color:var(--blue);font-size:var(--fs-caption);cursor:pointer;padding:4px 2px;min-height:32px}
+[data-catname]{cursor:pointer}
+.catflash{outline:2px solid var(--blue);outline-offset:2px}
 </style>
 </head>
 <body>
@@ -798,7 +851,7 @@ footer.site{color:var(--label2)}
 <div class="freshbar" id="freshbar"></div>
 <nav class="secnav" id="secnav">
   <div class="railsearch"><input id="railq" placeholder="搜索本页内容…" autocomplete="off" spellcheck="false"><div class="rs-meta" id="rsmeta"></div></div>
-  <a href="#s1"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="16" rx="2"/><path d="M17 9h2.5A1.5 1.5 0 0 1 21 10.5V18a2 2 0 0 1-2 2"/><path d="M6.5 8h7M6.5 12h7M6.5 16h4"/></svg></span><span class="nl">行业动态</span></a><a href="#s2"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span><span class="nl">头条事件</span></a><a href="#s3"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4v6a3 3 0 0 0 6 0V4h4v6a7 7 0 0 1-14 0V4z"/><path d="M5 8h4"/><path d="M15 8h4"/></svg></span><span class="nl">AI虹吸</span></a><a href="#s4"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><span class="nl">跨行业传导</span></a><a href="#s5"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 9.4 7.55 4.24"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg></span><span class="nl">供应商动态</span></a><a href="#s9"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span class="nl">铜·冷媒专题</span></a><a href="#s6"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span><span class="nl">预警与建议</span></a><a href="#s7"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="21"/><circle cx="6" cy="7" r="2.2"/><circle cx="6" cy="16" r="2.2"/></svg></span><span class="nl">事件时间线</span></a><a href="#s8"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><span class="nl">我的供应链</span></a>
+  <a href="#s1"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="16" rx="2"/><path d="M17 9h2.5A1.5 1.5 0 0 1 21 10.5V18a2 2 0 0 1-2 2"/><path d="M6.5 8h7M6.5 12h7M6.5 16h4"/></svg></span><span class="nl">行业动态</span></a><a href="#s2"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></span><span class="nl">头条事件</span></a><a href="#s3"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4v6a3 3 0 0 0 6 0V4h4v6a7 7 0 0 1-14 0V4z"/><path d="M5 8h4"/><path d="M15 8h4"/></svg></span><span class="nl">AI虹吸</span></a><a href="#s4"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span><span class="nl">跨行业传导</span></a><a href="#s5"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 9.4 7.55 4.24"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg></span><span class="nl">供应商动态</span></a><a href="#s9"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span><span class="nl">铜·冷媒专题</span></a><a href="#s6"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span><span class="nl">预警与建议</span></a><a href="#s7"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="3" x2="6" y2="21"/><circle cx="6" cy="7" r="2.2"/><circle cx="6" cy="16" r="2.2"/></svg></span><span class="nl">事件时间线</span></a><a href="#s8"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span><span class="nl">我的供应链</span></a><a href="#cats"><span class="rn"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span><span class="nl">品类档案</span></a>
 </nav>
 <main id="main">
   <div class="skel-sec"><div class="skel ttl"></div><div class="skel"></div><div class="skel" style="width:85%"></div></div>
@@ -806,6 +859,7 @@ footer.site{color:var(--label2)}
   <div class="skel-sec"><div class="skel ttl"></div><div class="skel"></div><div class="skel" style="width:90%"></div></div>
   <div class="skel-sec"><div class="skel ttl"></div><div class="skel"></div><div class="skel" style="width:75%"></div></div>
 </main>
+<div id="catview" style="display:none"></div>
 <footer class="site">
   <b id="t_foot1">HVAC/CDU 供应链情报</b> · <span id="t_foot2">数据来自每日公开信息核实汇总，仅作供应链研究参考</span><br>
   <span id="t_foot3">不涉及证券买卖建议 · 厂商口径数据已标注，请注意甄别</span><br><span id="footmeta"></span>
@@ -853,7 +907,8 @@ zh:{
  doc_title:"HVAC/CDU 供应链情报",h1:"HVAC/CDU 供应链情报",live:"每日更新",
  sub:"整机、液冷、核心零部件、原材料与电子料 · 每天 06:00（CST）更新",
  copylink:"复制本期链接",rss:"RSS 订阅",calsub:"日历订阅",langbtn:"EN",
- nav:["行业动态","头条事件","AI虹吸","跨行业传导","供应商动态","铜·冷媒专题","预警与建议","事件时间线","我的供应链"],
+ nav:["行业动态","头条事件","AI虹吸","跨行业传导","供应商动态","铜·冷媒专题","预警与建议","事件时间线","我的供应链","品类档案"],
+    cat_title:"品类档案",cat_search_ph:"搜索品类名（中/英）…",cat_back:"返回",cat_index:"全部品类",cat_status:"状态",cat_trend:"走势",cat_trend_note:"无日度价格序列，以下为近期交期与动态状态",cat_warn:"在册预警",cat_events:"事件前情",cat_sole:"单一来源",cat_none_warn:"暂无在册预警",cat_none_events:"暂无已跟踪事件",cat_none_block:"暂无数据",cat_risk:"近 30 天风险分",cat_entries:"近 90 天条目",cat_last:"最近动态",cat_eol:"最后下单日",cat_due:"处理期限",cat_days:"剩 {d} 天",cat_loading:"加载中…",cat_load_err:"品类数据加载失败，请稍后重试",cat_goto_tl:"在时间线查看",cat_pct:"近一年分位 {p}",cat_snapshot:"底册快照",cat_nosole:"不在单一来源底册",cat_warn_n:"{n} 条预警",cat_updated:"数据截至",
  railq_ph:"搜索本页内容…",search_open:"搜索本页内容",search_cancel:"取消",
  foot1:"HVAC/CDU 供应链情报",foot2:"数据来自每日公开信息核实汇总，仅作供应链研究参考",
  foot3:"不涉及证券买卖建议 · 厂商口径数据已标注，请注意甄别",
@@ -957,7 +1012,8 @@ en:{
  doc_title:"HVAC / CDU Supply Chain Intelligence",h1:"HVAC / CDU Supply Chain Intelligence",live:"Daily",
  sub:"OEMs, liquid cooling, core components, raw materials & electronics · updated daily 06:00 (CST)",
  copylink:"Copy issue link",rss:"RSS",calsub:"Calendar",langbtn:"中文",
- nav:["Industry","Top Stories","AI Siphon","Cross-Industry","Suppliers","Copper & Refrigerant","Warnings","Timeline","My Supply Chain"],
+ nav:["Industry","Top Stories","AI Siphon","Cross-Industry","Suppliers","Copper & Refrigerant","Warnings","Timeline","My Supply Chain","Categories"],
+    cat_title:"Categories",cat_search_ph:"Search categories (EN/中文)…",cat_back:"Back",cat_index:"All categories",cat_status:"Status",cat_trend:"Trend",cat_trend_note:"No daily price series; recent lead-time and update status below",cat_warn:"Active warnings",cat_events:"Event history",cat_sole:"Sole source",cat_none_warn:"No active warnings",cat_none_events:"No tracked events",cat_none_block:"No data",cat_risk:"30-day risk score",cat_entries:"entries in 90 days",cat_last:"Latest update",cat_eol:"Last order date",cat_due:"Action due",cat_days:"{d} days left",cat_loading:"Loading…",cat_load_err:"Failed to load category data; please retry later",cat_goto_tl:"View in timeline",cat_pct:"1-year percentile {p}",cat_snapshot:"Register snapshot",cat_nosole:"Not in the sole-source register",cat_warn_n:"{n} warning(s)",cat_updated:"Data as of",
  railq_ph:"Search this page…",search_open:"Search this page",search_cancel:"Cancel",
  foot1:"HVAC / CDU Supply Chain Intelligence",foot2:"Compiled from daily verified public sources; for supply-chain research only",
  foot3:"No securities advice · vendor-claim data is labeled — verify independently",
@@ -1077,6 +1133,10 @@ function applyLang(){
 }
 function toggleLang(){
   const nl=LANG==="en"?"zh":"en";
+  const h=location.hash||"";
+  const cm=h.match(/cat=([a-z0-9-]+)/);
+  if(cm){location.hash="#cat="+cm[1]+(nl==="en"?"&lang=en":"");location.reload();return;}
+  if(h.indexOf("#cats")===0){location.hash="#cats"+(nl==="en"?"&lang=en":"");location.reload();return;}
   location.hash="#date="+(CURDATE||"")+(nl==="en"?"&lang=en":"");
   location.reload();
 }
@@ -1086,7 +1146,7 @@ let WMAP={},EMAP={},CUR=null,FILTER="all";
 
 const TAG_EN={"涨价":"Price Hike","数据中心":"Data Center","存储":"Memory","原材料":"Raw Materials","功率器件":"Power Devices","技术路线":"Technology","被动元件":"Passive Components","产能投资":"Capacity Investment","并购":"M&A","液冷":"Liquid Cooling","MLCC":"MLCC","PCB":"PCB","跨行业传导":"Cross-Industry","覆铜板":"CCL","CCL":"CCL","战略合作":"Partnership","产能":"Capacity","铜":"Copper","交期":"Lead Time","预警":"Alert","环保合规":"Env. Compliance","制冷剂":"Refrigerant","新能源车":"EV","变压器":"Transformers","Tier B 轮查":"Tier B Scan","电网":"Power Grid","消费电子":"Consumer Electronics","智能家居":"Smart Home","整机传导":"System-Level Impact","供应商风险":"Supplier Risk","Vertiv":"Vertiv","CDU":"CDU","模拟IC":"Analog IC","连接器":"Connectors","供应链出海":"Overseas Expansion","成本传导":"Cost Pass-Through","产能紧张":"Tight Capacity","订单":"Orders","合规":"Compliance","VSD/逆变器":"VSD / Inverter","光伏":"Solar PV","停产":"Discontinuation","EOL":"EOL","需求":"Demand","缺货":"Shortage","MCU":"MCU","整机":"Systems","压缩机":"Compressors","电机":"Motors","北美":"North America","芯片":"Chips","关税":"Tariffs","空调":"Air Conditioners","关税政策":"Tariff Policy","稀土":"Rare Earths","财报":"Earnings","芯片与半导体":"Chips & Semiconductors","出口管制":"Export Controls","加息":"Rate Hike","宏观":"Macro","液冷与热管理":"Liquid Cooling & Thermal Management","PCBA/电子代工":"PCBA / Electronic Manufacturing Services","电机风机与传感控制":"Motors, Fans & Sensing Controls","价格":"Price","公司动态":"Company News","排查无异常":"No Anomalies","供应紧张":"Tight Supply","价格分化":"Price Divergence"};
 function tagName(s){return LANG==="en"?(TAG_EN[s]||TAXNAME_EN[s]||s):s;}
-function tags(tt){return (tt||[]).map(x=>x==="突发"?`<span class="tag-burst">${ICO.bolt}${esc(t("tag_burst"))}</span>`:x==="影响BOM"?`<span class="tag-bom">${esc(t("tag_bom"))}</span>`:`<span class="tag">${esc(tagName(x))}</span>`).join("");}
+function tags(tt){return (tt||[]).map(x=>x==="突发"?`<span class="tag-burst">${ICO.bolt}${esc(t("tag_burst"))}</span>`:x==="影响BOM"?`<span class="tag-bom">${esc(t("tag_bom"))}</span>`:`<span class="tag" data-catname="${esc(x)}">${esc(tagName(x))}</span>`).join("");}
 
 function sevLabel(s){return {"高":["sev-high",t("sev_high")],"中":["sev-mid",t("sev_mid")],"低":["sev-low",t("sev_low")]}[s||"中"];}
 function evCard(e,compact){
@@ -1104,7 +1164,7 @@ function evCard(e,compact){
   return `<article class="card" id="${e.id}">
     <div class="heatrow"><div class="hscore" style="color:${heatColor(e.heat)}">${e.heat}</div>
     <div class="hbar"><div class="hfill" style="width:${e.heat}%;background:${heatColor(e.heat)}"></div></div></div>
-    <div class="tagrow">${tags(e.tags)}<span class="sev ${sv[0]}">${sv[1]}</span><span class="edate">${esc(e.date)}</span>${e.event_id?`<span class="evtrk-slot" data-evid="${esc(e.event_id)}"></span>`:""}</div>
+    <div class="tagrow">${tags(e.tags)}<span class="sev ${sv[0]}">${sv[1]}</span><span class="edate">${esc(e.date)}</span>${e.event_id?`<span class="evtrk-slot" data-evid="${esc(e.event_id)}"></span><span class="catlink-slot" data-evid="${esc(e.event_id)}"></span>`:""}</div>
     <h3>${esc(e.title)}</h3>
     ${compact?"":`<div class="reason">${t("reason")}${esc(e.heat_reason||"")}</div>`}
     ${nums?`<div class="nums">${nums}</div>`:""}
@@ -1559,7 +1619,7 @@ function renderMain(d){
 
   /* ---- 五、供应商动态 ---- */
   const tcol=s=>s==="涨价"?"p-red":s==="排查无异常"?"p-gry":s==="经营风险"?"p-org":"p-blu";
-  const subChips=s=>{const sc=(s.subcategories||[]).map(x=>`<span class="subchip">${esc(taxName(x))}</span>`).join("");
+  const subChips=s=>{const sc=(s.subcategories||[]).map(x=>`<span class="subchip" data-catname="${esc(x)}">${esc(taxName(x))}</span>`).join("");
     const co=s.company?`<span class="subchip cochip">${ICO.bldg}${esc(coName(s.company))}</span>`:"";
     return (sc||co)?`<div class="subchips">${sc}${co}</div>`:"";};
   const sup=(d.supplier_updates||[]).map(s=>{const meta=[s.company?esc(coName(s.company)):"",(s.subcategories||[]).slice(0,3).map(x=>esc(taxName(x))).join(" · ")].filter(Boolean).join(" · ");
@@ -1619,6 +1679,8 @@ function renderMain(d){
   paintSpark();
   paintCw();
   paintSituation(CURDATE,d);
+  if(typeof CATDATA!=="undefined"&&CATDATA)paintCatLinks();
+  if(window._CATVIEW)catHideApply();
 }
 
 async function loadSupply(){
@@ -1635,7 +1697,7 @@ async function loadSupply(){
     const mkBars=s.pcba.top_makers.map(x=>
       `<div class="bar"><div class="bl"><span>${esc(x.name)}</span><b>${x.count}</b></div><div class="bt"><div class="bf" style="width:${Math.round(x.count/maxMk*100)}%;background:var(--blue)"></div></div></div>`).join("");
     const ee=s.ee_categories.map(c=>
-      `<details class="sec"><summary style="font-size:var(--fs-body)">${esc(taxName(c.name))}<span class="cnt">${c.sub_count} ${t("u_subcats")}</span></summary><div class="body"><div style="font-size:var(--fs-body);color:var(--label)">${c.subs.map(n=>esc(taxName(n))+catBadge(n)+soleBadge(n)).join(" · ")}</div></div></details>`).join("");
+      `<details class="sec"><summary style="font-size:var(--fs-body)">${esc(taxName(c.name))}<span class="cnt">${c.sub_count} ${t("u_subcats")}</span></summary><div class="body"><div style="font-size:var(--fs-body);color:var(--label)">${c.subs.map(n=>`<span data-catname="${esc(n)}">${esc(taxName(n))}</span>`+catBadge(n)+soleBadge(n)).join(" · ")}</div></div></details>`).join("");
     const p=s.pcba;
     /* 基地供应商品类 tabs */
     let baseHtml=`<div class="card"><div class="errmsg">${t("base_err")}</div></div>`;
@@ -1704,7 +1766,7 @@ function renderBase(){
   const list=tax.bases[b].subcategories.filter(x=>!q||x.name.toLowerCase().includes(q));
   const max=Math.max.apply(null,tax.bases[b].subcategories.map(x=>x.count).concat([1]));
   box.innerHTML=list.length?list.map(x=>
-    `<div class="subitem"><span class="nm">${esc(x.name)}</span>
+    `<div class="subitem"><span class="nm" data-catname="${esc(x.name)}">${esc(x.name)}</span>
      <span class="bt" style="flex:none;width:90px;height:7px;background:var(--fill-solid);border-radius:var(--r-sm);overflow:hidden"><span class="bf" style="display:block;height:100%;width:${Math.round(x.count/max*100)}%;background:var(--blue);border-radius:var(--r-sm)"></span></span>
      <span class="ct">${x.count} ${t("u_suppliers")}</span>${catBadge(x.name)}${soleBadge(x.name)}</div>`).join("")
     :`<div class="errmsg">${t("base_nomatch")}</div>`;
@@ -1739,6 +1801,7 @@ function paintFresh(){
   }else{fb.classList.remove("show");fb.textContent="";}
 }
 async function loadDay(date){
+  if(window._CATVIEW)exitCatView();
   CURDATE=date;
   CW=null;CW_ARCHIVE=null;CW_ARCH_MSG="";
   paintFresh();
@@ -1835,7 +1898,7 @@ async function renderRiskRank(){
     const max=Math.max(...items.map(i=>i.score),1);
     const el=$("#riskrank");
     el.innerHTML=`<h3>${ICO.chart}${fmt(t("rr_title"),{days:d.window_days||30})}<span class="rrsub">${t("rr_sub")}</span></h3>`+
-      items.map((i,ix)=>`<div class="rrrow" title="${esc(i.sample||"")}"><span class="rrname">${ix+1}. ${esc(taxName(i.name))}</span><span class="rrbar"><i style="width:${Math.round(i.score/max*100)}%"></i></span><span class="rrscore">${fmt(t("rr_score"),{s:i.score,h:i.hits})}</span></div>`).join("");
+      items.map((i,ix)=>`<div class="rrrow" title="${esc(i.sample||"")}"><span class="rrname" data-catname="${esc(i.name)}">${ix+1}. ${esc(taxName(i.name))}</span><span class="rrbar"><i style="width:${Math.round(i.score/max*100)}%"></i></span><span class="rrscore">${fmt(t("rr_score"),{s:i.score,h:i.hits})}</span></div>`).join("");
     el.style.display="block";
   }catch(e){}
 }
@@ -1875,7 +1938,7 @@ function paintTimeline(){
     }else{
       body=tl.map(n=>li(n,false)).join("");
     }
-    return `<article class="card evcard"><div class="evhead"><h3>${esc(LANG==="en"?(e.title_en||e.title):e.title)}</h3><span class="evst ${st[0]}">${st[1]}</span></div><ul class="evt">${body}</ul></article>`;
+    return `<article class="card evcard" id="tl-${esc(e.id)}"><div class="evhead"><h3>${esc(LANG==="en"?(e.title_en||e.title):e.title)}</h3><span class="evst ${st[0]}">${st[1]}</span></div><ul class="evt">${body}</ul></article>`;
   }).join("");
   box.innerHTML=head(fmt(t("tl_cnt"),{n:items.length}))+guide(fmt(t("tl_guide"),{n:items.length,a:active}))+cards;
 }
@@ -1969,10 +2032,10 @@ function paintWarnScope(){
     const subs=new Set();
     (w.related_events||[]).forEach(id=>{const e=byId[id];if(e)(e.subcategories||[]).forEach(s=>subs.add(s));});
     if(!subs.size){el.textContent="";return;}
-    const names=Array.from(subs).map(taxName),sep=LANG==="en"?", ":"、";
-    let list=names.slice(0,4).join(sep);
-    if(names.length>4)list+=(LANG==="en"?", etc.":"等");
-    el.textContent=fmt(t("warn_scope"),{n:names.length,list:list});
+    const raws=Array.from(subs),sep=LANG==="en"?", ":"、";
+    const spans=raws.slice(0,4).map(r=>`<span data-catname="${esc(r)}">${esc(taxName(r))}</span>`).join(sep);
+    const txt=fmt(t("warn_scope"),{n:raws.length,list:"\u0001"});
+    el.innerHTML=esc(txt).replace("\u0001",spans+(raws.length>4?(LANG==="en"?", etc.":"等"):""));
   });
 }
 /* 头条/预警跟踪标识：数据来自 events.json timeline（只算不晚于当前期号的节点，
@@ -2090,6 +2153,200 @@ async function paintSituation(date,dayData){
   if(cell){cell.innerHTML=`<div class="sit-lab">${t("sit_warn")}</div><div class="sit-big">${R.tot} <small>${fmt(t("sit_warn_unit"),{h:R.hi})}</small></div>${trend}`;nfAnimate(cell,R.tot);}
 }
 
+/* 08c-categories.js — 品类档案视图（2026-12-29，品类档案页第 1+2 步）。
+ * 路由：#cats 索引页 / #cat=<slug> 品类页；data/categories.json 进入视图才懒加载
+ * （仿 events 懒加载口径）。互联：全站品类名元素带 data-catname（源名），
+ * 本模块用事件委托 + categories.json 的 by_name 映射接线；头条卡的
+ * .catlink-slot 由 paintCatLinks 按 event_cat 回填。 */
+let CATDATA=null,CATPROM=null,CATBY={};
+const CAT_EVST_EN={"传闻":"Rumored","已通知":"Announced","已生效":"In effect","已落地":"Implemented","已失效":"Expired"};
+function loadCategories(){
+  if(CATDATA)return Promise.resolve(CATDATA);
+  if(CATPROM)return CATPROM;
+  CATPROM=fetch("data/categories.json").then(r=>{if(!r.ok)throw new Error("http "+r.status);return r.json();})
+    .then(d=>{CATDATA=d;CATBY={};(d.categories||[]).forEach(c=>{CATBY[c.slug]=c;});paintCatLinks();return d;})
+    .catch(e=>{CATPROM=null;throw e;});
+  return CATPROM;
+}
+function catName(c){return LANG==="en"?c.name_en:(c.name_zh||c.name_en);}
+function catSubName(c){return LANG==="en"?(c.name_zh&&c.name_zh!==c.name_en?c.name_zh:""):(c.name_en&&c.name_en!==c.name_zh?c.name_en:"");}
+function routeCatHash(h){
+  const cm=(h||"").match(/cat=([a-z0-9-]+)/);
+  if(cm){enterCatView(cm[1]);return true;}
+  if((h||"").indexOf("#cats")===0){enterCatView("");return true;}
+  if(window._CATVIEW&&(h||"").indexOf("#date=")===0)exitCatView();
+  return false;
+}
+const CAT_HIDE=["headline","issuestrip"];
+function catHideApply(){
+  // headline/issuestrip 在 header 内、#main 之外，品类视图须一并隐藏；
+  // boot 时序下 renderMain 可能晚于 enterCatView 重显它们，故 renderMain 末尾会重跑本函数，
+  // 并把 catprev 刷新为最近一次渲染值，退出时按它恢复。
+  CAT_HIDE.forEach(id=>{const el=document.getElementById(id);if(!el)return;
+    if(el.dataset.catprev===undefined)el.dataset.catprev=el.style.display||"";
+    else if(el.style.display!=="none")el.dataset.catprev=el.style.display;
+    el.style.display="none";});
+}
+function enterCatView(slug){
+  window._CATVIEW=true;
+  catHideApply();
+  try{history.replaceState(null,"",(slug?"#cat="+slug:"#cats")+(LANG==="en"?"&lang=en":""));}catch(e){}
+  const m=document.getElementById("main"),v=document.getElementById("catview");
+  if(m)m.style.display="none";
+  if(v){v.style.display="";v.innerHTML=`<div class="catwrap"><div class="catloading">${esc(t("cat_loading"))}</div></div>`;}
+  window.scrollTo(0,0);
+  loadCategories().then(()=>{if(!window._CATVIEW)return;if(slug&&CATBY[slug])renderCatPage(slug);else renderCatIndex("");})
+    .catch(()=>{const v2=document.getElementById("catview");if(v2)v2.innerHTML=`<div class="catwrap"><button class="catback" onclick="catExitToMain()">← ${esc(t("cat_back"))}</button><div class="catnone">${esc(t("cat_load_err"))}</div></div>`;});
+}
+function exitCatView(){
+  if(!window._CATVIEW)return false;
+  window._CATVIEW=false;
+  CAT_HIDE.forEach(id=>{const el=document.getElementById(id);if(el&&el.dataset.catprev!==undefined){el.style.display=el.dataset.catprev;delete el.dataset.catprev;}});
+  const m=document.getElementById("main"),v=document.getElementById("catview");
+  if(m)m.style.display="";
+  if(v){v.style.display="none";v.innerHTML="";}
+  return true;
+}
+function catExitToMain(){exitCatView();location.hash="#date="+(CURDATE||"")+(LANG==="en"?"&lang=en":"");}
+function catHead(backFn,backLabel,title,sub){
+  return `<div class="cathead"><button class="catback" onclick="${backFn}">← ${esc(backLabel)}</button>`+
+    `<h2 class="cattitle">${esc(title)}</h2>${sub?`<div class="catsub">${esc(sub)}</div>`:""}</div>`;
+}
+function renderCatIndex(q){
+  const v=document.getElementById("catview");if(!v||!CATDATA)return;
+  v.innerHTML=`<div class="catwrap">${catHead("catExitToMain()",t("cat_back"),t("cat_title"),fmt(t("cat_updated"),{})+" "+esc(CATDATA.generated_for||""))}`+
+    `<div class="catsearch"><input id="catq" placeholder="${esc(t("cat_search_ph"))}" autocomplete="off" spellcheck="false" oninput="catSearch(this.value)"></div>`+
+    `<div id="catlist">${catListHTML(q||"")}</div></div>`;
+  const inp=document.getElementById("catq");if(inp&&q){inp.value=q;inp.focus();}
+}
+function catListHTML(q){
+  const ql=(q||"").trim().toLowerCase();
+  const rows=(CATDATA.index_order||[]).map(sl=>CATBY[sl]).filter(Boolean)
+    .filter(c=>!ql||c.name_zh.toLowerCase().includes(ql)||c.name_en.toLowerCase().includes(ql)||c.slug.includes(ql));
+  if(!rows.length)return `<div class="catnone">${esc(t("cat_none_block"))}</div>`;
+  return rows.map(c=>{
+    const chips=[];
+    if(c.risk_score>0)chips.push(`<span class="catchip risk">${esc(t("cat_risk"))} ${c.risk_score}</span>`);
+    if(c.active_warnings&&c.active_warnings.length)chips.push(`<span class="catchip warn">${esc(fmt(t("cat_warn_n"),{n:c.active_warnings.length}))}</span>`);
+    if(c.last_seen)chips.push(`<span class="catchip">${esc(t("cat_last"))} ${esc(c.last_seen)}</span>`);
+    const sub=catSubName(c);
+    return `<button class="catrow" data-catgo="${esc(c.slug)}"><span class="catrow-main"><span class="catrow-name">${esc(catName(c))}</span>${sub?`<span class="catrow-sub">${esc(sub)}</span>`:""}</span><span class="catrow-chips">${chips.join("")}</span><span class="catrow-arrow">›</span></button>`;
+  }).join("");
+}
+function catSearch(q){const el=document.getElementById("catlist");if(el)el.innerHTML=catListHTML(q);}
+function catBlock(title,inner){
+  return `<section class="catblock"><h3 class="catblock-t">${esc(title)}</h3>${inner}</section>`;
+}
+function renderCatPage(slug){
+  const v=document.getElementById("catview");if(!v||!CATDATA)return;
+  const c=CATBY[slug];if(!c){renderCatIndex("");return;}
+  const name=catName(c),sub=catSubName(c);
+  const meta=[];
+  if(c.risk_score>0)meta.push(`${esc(t("cat_risk"))} ${c.risk_score}`);
+  meta.push(`${c.entries_90d} ${esc(t("cat_entries"))}`);
+  if(c.last_seen)meta.push(`${esc(t("cat_last"))} ${esc(c.last_seen)}`);
+  let h=catHead("location.hash='#cats'",t("cat_index"),name,sub);
+  h+=`<div class="catmeta">${meta.map(x=>`<span class="catchip">${x}</span>`).join("")}</div>`;
+  /* 状态一句话 */
+  h+=catBlock(t("cat_status"),`<div class="catstatus">${esc(LANG==="en"?c.status_line_en:c.status_line_zh)}</div>`);
+  /* 走势：有序列画图，无序列用交期/状态条目替代 */
+  let trend="";
+  if(c.price_series_ref&&c.price_series_ref.charts&&c.price_series_ref.charts.length){
+    trend=c.price_series_ref.charts.map((ch,i)=>{
+      const pct=c.price_series_ref.percentiles?c.price_series_ref.percentiles[ch.series_key]:null;
+      return `<div class="catchart-lab">${esc(LANG==="en"?ch.label_en:ch.label_zh)} · ${esc(ch.unit)}${pct!=null?`<span class="catpct">${esc(fmt(t("cat_pct"),{p:pct}))}</span>`:""}</div><div class="catchart" id="catchart-${esc(slug)}-${i}"></div>`;
+    }).join("");
+    if(c.status_block&&c.status_block.length)trend+=catStatusItems(c.status_block);
+  }else{
+    trend=`<div class="catnote">${esc(t("cat_trend_note"))}</div>`+(c.status_block&&c.status_block.length?catStatusItems(c.status_block):`<div class="catnone">${esc(t("cat_none_block"))}</div>`);
+  }
+  h+=catBlock(t("cat_trend"),trend);
+  /* 在册预警 */
+  let warn="";
+  if(c.active_warnings&&c.active_warnings.length){
+    warn=c.active_warnings.map(w=>{
+      const title=LANG==="en"?(w.title_en||w.title):w.title;
+      const act=LANG==="en"?(w.action_en||w.action):w.action;
+      let dl="";
+      if(w.deadline){
+        const lab=w.deadline_kind==="eol"?t("cat_eol"):t("cat_due");
+        dl=`<span class="catdl">${esc(lab)} ${esc(w.deadline)}${w.deadline_kind!=="eol"&&w.days_left!=null&&w.days_left>=0?` · ${esc(fmt(t("cat_days"),{d:w.days_left}))}`:""}</span>`;
+      }
+      const urg=w.urgency==="高"?"uh":w.urgency==="中"?"um":"ul";
+      return `<div class="catwarn"><div class="catwarn-t"><span class="udot ${urg}"></span><span>${esc(title)}</span>${dl}</div>${act?`<div class="catwarn-a">${esc(act)}</div>`:""}${w.url?`<div class="catwarn-s"><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.source||"")}</a></div>`:""}</div>`;
+    }).join("");
+  }else warn=`<div class="catnone">${esc(t("cat_none_warn"))}</div>`;
+  h+=catBlock(t("cat_warn"),warn);
+  /* 事件前情 */
+  let evs="";
+  if(c.events&&c.events.length){
+    evs=c.events.map(e=>{
+      const title=LANG==="en"?(e.title_en||e.title):e.title;
+      const st=LANG==="en"?(CAT_EVST_EN[e.status]||e.status):e.status;
+      return `<div class="catev"><div class="catev-main"><span class="catev-t">${esc(title)}</span><span class="catev-meta">${esc(st)}${e.last_date?` · ${esc(e.last_date)}`:""}</span></div><button class="catgoto" onclick="catGotoEvent('${esc(e.id)}')">${esc(t("cat_goto_tl"))} ›</button></div>`;
+    }).join("");
+  }else evs=`<div class="catnone">${esc(t("cat_none_events"))}</div>`;
+  h+=catBlock(t("cat_events"),evs);
+  /* 单一来源 */
+  const so=c.sole_source||{};
+  let sole="";
+  if(so.supplier_count!=null){
+    sole=`<div class="catsole"><span class="catsolenum">${so.supplier_count}</span><span class="catsole-t">${LANG==="en"?"supplier(s) in the sole-source register":"家供应商在册（单一来源底册）"}${so.supplier_count<=2?` · <b>${LANG==="en"?"sole/dual source":"单一/双来源"}</b>`:""}<br>${esc(t("cat_snapshot"))} ${esc(so.snapshot_date||"")} · ${esc(t("cat_risk"))} ${so.risk_score}</span></div>`;
+  }else{
+    sole=`<div class="catnone">${esc(t("cat_nosole"))}（${esc(t("cat_snapshot"))} ${esc(so.snapshot_date||CATDATA.sole_snapshot_date||"")}）${so.risk_score?` · ${esc(t("cat_risk"))} ${so.risk_score}`:""}</div>`;
+  }
+  h+=catBlock(t("cat_sole"),sole);
+  v.innerHTML=`<div class="catwrap">${h}</div>`;
+  if(c.price_series_ref&&c.price_series_ref.charts)paintCatCharts(slug,c);
+}
+function catStatusItems(items){
+  return `<div class="catitems">${items.map(it=>`<div class="catitem"><span class="catitem-lab">${esc(LANG==="en"?(it.label_en||it.label_zh):it.label_zh)}</span><span class="catitem-v">${esc(it.value_zh||"")}</span>${it.date?`<span class="catitem-d">${esc(it.date)}</span>`:""}</div>`).join("")}</div>`;
+}
+function paintCatCharts(slug,c){
+  const draw=()=>{
+    (c.price_series_ref.charts||[]).forEach((ch,i)=>{
+      const el=document.getElementById("catchart-"+slug+"-"+i);if(!el)return;
+      const pts=((SERIES&&SERIES[ch.series_key])||[]).filter(p=>p&&isFinite(+p.value)&&(!CURDATE||p.date<=CURDATE));
+      if(pts.length<2){el.innerHTML=`<div class="catnone">${esc(t("cat_none_block"))}</div>`;return;}
+      const colors=c.slug==="copper-silver"?["var(--blue)","var(--heading)"]:["var(--blue)","var(--amber)"];
+      el.innerHTML=lineChartSVG({mode:"axis",pts:pts,color:colors[i%colors.length],width:el.clientWidth||360,heightScale:0.6,id:"cat"+i,unit:ch.unit});
+      if(typeof cwTipEl==="function")cwTipEl(el);
+    });
+  };
+  if(SERIES)draw();
+  else if(typeof loadSeries==="function")loadSeries().then(()=>{if(window._CATVIEW)draw();});
+}
+function paintCatLinks(){
+  if(!CATDATA)return;
+  document.querySelectorAll(".catlink-slot").forEach(el=>{
+    const sl=CATDATA.event_cat&&CATDATA.event_cat[el.getAttribute("data-evid")];
+    if(!sl||!CATBY[sl])return;
+    el.innerHTML=`<button class="catlink" data-catgo="${esc(sl)}">${esc(t("cat_title"))} · ${esc(catName(CATBY[sl]))} ›</button>`;
+  });
+}
+function catGotoEvent(id){
+  exitCatView();
+  try{history.replaceState(null,"","#date="+(CURDATE||"")+(LANG==="en"?"&lang=en":""));}catch(e){}
+  const sec=document.getElementById("s7");if(sec)sec.scrollIntoView();
+  let n=0;
+  const iv=setInterval(()=>{
+    const el=document.getElementById("tl-"+id);
+    if(el){el.scrollIntoView({block:"center"});el.classList.add("catflash");clearInterval(iv);}
+    else if(++n>25)clearInterval(iv);
+  },200);
+}
+function gotoCatByName(name){
+  const go=()=>{const sl=CATDATA&&CATDATA.by_name?CATDATA.by_name[name]:null;if(sl)location.hash="#cat="+sl;};
+  if(CATDATA)go();else loadCategories().then(go).catch(()=>{});
+}
+document.addEventListener("click",e=>{
+  const t1=e.target;
+  if(!t1||typeof t1.closest!=="function")return;
+  const g=t1.closest("[data-catgo]");
+  if(g){location.hash="#cat="+g.getAttribute("data-catgo");return;}
+  const n=t1.closest("[data-catname]");
+  if(n)gotoCatByName(n.getAttribute("data-catname"));
+});
 /* ---- unified line chart component (refactor phase 3) ----
    One implementation for: trend-band sparks, copper axis charts,
    refrigerant dual-series overlay charts, and quarterly mini lines.
@@ -2646,13 +2903,17 @@ async function boot(){
     if(bt)bt.addEventListener("click",()=>{window.scrollTo({top:0,behavior:sb()});});
     window.addEventListener("scroll",syncBt,{passive:true});
     syncBt();
+    const inith=location.hash||"";
     const hm=(location.hash||"").match(/date=(\d{4}-\d{2}-\d{2})/);
     const start=(hm&&days.indexOf(hm[1])>=0)?hm[1]:(idx.latest||days[days.length-1]);
     window.addEventListener("hashchange",()=>{
       const h=location.hash||"";
+      if(routeCatHash(h))return;
       const m2=h.match(/date=(\d{4}-\d{2}-\d{2})/);
       const lm=h.match(/lang=(en|zh)/);
       if(!m2&&!lm){
+        // 品类视图内点页内锚点：先退出品类视图再滚动定位，随后回写规范 hash
+        if(window._CATVIEW){exitCatView();const tgt=document.querySelector(h);if(tgt)setTimeout(()=>tgt.scrollIntoView(),30);if(CURDATE){try{history.replaceState(null,"","#date="+CURDATE+(LANG==="en"?"&lang=en":""));}catch(e){}}return;}
         // 纯页内锚点（如左侧导航 #s1-#s8）：只滚动，不切语言/日期；回写规范 hash 保住当前期与语言
         if(CURDATE){try{history.replaceState(null,"","#date="+CURDATE+(LANG==="en"?"&lang=en":""));}catch(e){}}
         return;
@@ -2663,6 +2924,8 @@ async function boot(){
       else if(m2&&m2[1]!==CURDATE&&days.indexOf(m2[1])>=0)loadDay(m2[1]);
     });
     await loadDay(start);
+    routeCatHash(inith); // 用 boot 前存的初始 hash：loadDay 末尾 replaceState 已把 location.hash 改写为 #date=，深链须在此之前留存
+    setTimeout(()=>{loadCategories().catch(()=>{});},2500); // 空闲预取品类数据，回填头条卡品类入口（仿 events 懒加载口径）
     syncBt();
     renderRiskRank();
     initLazyEvents();
