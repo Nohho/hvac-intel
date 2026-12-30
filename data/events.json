@@ -797,6 +797,11 @@
      "date": "2026-12-29",
      "change": "长江现货1#铜回落至99,700元/吨（午间、跌1,800元），但近月2701对2702升水扩至3,780元/吨、上期所仓单降至6,662吨、洋山铜溢价创纪录550美元/吨，近端挤仓未解",
      "text_en": "Changjiang spot 1# copper fell to RMB 99,700/t (midday, -1,800), but the nearby 2701-2702 spread widened to RMB 3,780/t, SHFE warrants fell to 6,662t and the Yangshan premium hit a record USD 550/t; the nearby squeeze is unresolved"
+    },
+    {
+     "date": "2026-12-30",
+     "change": "长江现货1#铜跌至98,130元/吨（跌1,570元），升水回落1,000元至2,800-3,200元/吨；但近月2701对2702升水仍达3,890元/吨，挤仓结构未散；Los Bronces铜矿停产延至2027-01-15",
+     "text_en": "Changjiang spot 1# copper fell to RMB 98,130/t (-1,570) with the premium down RMB 1,000 to 2,800-3,200/t; but the nearby 2701-2702 spread stayed at RMB 3,890/t, so the squeeze structure persists; Los Bronces suspension extended to Jan 15, 2027"
     }
    ],
    "title": "铜价历史高位",
@@ -1153,6 +1158,11 @@
      "date": "2026-12-28",
      "change": "高盛12-27称存储芯片今年涨约300%，预计2028年新增产能释放后周期性下跌",
      "text_en": "Goldman Sachs Dec 27: memory chip prices up about 300% this year, cyclical decline expected in 2028 as new capacity arrives"
+    },
+    {
+     "date": "2026-12-29",
+     "change": "TrendForce发布2027Q1展望：一般型DRAM合约价环比+3%-8%（涨幅收敛）、含HBM混合口径+10%-15%，NAND合约价环比-3%-8%转跌、企业级SSD持平，短缺由全面挤占转结构分化",
+     "text_en": "TrendForce 1Q27 outlook: conventional DRAM contract prices +3% to +8% QoQ (slower), blended incl. HBM +10% to +15%; NAND contract prices -3% to -8% QoQ, enterprise SSD flat; shortage turns structural"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -3583,6 +3593,11 @@
      "date": "2026-12-26",
      "change": "ChemPriceHub 12-18至12-24周报华东R32市场报价63,500-64,500元/吨、R410A周均价56,500元/吨；氟务在线12-25企业报价R32主流价68,000元/吨",
      "text_en": "ChemPriceHub Dec 18-24 weekly: East China R32 market quotes 63,500-64,500 yuan/t, R410A weekly average 56,500 yuan/t; Fuwuzaixian Dec 25 factory offers put R32 mainstream at 68,000 yuan/t"
+    },
+    {
+     "date": "2026-12-30",
+     "change": "氟务在线12-30企业报价R32两家68,000-70,000元/吨（样本薄）、R125两家均70,000、R134a三家均68,000元/吨；ChemPriceHub华东现货最新仍为12-28表、全线持平；2027年HFCs配额公示总量与2026年一致，HFC-32较2026年初基准-878吨",
+     "text_en": "Fuwuzaixian Dec 30 factory offers: R32 68,000-70,000 yuan/t from two firms (thin sample), R125 70,000 from both, R134a 68,000 from all three; ChemPriceHub East China spot latest remains the Dec 28 table, flat; 2027 HFC quota total unchanged vs 2026, HFC-32 down 878t vs early-2026 baseline"
     }
    ]
   },
@@ -6152,7 +6167,7 @@
    "id": "evt-danfoss-mt-eol-2026",
    "title": "丹佛斯MT22~MT160压缩机停产（MTZ替代，最后下单2026-12-30）",
    "title_en": "Danfoss MT22-MT160 compressors discontinued (replaced by MTZ; last order Dec 30, 2026)",
-   "status": "已通知",
+   "status": "已生效",
    "timeline": [
     {
      "date": "2026-11-30",
@@ -6770,7 +6785,7 @@
   },
   {
    "id": "evt-us-chip-export-controls-act-2026",
-   "title": "美国出口管制现代化法案S.6088待签署",
+   "title": "美国出口管制现代化法案S.6088将于2027-01-01自动成法",
    "title_en": "US Export Controls Modernization Act S.6088 awaiting signature",
    "status": "已通知",
    "timeline": [
@@ -6798,6 +6813,11 @@
      "date": "2026-12-29",
      "change": "距2027-01-01自动成法只剩2天，走向无变化：Blackwell级禁许可、H200级许可提前15天通知国会",
      "text_en": "Two days left until it becomes law automatically on Jan 1, 2027; no change in direction: Blackwell-class licenses barred, H200 licenses need 15 days notice to Congress"
+    },
+    {
+     "date": "2026-12-30",
+     "change": "距2027-01-01自动成法只剩1天，走向无变化；商务部须在成法后60天内出台远程/云端算力接入规则",
+     "text_en": "One day left until automatic enactment on Jan 1, 2027, course unchanged; Commerce must issue remote/cloud compute access rules within 60 days of enactment"
     }
    ]
   },
@@ -6834,6 +6854,19 @@
      "text_en": "The Ministry of Ecology and Environment published the 2027 HFC production and import quota allocations on Dec 28, with the comment period running to Jan 4, 2027"
     }
    ]
+  },
+  {
+   "id": "evt-cn-tradein-2027-appliance-exit",
+   "title": "2027年国补家电品类退出全国统一补贴",
+   "title_en": "Appliances exit China's national trade-in subsidy list in 2027",
+   "status": "已通知",
+   "timeline": [
+    {
+     "date": "2026-12-29",
+     "change": "发改委、财政部印发2027年两新政策通知（发改环资〔2026〕1897号）：冰箱、洗衣机、电视、空调、电脑、热水器及手机等退出全国统一补贴，资金转向新能源车新购、家庭安全适老改造与清洁机器人、北方煤改气壁挂炉换新",
+     "text_en": "NDRC and MOF issued the 2027 trade-in policy notice (Fa Gai Huan Zi [2026] No. 1897): refrigerators, washers, TVs, air conditioners, computers, water heaters and phones exit the national subsidy list; funds shift to NEV purchases, home safety/ageing retrofits and cleaning robots, and coal-to-gas boiler swaps in the north"
+    }
+   ]
   }
  ],
  "note": "事件实体库：去重与状态跟踪。不回填历史，timeline 自 2026-10-08 起记录。seed 事件仅含当前真实状态，不编历史时间线。",
@@ -6845,5 +6878,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
