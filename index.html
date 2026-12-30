@@ -375,6 +375,19 @@ nav.secnav a .rn .ic{width:14px;height:14px;margin:0;vertical-align:middle}
 .cw-table tr:last-child td{border-bottom:none}
 .cw-table th:first-child{position:sticky;left:0}
 .cw-table td:first-child{position:sticky;left:0;background:var(--card)}
+/* P-3 (2026-12-30 audit): s9 tables are 560px wide inside a ~336px phone
+   container. Keep the scroll but give it a clear affordance: the sticky
+   first column carries a solid edge shadow so readers can see the table
+   continues; on very narrow screens padding/font tighten to cut the
+   scroll range. (No mask gradients - 2026-12-18 lesson.) */
+.cw-table th:first-child{box-shadow:8px 0 10px -8px rgba(20,40,70,.35);z-index:1}
+.cw-table td:first-child{box-shadow:8px 0 10px -8px rgba(20,40,70,.35);z-index:1}
+@media(max-width:640px){
+.cw-table th,.cw-table td{padding:6px 6px}
+.cw-table{min-width:480px}
+}
+/* L-2 (2026-12-30 audit): copper basis note under the spot rows */
+.cw-calnote{font-size:var(--fs-footnote);color:var(--mut);line-height:1.65;padding:8px 0 2px}
 .cw-chartlab{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin:12px 0 2px}
 .cw-chartlab .cl{font-size:var(--fs-footnote);font-weight:700;color:var(--navy)}
 .cw-chartlab .cv{font-size:var(--fs-caption);color:var(--mut)}
@@ -798,6 +811,16 @@ footer.site{color:var(--label2)}
 .catrow-sub{display:block;font-size:var(--fs-caption);color:var(--label);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .catrow-chips{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
 .catrow-arrow{color:var(--label);font-size:18px}
+/* P-1 (2026-12-30 audit): on phones the chips row squeezed .catrow-main to
+   width 0 and the category name vanished. Narrow screens: name takes its
+   own full row, chips wrap onto a second row. Gate: check-shell-visual.py
+   asserts the two fragments below stay present. */
+@media(max-width:640px){
+.catrow{flex-wrap:wrap}
+.catrow-main{flex:1 1 100%}
+.catrow-chips{justify-content:flex-start}
+.catrow-arrow{margin-left:auto}
+}
 .catblock{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:13px 14px;margin:10px 0}
 .catblock-t{font-size:var(--fs-headline);color:var(--heading);margin:0 0 9px}
 .catstatus{font-size:var(--fs-body);color:var(--ink);line-height:1.55}
@@ -990,7 +1013,7 @@ zh:{
  cw_range_r:"区间高 {hi} / 低 {lo}",cw_r_1m:"近 1 月",cw_r_3m:"近 3 月",cw_r_1y:"近 1 年",cw_mt:"更多历史数据：Macrotrends 铜价历史（COMEX，美元/磅）",
  cw_arch_no:"该日期暂无存档（存档自 2026-11-10 起）",
  back_top:"返回顶部",
- cw_u_cny:"元/吨",cw_u_usd:"美元/吨",
+ cw_u_cny:"元/吨",cw_u_usd:"美元/吨",cw_caliber:"口径关系：现货＝长江 1# 铜午间价（元/吨，含税），是当日实物交割价；沪铜＝主力合约日收盘（元/吨，含税），是期货价；LME＝三月铜官方结算价（美元/吨，不含税），官方结算慢一日。三者口径不同，不可直接比大小。",
  sp_lme:"LME 3月期铜",sp_lme_u:"美元/吨（不含税）",sp_alu:"LME 3月期铝",sp_alu_u:"美元/吨",sp_ag:"白银",sp_ag_u:"美元/盎司",sp_fx:"美元/人民币",sp_fx_u:"元",sp_steel:"沪钢（螺纹）",sp_steel_u:"元/吨",
  sit_title:"管理态势 · 近 7 天",pct_1y:"一年分位 {p}",
  sit_warn:"近 7 天预警",sit_warn_unit:" 条 · 高紧迫 {h}",
@@ -1095,7 +1118,7 @@ en:{
  cw_range_r:"Range high {hi} / low {lo}",cw_r_1m:"Past 1M",cw_r_3m:"Past 3M",cw_r_1y:"Past 1Y",cw_mt:"More history: Macrotrends copper prices (COMEX, USD/lb)",
  cw_arch_no:"No archive for this date (archives start 2026-11-10)",
  back_top:"Back to top",
- cw_u_cny:"CNY/t",cw_u_usd:"USD/t",
+ cw_u_cny:"CNY/t",cw_u_usd:"USD/t",cw_caliber:"Bases: spot = Changjiang #1 copper midday price (CNY/t, VAT incl.), the day's physical delivery price; SHFE = main-contract daily close (CNY/t, VAT incl.), a futures price; LME = 3M official settlement (USD/t, ex-tax), published one day later. The three use different bases and are not directly comparable.",
  sp_lme:"LME Copper 3M",sp_lme_u:"USD/t (ex-tax)",sp_alu:"LME Aluminium 3M",sp_alu_u:"USD/t",sp_ag:"Silver",sp_ag_u:"USD/ozt",sp_fx:"USD/CNY",sp_fx_u:"CNY",sp_steel:"SHFE Rebar",sp_steel_u:"CNY/t",
  sit_title:"Management Snapshot · Last 7 Days",pct_1y:"1Y pctile {p}",
  sit_warn:"Warnings — last 7 days",sit_warn_unit:" warnings · {h} high-urgency",
@@ -1399,6 +1422,10 @@ function spySetActive(id){
   nav.scrollTo({left:left,behavior:sb()});
 }
 function spyUpdate(){
+  /* P-2 (2026-12-30 audit): in the category views #main is hidden, section
+     offsets collapse and the spy lit the wrong item (My Supply Chain).
+     While a category view is up, the 品类档案 nav item stays active. */
+  if(window._CATVIEW){spySetActive("cats");return;}
   const ids=["s1","s2","s3","s4","s5","s9","s6","s7","s8"];
   let cur="";
   for(const id of ids){
@@ -2189,6 +2216,7 @@ function catHideApply(){
 }
 function enterCatView(slug){
   window._CATVIEW=true;
+  if(typeof spySetActive==="function")spySetActive("cats");
   catHideApply();
   try{history.replaceState(null,"",(slug?"#cat="+slug:"#cats")+(LANG==="en"?"&lang=en":""));}catch(e){}
   const m=document.getElementById("main"),v=document.getElementById("catview");
@@ -2205,6 +2233,7 @@ function exitCatView(){
   const m=document.getElementById("main"),v=document.getElementById("catview");
   if(m)m.style.display="";
   if(v){v.style.display="none";v.innerHTML="";}
+  if(typeof spyUpdate==="function")spyUpdate();
   return true;
 }
 function catExitToMain(){exitCatView();location.hash="#date="+(CURDATE||"")+(LANG==="en"?"&lang=en":"");}
@@ -2300,7 +2329,7 @@ function renderCatPage(slug){
   if(c.price_series_ref&&c.price_series_ref.charts)paintCatCharts(slug,c);
 }
 function catStatusItems(items){
-  return `<div class="catitems">${items.map(it=>`<div class="catitem"><span class="catitem-lab">${esc(LANG==="en"?(it.label_en||it.label_zh):it.label_zh)}</span><span class="catitem-v">${esc(it.value_zh||"")}</span>${it.date?`<span class="catitem-d">${esc(it.date)}</span>`:""}</div>`).join("")}</div>`;
+  return `<div class="catitems">${items.map(it=>`<div class="catitem"><span class="catitem-lab">${esc(LANG==="en"?(it.label_en||it.label_zh):it.label_zh)}</span><span class="catitem-v">${esc(LANG==="en"?(it.value_en||it.value_zh||""):(it.value_zh||""))}</span>${it.date?`<span class="catitem-d">${esc(it.date)}</span>`:""}</div>`).join("")}</div>`;
 }
 function paintCatCharts(slug,c){
   const draw=()=>{
@@ -2609,6 +2638,7 @@ function paintCw(){
     +`<div id="cwc2" tabindex="0" role="img" aria-label="${esc(t("cw_lme"))}"></div>`
     :"")
     +(d.copper.spot_rows||[]).map(r=>`<div class="cw-spotrow"><span class="sd">${esc(r.d)}</span><span><b>${esc(r.head)}</b>${esc(r.body)}</span></div>`).join("")
+    +`<div class="cw-calnote">${t("cw_caliber")}</div>`
     +`<div class="src">${esc(d.copper.src)}${cwLinks(d.copper)} · <a href="${MT_COPPER_URL}" target="_blank" rel="noopener">${t("cw_mt")}</a></div></div>`;
   h+=`<div class="card cw-card"><h3>${ICO.chart}${t("cw_fc_t")}</h3><div class="cw-twrap"><table class="cw-table fc"><colgroup><col style="width:20%"><col style="width:12%"><col style="width:16%"><col style="width:36%"><col style="width:16%"></colgroup><thead><tr><th>${t("cw_h_org")}</th><th class="n">2026</th><th class="n">2027</th><th>${t("cw_h_view")}</th><th>${t("cw_h_upd")}</th></tr></thead><tbody>`
     +d.forecasts.rows.map(r=>`<tr><td>${cwOrg(r.org)}</td><td class="n">${esc(r.y2026)}</td><td class="n">${esc(r.y2027)}${r.y2027_sub?`<br><span style="color:var(--mut);font-size:var(--fs-caption);white-space:normal">${esc(r.y2027_sub)}</span>`:""}</td><td>${esc(r.view)}</td><td class="u">${esc(r.upd)}</td></tr>`).join("")
