@@ -854,6 +854,26 @@ footer.site{color:var(--label2)}
 .catlink{background:none;border:none;color:var(--blue);font-size:var(--fs-caption);cursor:pointer;padding:4px 2px;min-height:32px}
 [data-catname]{cursor:pointer}
 .catflash{outline:2px solid var(--blue);outline-offset:2px}
+
+/* triggers watchlist + due-this-week (2026-12-31): plain rows on the shared
+   card surface, status via existing semantic vars only */
+.trigcard h3{margin:0 0 2px;font-size:var(--fs-headline)}
+.trig-sub{font-size:var(--fs-caption);color:var(--label2);margin-bottom:6px}
+.trgrow{padding:9px 0;border-top:.5px solid var(--sep)}
+.trgrow:first-of-type{border-top:none}
+.trig-main{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.trig-name{font-weight:700;color:var(--heading);line-height:1.4}
+.trig-st{font-size:var(--fs-caption);font-weight:700;white-space:nowrap}
+.trig-trig{color:var(--red)}
+.trig-watch{color:var(--blue)}
+.trig-ok{color:var(--label2)}
+.trig-pend{color:var(--amber)}
+.trig-cal{font-size:var(--fs-footnote);color:var(--label2);line-height:1.5;margin-top:2px}
+.trig-cur{font-size:var(--fs-footnote);color:var(--label);line-height:1.5;margin-top:2px}
+.duebox{margin-top:10px;border-top:.5px solid var(--sep);padding-top:8px}
+.due-t{font-size:var(--fs-caption);font-weight:800;letter-spacing:1px;color:var(--red);margin-bottom:2px;display:flex;align-items:center;gap:6px}
+.due-n{background:var(--red);color:var(--on-accent);border-radius:9px;padding:0 7px;font-size:var(--fs-caption);letter-spacing:0}
+.due-cat{color:var(--label2);font-size:var(--fs-caption);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -1023,6 +1043,7 @@ zh:{
  sit_closed:"事件收尾",sit_closed_unit:" 件",sit_closed_sub:"已落地 {a} · 已失效 {b}",
  sit_thin:"单薄来源 × 近期风险",sit_thin_unit:" 个品类",sit_thin_none:"近期无交叉",
  warn_scope:"涉及子品类（{n}）：{list}",
+ trig_title:"正在盯的规则",trig_sub:"采购相关触发器 · 每日随早报更新判定",trig_triggered:"已触发",trig_watch:"监控中",trig_resolved:"已解除",trig_pending:"待判定",trig_cur:"当前：",trig_on:"触发于 {d}",trig_asof:"数据截至 {d}",due_title:"本周到期动作",due_today:"今日到期",due_days:"剩 {n} 天",due_days1:"剩 {n} 天",
  sit_eol:"停产应对",sit_shortage:"供应中断应对",sit_price:"涨价应对",sit_lead:"交期应对",sit_opp:"机会窗口",
  pb_more:"还有 {n} 条",
  pb_eol:["先盯最后下单日，倒排一次性采购计划","按生命周期用量备足：装机量加年维修率测算","替代料认证与切换排期同步推进","多备部分预先谈好同行调剂渠道，防呆滞"],
@@ -1128,6 +1149,7 @@ en:{
  sit_closed:"Events closed",sit_closed_unit:" closed",sit_closed_sub:"Implemented {a} · Expired {b}",
  sit_thin:"Thin sourcing × live risk",sit_thin_unit:" categories",sit_thin_none:"No overlap recently",
  warn_scope:"Subcategories ({n}): {list}",
+ trig_title:"Watchlist",trig_sub:"Procurement triggers · checked daily with the briefing",trig_triggered:"Triggered",trig_watch:"Watching",trig_resolved:"Cleared",trig_pending:"Pending data",trig_cur:"Now: ",trig_on:"Triggered {d}",trig_asof:"Data as of {d}",due_title:"Due this week",due_today:"Due today",due_days:"{n} days left",due_days1:"{n} day left",
  sit_eol:"Discontinuation (EOL)",sit_shortage:"Supply Disruption",sit_price:"Price Hikes",sit_lead:"Lead-Time Pressure",sit_opp:"Opportunity Window",
  pb_more:"{n} more",
  pb_eol:["Work backwards from the last-time-buy date","Stock for lifecycle demand: installed base + annual repair rate","Run alternate qualification and switch-over schedule in parallel","Pre-arrange peer swap channels for any overstock"],
@@ -1167,7 +1189,7 @@ const heatColor=h=>h>=90?"var(--red)":h>=80?"var(--orange)":h>=70?"var(--amber)"
 const mmdd=d=>String(d||"").slice(5);
 let WMAP={},EMAP={},CUR=null,FILTER="all";
 
-const TAG_EN={"涨价":"Price Hike","数据中心":"Data Center","存储":"Memory","原材料":"Raw Materials","功率器件":"Power Devices","技术路线":"Technology","被动元件":"Passive Components","产能投资":"Capacity Investment","并购":"M&A","液冷":"Liquid Cooling","MLCC":"MLCC","PCB":"PCB","跨行业传导":"Cross-Industry","覆铜板":"CCL","CCL":"CCL","战略合作":"Partnership","产能":"Capacity","铜":"Copper","交期":"Lead Time","预警":"Alert","环保合规":"Env. Compliance","制冷剂":"Refrigerant","新能源车":"EV","变压器":"Transformers","Tier B 轮查":"Tier B Scan","电网":"Power Grid","消费电子":"Consumer Electronics","智能家居":"Smart Home","整机传导":"System-Level Impact","供应商风险":"Supplier Risk","Vertiv":"Vertiv","CDU":"CDU","模拟IC":"Analog IC","连接器":"Connectors","供应链出海":"Overseas Expansion","成本传导":"Cost Pass-Through","产能紧张":"Tight Capacity","订单":"Orders","合规":"Compliance","VSD/逆变器":"VSD / Inverter","光伏":"Solar PV","停产":"Discontinuation","EOL":"EOL","需求":"Demand","缺货":"Shortage","MCU":"MCU","整机":"Systems","压缩机":"Compressors","电机":"Motors","北美":"North America","芯片":"Chips","关税":"Tariffs","空调":"Air Conditioners","关税政策":"Tariff Policy","稀土":"Rare Earths","财报":"Earnings","芯片与半导体":"Chips & Semiconductors","出口管制":"Export Controls","加息":"Rate Hike","宏观":"Macro","液冷与热管理":"Liquid Cooling & Thermal Management","PCBA/电子代工":"PCBA / Electronic Manufacturing Services","电机风机与传感控制":"Motors, Fans & Sensing Controls","价格":"Price","公司动态":"Company News","排查无异常":"No Anomalies","供应紧张":"Tight Supply","价格分化":"Price Divergence"};
+const TAG_EN={"涨价":"Price Hike","数据中心":"Data Center","存储":"Memory","原材料":"Raw Materials","功率器件":"Power Devices","技术路线":"Technology","被动元件":"Passive Components","产能投资":"Capacity Investment","并购":"M&A","液冷":"Liquid Cooling","MLCC":"MLCC","PCB":"PCB","跨行业传导":"Cross-Industry","覆铜板":"CCL","CCL":"CCL","战略合作":"Partnership","产能":"Capacity","铜":"Copper","交期":"Lead Time","预警":"Alert","环保合规":"Env. Compliance","制冷剂":"Refrigerant","新能源车":"EV","变压器":"Transformers","Tier B 轮查":"Tier B Scan","电网":"Power Grid","消费电子":"Consumer Electronics","智能家居":"Smart Home","整机传导":"System-Level Impact","供应商风险":"Supplier Risk","Vertiv":"Vertiv","CDU":"CDU","模拟IC":"Analog IC","连接器":"Connectors","供应链出海":"Overseas Expansion","成本传导":"Cost Pass-Through","产能紧张":"Tight Capacity","订单":"Orders","合规":"Compliance","VSD/逆变器":"VSD / Inverter","光伏":"Solar PV","停产":"Discontinuation","EOL":"EOL","需求":"Demand","缺货":"Shortage","MCU":"MCU","整机":"Systems","压缩机":"Compressors","电机":"Motors","北美":"North America","芯片":"Chips","关税":"Tariffs","空调":"Air Conditioners","关税政策":"Tariff Policy","稀土":"Rare Earths","财报":"Earnings","芯片与半导体":"Chips & Semiconductors","出口管制":"Export Controls","加息":"Rate Hike","宏观":"Macro","液冷与热管理":"Liquid Cooling & Thermal Management","PCBA/电子代工":"PCBA / Electronic Manufacturing Services","电机风机与传感控制":"Motors, Fans & Sensing Controls","价格":"Price","公司动态":"Company News","排查无异常":"No Anomalies","供应紧张":"Tight Supply","价格分化":"Price Divergence","政策":"Policy"};
 function tagName(s){return LANG==="en"?(TAG_EN[s]||TAXNAME_EN[s]||s):s;}
 function tags(tt){return (tt||[]).map(x=>x==="突发"?`<span class="tag-burst">${ICO.bolt}${esc(t("tag_burst"))}</span>`:x==="影响BOM"?`<span class="tag-bom">${esc(t("tag_bom"))}</span>`:`<span class="tag" data-catname="${esc(x)}">${esc(tagName(x))}</span>`).join("");}
 
@@ -1297,6 +1319,53 @@ function warnCard(w){
     ${ec?`<div class="rel">${t("rel_ev")}${ec}</div>`:""}</div></details></article>`;
 }
 
+/* 本周到期动作（2026-12-31 新增，审计 R-1）：高紧迫预警中 deadline 距期号
+   0-7 天的汇总。纯函数（夹具可测）：ws=当日 warnings，sups=当日
+   supplier_updates（品类经 related_events->event_id 确定性推导，推不到留空、
+   不编造），cur=期号日期。过期（days<0）不算本周到期，不入卡。 */
+function dueActions(ws,sups,cur){
+  const cm=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(cur||""));
+  if(!cm)return [];
+  const base=Date.UTC(+cm[1],+cm[2]-1,+cm[3]);
+  const out=[];
+  (ws||[]).forEach(w=>{
+    if(!w||w.urgency!=="高")return;
+    const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(w.deadline||""));
+    if(!m)return;
+    const t1=Date.UTC(+m[1],+m[2]-1,+m[3]);
+    const dt=new Date(t1);
+    if(dt.getUTCFullYear()!==+m[1]||dt.getUTCMonth()!==+m[2]-1||dt.getUTCDate()!==+m[3])return;
+    const days=Math.round((t1-base)/86400000);
+    if(days<0||days>7)return;
+    const ids=new Set(w.related_events||[]);
+    let cat="";
+    if(ids.size)for(const u of (sups||[])){if(ids.has(u.event_id)&&(u.subcategories||[]).length){cat=u.subcategories[0];break;}}
+    out.push({w:w,days:days,cat:cat});
+  });
+  return out.sort((a,b)=>a.days-b.days||String(a.w.id).localeCompare(String(b.w.id)));
+}
+/* 触发器公开子集展示（2026-12-31 新增，触发器二期）：数据 data/triggers-public.json
+   由 publish 链 gen-triggers-public.py 每日从内部 triggers.json 生成（只含采购
+   相关 6 条、只出展示字段）；拉不到/为空时整卡隐藏，绝不留空卡、不报错。 */
+let TRIGPROM=null;
+function paintTriggers(){
+  const box=document.getElementById("trigbox");if(!box)return;
+  if(!TRIGPROM)TRIGPROM=fetch("data/triggers-public.json").then(r=>r.ok?r.json():null).catch(()=>null);
+  TRIGPROM.then(doc=>{
+    const list=(doc&&Array.isArray(doc.triggers))?doc.triggers.filter(x=>x&&(x.name_zh||x.name_en)&&(x.caliber_zh||x.caliber_en)):[]; 
+    if(!list.length){box.style.display="none";box.replaceChildren();return;}
+    const rank={triggered:0,watching:1,pending:2,resolved:3};
+    const rows=list.slice().sort((a,b)=>((rank[a.status]!==undefined?rank[a.status]:1)-(rank[b.status]!==undefined?rank[b.status]:1))).map(x=>{
+      const nm=LANG==="en"?(x.name_en||x.name_zh):(x.name_zh||x.name_en);
+      const cal=LANG==="en"?(x.caliber_en||x.caliber_zh):(x.caliber_zh||x.caliber_en);
+      const st=x.status==="triggered"?["trig-trig",t("trig_triggered")]:x.status==="resolved"?["trig-ok",t("trig_resolved")]:x.status==="pending"?["trig-pend",t("trig_pending")]:["trig-watch",t("trig_watch")];
+      const meta=[x.current?esc(t("trig_cur"))+esc(x.current):"",x.current_date?esc(x.current_date):""].filter(Boolean).join(" · ");
+      return `<div class="trgrow"><div class="trig-main"><span class="trig-name">${esc(nm)}</span><span class="trig-st ${st[0]}">${esc(st[1])}${x.status==="triggered"&&x.triggered_on?" · "+esc(fmt(t("trig_on"),{d:x.triggered_on})):""}</span></div><div class="trig-cal">${esc(cal)}</div>${meta?`<div class="trig-cur">${meta}</div>`:""}</div>`;
+    }).join("");
+    box.style.display="block";
+    box.innerHTML=`<h3>${ICO.bolt}${esc(t("trig_title"))}</h3><div class="trig-sub">${esc(t("trig_sub"))}${doc.as_of?" · "+esc(fmt(t("trig_asof"),{d:doc.as_of})):""}</div>${rows}`;
+  }).catch(()=>{box.style.display="none";});
+}
 function secttl(no,title,cnt){const NOM={"一":"1","二":"2","三":"3","四":"4","五":"5","六":"6","七":"7","八":"8","九":"9","专":"Topic","附":"App."};return `<div class="secttl"><span class="no">${LANG==="en"?(NOM[no]||no):no}</span><h2>${title}</h2><span class="cnt">${cnt}</span></div>`;}
 function guide(html){return `<div class="guide">${ICO.bulb}${html}</div>`;}
 const RMQ=window.matchMedia?matchMedia("(prefers-reduced-motion: reduce)"):null;
@@ -1585,13 +1654,15 @@ function renderMain(d){
   const hl=$("#headline");
   const digestRaw=(d.daily_report&&d.daily_report.headline)||"";
   const headlineList=(d.daily_report&&Array.isArray(d.daily_report.headlines))?d.daily_report.headlines.filter(Boolean):[];
+  const due=dueActions(d.warnings,d.supplier_updates,CURDATE);
   const urgent=highs.slice().sort((a,b)=>String(a.deadline||"9999-99-99").localeCompare(String(b.deadline||"9999-99-99"))).slice(0,3);
-  if(digestRaw||headlineList.length||urgent.length){
+  if(digestRaw||headlineList.length||urgent.length||due.length){
     const sd=digestRaw?slimDigest(digestRaw):null;
     hl.style.display="block";
     hl.innerHTML=`<div class="today-head"><span class="today-kicker">${t("today_first")}</span>${highs.length?`<a class="today-count" href="#s6">${fmt(t("today_count"),{a:highs.length})}</a>`:""}</div>`
       +(sd?`<div class="today-digest">${esc(sd.txt)}</div>${sd.more?`<span class="hl-more">${t("digest_more")}</span>`:""}`:headlineList.map(h=>`<div class="today-digest">${esc(h)}</div>`).join(""))
-      +(urgent.length?`<div class="today-urgent"><div class="today-urgent-t">${t("today_urgent")}</div>${urgent.map(w=>`<button class="today-row" onclick="goId('${w.id}')"><span class="udot uh"></span><span class="today-row-t">${esc(w.title)}</span>${w.deadline?`<span class="today-row-d">${esc(mmdd(w.deadline))}</span>`:""}</button>`).join("")}</div>`:"");
+      +(urgent.length?`<div class="today-urgent"><div class="today-urgent-t">${t("today_urgent")}</div>${urgent.map(w=>`<button class="today-row" onclick="goId('${w.id}')"><span class="udot uh"></span><span class="today-row-t">${esc(w.title)}</span>${w.deadline?`<span class="today-row-d">${esc(mmdd(w.deadline))}</span>`:""}</button>`).join("")}</div>`:"")
+      +(due.length?`<div class="duebox"><div class="due-t">${ICO.clock}${t("due_title")}<span class="due-n">${due.length}</span></div>${due.map(x=>`<button class="today-row" onclick="goId('${x.w.id}')"><span class="udot uh"></span><span class="today-row-t">${esc(x.w.title)}${x.cat?` <span class="due-cat">${esc(taxName(x.cat))}</span>`:""}</span><span class="today-row-d">${x.days===0?t("due_today"):fmt(t(x.days===1?"due_days1":"due_days"),{n:x.days})}</span></button>`).join("")}</div>`:"");
   }else{hl.style.display="none";hl.replaceChildren();}
 
   /* ---- 一、行业动态 ---- */
@@ -1681,6 +1752,7 @@ function renderMain(d){
 
   $("#main").innerHTML=dataErrCard(issues.top)
    +`<div class="card sitcard" id="sitcard" style="display:none"><h3>${ICO.chart}${t("sit_title")}</h3><div class="sit-grid"><div class="sit-cell" id="sit-warn"><div class="sit-lab">${t("sit_warn")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-eff"><div class="sit-lab">${t("sit_eff")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-nodes"></div><div class="sit-cell" id="sit-closed"><div class="sit-lab">${t("sit_closed")}</div><div class="sit-big sit-loading">\u2026</div></div><div class="sit-cell" id="sit-thin"><div class="sit-lab">${t("sit_thin")}</div><div class="sit-big sit-loading">\u2026</div></div></div></div>`
+   +`<div class="card trigcard" id="trigbox" style="display:none"></div>`
    +`<section class="blk" id="s1">${s1}</section>`
    +`<section class="blk" id="s2">${s2}</section>`
    +`<section class="blk" id="s3">${s3}</section>`
@@ -1706,6 +1778,7 @@ function renderMain(d){
   paintSpark();
   paintCw();
   paintSituation(CURDATE,d);
+  paintTriggers();
   if(typeof CATDATA!=="undefined"&&CATDATA)paintCatLinks();
   if(window._CATVIEW)catHideApply();
 }
