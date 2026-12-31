@@ -802,6 +802,11 @@
      "date": "2026-12-30",
      "change": "长江现货1#铜跌至98,130元/吨（跌1,570元），升水回落1,000元至2,800-3,200元/吨；但近月2701对2702升水仍达3,890元/吨，挤仓结构未散；Los Bronces铜矿停产延至2027-01-15",
      "text_en": "Changjiang spot 1# copper fell to RMB 98,130/t (-1,570) with the premium down RMB 1,000 to 2,800-3,200/t; but the nearby 2701-2702 spread stayed at RMB 3,890/t, so the squeeze structure persists; Los Bronces suspension extended to Jan 15, 2027"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "美国精炼铜232关税15%今日生效，沪铜12-31涨8.18%收98,950元/吨、现货均价101,235元/吨，铜价高位再获关税成本推力",
+     "text_en": "US refined-copper Section 232 tariff of 15% took effect today; SHFE copper rose 8.18% on Dec 31 to close at 98,950 yuan/t with spot averaging 101,235 yuan/t"
     }
    ],
    "title": "铜价历史高位",
@@ -1163,6 +1168,11 @@
      "date": "2026-12-29",
      "change": "TrendForce发布2027Q1展望：一般型DRAM合约价环比+3%-8%（涨幅收敛）、含HBM混合口径+10%-15%，NAND合约价环比-3%-8%转跌、企业级SSD持平，短缺由全面挤占转结构分化",
      "text_en": "TrendForce 1Q27 outlook: conventional DRAM contract prices +3% to +8% QoQ (slower), blended incl. HBM +10% to +15%; NAND contract prices -3% to -8% QoQ, enterprise SSD flat; shortage turns structural"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "TrendForce 12-29展望2027Q1：一般型DRAM合约价环比+3%–8%涨幅收敛、NAND合约价环比-3%–8%转跌、企业级SSD持平",
+     "text_en": "TrendForce Dec 29 outlook for 1Q27: conventional DRAM contract prices +3%-8% QoQ with gains narrowing, NAND contract prices -3% to -8% QoQ turning down, enterprise SSD flat"
     }
    ],
    "title": "DRAM/HBM 结构性短缺延续至 2028",
@@ -1213,7 +1223,7 @@
   {
    "id": "evt-renesas-price-hike",
    "seeded": false,
-   "status": "已通知",
+   "status": "已生效",
    "status_note": "9-9宣布调价、新价格体系2027-1-1生效；年内已完成两轮上调",
    "subcategories": [
     "IGBT Modules"
@@ -1226,6 +1236,11 @@
      "date": "2026-10-09",
      "change": "9-9宣布调价、新价格体系2027-1-1生效（第一财经9-18）；年内已完成两轮上调，国际功率大厂接连调价",
      "text_en": "Adjustment announced Sep 9, new price system effective Jan 1, 2027 (Yicai, Sep 18); two rounds already completed this year as international power majors raise prices in succession"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "瑞萨R-Car与RH850系列调价2027-01-01生效（函件口径、涨幅未公布）",
+     "text_en": "Renesas R-Car and RH850 price adjustment took effect Jan 1, 2027 (letter basis, magnitude undisclosed)"
     }
    ],
    "title": "瑞萨第二轮调价2027-1-1生效",
@@ -4799,7 +4814,7 @@
   {
    "id": "evt-st-price-hike-2027-rumor",
    "seeded": false,
-   "status": "已通知",
+   "status": "已生效",
    "status_note": "",
    "subcategories": [
     "芯片与半导体"
@@ -4842,6 +4857,11 @@
      "date": "2026-11-24",
      "change": "TrendForce 11-24 报道确认 ST 第四轮调价：11-04 客户函称部分产品自 2027-01-01 起涨价，幅度与料号未公开；前三轮分别于 4-26、6-28、8-23 生效。",
      "text_en": "TrendForce reported 2026-11-24 confirming ST's fourth price hike: a 2026-11-04 customer letter raises prices on select products from 2027-01-01, with magnitude and part numbers undisclosed; the first three rounds took effect 2026-04-26, 2026-06-28 and 2026-08-23."
+    },
+    {
+     "date": "2027-01-01",
+     "change": "ST部分产品第四轮调价2027-01-01生效（客户函口径、涨幅未公布）",
+     "text_en": "ST fourth-round price adjustment on selected products took effect Jan 1, 2027 (customer-letter basis, magnitude undisclosed)"
     }
    ],
    "title": "ST 第四轮涨价 2027-01-01 生效（函件已确认）",
@@ -5284,7 +5304,7 @@
    "id": "evt-nxp-price-hike-2027",
    "title": "NXP 第三轮调价（2027-01-01 生效）",
    "title_en": "NXP third-round price increase (effective Jan 1, 2027)",
-   "status": "已通知",
+   "status": "已生效",
    "timeline": [
     {
      "date": "2026-11-19",
@@ -5295,6 +5315,11 @@
      "date": "2026-11-20",
      "change": "NXP 第三轮调价函确认（11-02 发函，2027-01-01 生效，未披露幅度与料号）；前两轮 4-01、6-01 生效。",
      "text_en": "NXP's third-round price-adjustment letter is confirmed (issued 11-02, effective 2027-01-01, with no disclosed magnitude or part list); the first two rounds took effect 04-01 and 06-01."
+    },
+    {
+     "date": "2027-01-01",
+     "change": "NXP第三轮调价2027-01-01生效（分销函口径、涨幅未公布）",
+     "text_en": "NXP third-round price adjustment took effect Jan 1, 2027 (distributor-letter basis, magnitude undisclosed)"
     }
    ]
   },
@@ -6632,7 +6657,7 @@
    "id": "evt-jan2027-component-price-cluster",
    "title": "2027年1月元器件调价簇：PI/Semtech/Altera/TE",
    "title_en": "January 2027 component price-hike cluster: PI, Semtech, Altera, TE",
-   "status": "已通知",
+   "status": "已生效",
    "timeline": [
     {
      "date": "2026-12-16",
@@ -6658,6 +6683,11 @@
      "date": "2026-12-28",
      "change": "TI再发涨价通知2027-01-01执行新价，ADI全产品组合2027-02-21起涨12%",
      "text_en": "TI issued another price notice effective 2027-01-01; ADI to raise all products 12% from 2027-02-21"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "2027-01-01调价簇正式生效：变频器5%–20%、ABB传动PLC/HMI +8%、英威腾新订单变频器+4%–15%",
+     "text_en": "The Jan 2027 price cluster took effect on Jan 1, 2027: VSDs +5%-20%, ABB drives PLC/HMI +8%, INVT VSDs +4%-15% on new orders"
     }
    ]
   },
@@ -6818,6 +6848,11 @@
      "date": "2026-12-30",
      "change": "距2027-01-01自动成法只剩1天，走向无变化；商务部须在成法后60天内出台远程/云端算力接入规则",
      "text_en": "One day left until automatic enactment on Jan 1, 2027, course unchanged; Commerce must issue remote/cloud compute access rules within 60 days of enactment"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "定于2027-01-01美东时间自动成法：参院12-20一致通过、众院12-21以331–0通过，总统不签不否决；发稿时美国仍为12-31，尚无Public Law编号确认，状态维持已通知待成法确认",
+     "text_en": "Set to become law automatically on Jan 1, 2027 ET: passed the Senate unanimously on Dec 20 and the House 331-0 on Dec 21, with the President neither signing nor vetoing; as of writing it was still Dec 31 in the US and no Public Law number was confirmed yet"
     }
    ]
   },
@@ -6852,6 +6887,11 @@
      "date": "2026-12-28",
      "change": "生态环境部12-28公示2027年度HFCs生产与进口配额核发情况，公示期至2027-01-04",
      "text_en": "The Ministry of Ecology and Environment published the 2027 HFC production and import quota allocations on Dec 28, with the comment period running to Jan 4, 2027"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "2027年度配额核发公示进行中（12-28公示至2027-01-04）：总量18.53亿tCO2e与2026年一致，HFC-32 -878吨、HFC-125 -903吨、HFC-134a -683吨",
+     "text_en": "The 2027 quota allocation is under public notice (Dec 28 to Jan 4): total 1.853bn tCO2e, flat vs 2026; HFC-32 -878t, HFC-125 -903t, HFC-134a -683t"
     }
    ]
   },
@@ -6859,12 +6899,30 @@
    "id": "evt-cn-tradein-2027-appliance-exit",
    "title": "2027年国补家电品类退出全国统一补贴",
    "title_en": "Appliances exit China's national trade-in subsidy list in 2027",
-   "status": "已通知",
+   "status": "已生效",
    "timeline": [
     {
      "date": "2026-12-29",
      "change": "发改委、财政部印发2027年两新政策通知（发改环资〔2026〕1897号）：冰箱、洗衣机、电视、空调、电脑、热水器及手机等退出全国统一补贴，资金转向新能源车新购、家庭安全适老改造与清洁机器人、北方煤改气壁挂炉换新",
      "text_en": "NDRC and MOF issued the 2027 trade-in policy notice (Fa Gai Huan Zi [2026] No. 1897): refrigerators, washers, TVs, air conditioners, computers, water heaters and phones exit the national subsidy list; funds shift to NEV purchases, home safety/ageing retrofits and cleaning robots, and coal-to-gas boiler swaps in the north"
+    },
+    {
+     "date": "2027-01-01",
+     "change": "2027-01-01起执行：六类家电及数码产品不在2027年全国统一补贴清单（中国政府网12-28原文确认）",
+     "text_en": "Effective Jan 1, 2027: six appliance categories and digital products are not on the 2027 national subsidy list (confirmed in the gov.cn full text of Dec 28)"
+    }
+   ]
+  },
+  {
+   "id": "evt-us-refined-copper-232-2027",
+   "title": "美国Section 232精炼铜关税15%生效（2028年升至30%）",
+   "title_en": "US Section 232 refined copper tariff of 15% takes effect (rising to 30% in 2028)",
+   "status": "已生效",
+   "timeline": [
+    {
+     "date": "2027-01-01",
+     "change": "白宫12-30签署Section 232公告、12-31发布Fact Sheet：进口精炼铜及铜合金15%从价关税2027-01-01生效、2028-01-01升至30%；沪铜主力12-31收98,950元/吨涨8.18%，SMM现货1#电解铜均价101,235元/吨涨3.93%",
+     "text_en": "The White House signed the Section 232 proclamation on Dec 30 and published the Fact Sheet on Dec 31: a 15% ad valorem tariff on imported refined copper and copper alloys takes effect Jan 1, 2027, rising to 30% on Jan 1, 2028; SHFE most-traded copper closed Dec 31 at 98,950 yuan/t, up 8.18%, and SMM spot #1 copper averaged 101,235 yuan/t, up 3.93%"
     }
    ]
   }
