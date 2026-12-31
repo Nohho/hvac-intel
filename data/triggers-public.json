@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "as_of": "2026-12-31",
+ "generated_for": "2026-12-31",
+ "triggers": [
+  {
+   "id": "r32-65000-stockup",
+   "name_zh": "华东 R32 突破 65,000 备货提醒",
+   "name_en": "R32 breaks 65,000 - stock-up alert",
+   "caliber_zh": "华东现货与百川市场价双口径，任一达到 65,000 元/吨并站稳即触发",
+   "caliber_en": "East-China spot or Baichuan market price: either holding at CNY 65,000/t triggers",
+   "current": "百川 66,000（2026-12-11）；华东现货 64,000（2026-12-28）",
+   "current_date": "2026-12-28",
+   "status": "triggered",
+   "triggered_on": "2026-12-25"
+  },
+  {
+   "id": "chp-table-stale-21d",
+   "name_zh": "ChemPriceHub 价表停更超 21 天点名",
+   "name_en": "ChemPriceHub table stale >21d - callout",
+   "caliber_zh": "ChemPriceHub 最新价表发布超 21 天未更新即点名",
+   "caliber_en": "Named once the latest ChemPriceHub price table is over 21 days old",
+   "current": "28 天",
+   "current_date": "2026-12-31",
+   "status": "triggered",
+   "triggered_on": "2026-12-25"
+  },
+  {
+   "id": "chp-table-sunset-20270131",
+   "name_zh": "ChemPriceHub 价表日落判定（2027-01-31）",
+   "name_en": "ChemPriceHub table sunset decision 2027-01-31",
+   "caliber_zh": "2027-01-31 判定：源站未恢复 10 品周均价表则撤表、改散文周关键数",
+   "caliber_en": "Decision on 2027-01-31: retire the table if the 10-product weekly table has not resumed",
+   "current": "尚未恢复（散文周最新 2026-12-18–12-24，R410A 周均价 56500 元/吨）",
+   "current_date": "2026-12-31",
+   "status": "watching",
+   "triggered_on": null
+  },
+  {
+   "id": "fu-spot-spread-watch",
+   "name_zh": "企业报价—华东现货价差观察",
+   "name_en": "Supplier quotes vs East-China spot spread watch",
+   "caliber_zh": "无硬阈值：盯企业报价与华东现货的价差是否收敛",
+   "caliber_en": "No hard threshold: watch whether the supplier-quote vs spot spread converges",
+   "current": "价差 3,500（企业报价 68,000 @2026-12-29 − 华东现货上沿 64,500 @2026-12-24）",
+   "current_date": "2026-12-29",
+   "status": "watching",
+   "triggered_on": null
+  },
+  {
+   "id": "tierb-downgrade-28d",
+   "name_zh": "Tier B 批次连续两轮零命中降级",
+   "name_en": "Tier B batch downgrade after two zero-hit rounds",
+   "caliber_zh": "Tier B 同一批次连续两轮（28 天）零命中即降为月度轮查",
+   "caliber_en": "A Tier B batch with zero hits in two straight rounds (28 days) drops to monthly rotation",
+   "current": "待判定：逐批 命中 历史未汇总成表",
+   "current_date": "2026-12-29",
+   "status": "pending",
+   "triggered_on": null
+  },
+  {
+   "id": "gate-ledger-3x-review",
+   "name_zh": "门禁一周拦截 ≥3 次提规则调整",
+   "name_en": "Gate blocked >=3x/week - propose rule change",
+   "caliber_zh": "同一检查项一周内拦截 3 次以上即复盘规则是否要调整",
+   "caliber_en": "Any check blocking 3+ times in a week triggers a rule review",
+   "current": "待判定：台账 2026-12-27 才接入，不足一周数据",
+   "current_date": "2026-12-29",
+   "status": "pending",
+   "triggered_on": null
+  }
+ ]
+}
