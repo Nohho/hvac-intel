@@ -1,53 +1,16 @@
 {
  "generated_for": "2027-01-02",
  "updated": "2027-01-02",
- "en_pending": true,
+ "en_pending": false,
  "en_stats": {
   "warn_total": 36,
-  "warn_filled": 0,
+  "warn_filled": 36,
   "block_total": 313,
-  "block_filled": 277,
-  "warn_sourceless": 36,
-  "block_sourceless": 36
+  "block_filled": 313,
+  "warn_sourceless": 0,
+  "block_sourceless": 0
  },
- "en_sourceless": [
-  "status aluminum-fin-stock 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
-  "status ball-valves 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status bearings-springs 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status communication-modules 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status connectors-harnesses 2027-01-02 detail: TE全球价格调整2027-01-04实施倒计时2天，统一幅度仍未披露",
-  "status control-valves 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status copper-silver 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
-  "status copper-silver 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
-  "status e-coat-electrocoating 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status extrusions-aluminum 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
-  "status fabrications-assemblies-copper 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
-  "status fittings-copper 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
-  "status frame-plate 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status heat-exchangers-cold-plates 2027-01-02 detail: 排查无异常：板式换热器、漏液检测、流量计、水质分析窗口内无涨价/缺货/交期异常",
-  "status hot-roll-steel-coil-sheet 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
-  "status igbt-modules 2027-01-02 detail: ST/NXP/瑞萨调价已于01-01生效进入执行，公开口径仍无统一涨幅与料号清单",
-  "status intrusion-sensors 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status magnetic-bearings 2027-01-02 detail: Schaeffler轴承涨价至多6%已生效；其余电机/风机/水泵/传感器窗口内无",
-  "status memory 2027-01-02 detail: TrendForce 12-29：2027Q1一般型DRAM合约价环比+3%–8",
-  "status microchannel 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status nylon-resin 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status pcb-boards 2027-01-02 detail: 建滔12-28涨价通知执行中：FR-4全系+10%、半固化片厚布+10%/薄布+",
-  "status plate-steel 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
-  "status power-devices 2027-01-02 detail: ST/NXP/瑞萨调价已于01-01生效进入执行，公开口径仍无统一涨幅与料号清单",
-  "status refrigerant 2027-01-02 detail: 华东现货持平：R32 63,500–64,500元/吨（ChemPriceHub",
-  "status refrigerant-oil 2027-01-02 detail: 排查无异常：窗口内无制冷剂油涨价/缺料动态",
-  "status relief-safety-valves 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status reversing-valves 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status shell-tube 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status solenoid-valves 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status steel-expanded-perforated-wire-mesh 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status tube-fin-coils 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-  "status tube-lw-coil-igt-or-smooth-copper 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
-  "status tube-technical-copper 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
-  "status uncategorized-drive-components 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status washer 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic"
- ],
+ "en_sourceless": [],
  "sole_snapshot_date": "2026-10-04",
  "categories": [
   {
@@ -150,7 +113,7 @@
      "label_zh": "期货现货背离",
      "label_en": "Update",
      "value_zh": "12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A00铝现货收17,850元/吨跌340元、九连跌破18,000元/吨；螺纹钢主力收2,946元/吨涨0.20%；沪银主力收10,113元/千克涨2.15%",
-     "value_en": null,
+     "value_en": "Dec 31 futures-spot divergence: SHFE aluminum main contract closed at CNY 18,070/t, up 1.23%, SMM A00 aluminum spot closed at CNY 17,850/t, down CNY 340, a ninth consecutive fall below CNY 18,000/t; rebar main contract closed at CNY 2,946/t, up 0.20%; SHFE silver main contract closed at CNY 10,113/kg, up 2.15%",
      "date": "2027-01-02"
     },
     {
@@ -432,7 +395,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -461,7 +424,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -672,7 +635,7 @@
    "name_en": "Capacitors",
    "kind": "base",
    "status_line_zh": "在册预警 2 条，最紧一条：MLCC 1Q27合约价底定、龙头控量优先AI与长约，节点 2027-03-31（剩 88 天）。按节点推进，节点前完成备选与锁量确认。",
-   "status_line_en": "2 active warning(s); nearest milestone 2027-03-31 (88 days left). Progress by milestone: confirm alternates and volume locks ahead of the date.",
+   "status_line_en": "2 active warning(s); most urgent: MLCC 1Q27 contract prices settled; leaders ration supply, prioritise AI and long-term contracts; milestone 2027-03-31 (88 days left). Progress by milestone: confirm alternates and volume locks ahead of the date.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -701,26 +664,26 @@
     {
      "id": "warn-20270102-01",
      "title": "MLCC 1Q27合约价底定、龙头控量优先AI与长约",
-     "title_en": null,
+     "title_en": "MLCC 1Q27 contract prices settled; leaders ration supply, prioritise AI and long-term contracts",
      "urgency": "高",
      "deadline": "2027-03-31",
      "deadline_kind": "action",
      "days_left": 88,
      "action": "Q1合约按新底定价逐单落单，高容/AI规MLCC优先锁长约与分配、勿等消费规现货松动信号放松高阶料锁定；消费规可按现货转弱议价。",
-     "action_en": null,
+     "action_en": "Place Q1 orders contract by contract at the new settled prices; lock long-term contracts and allocation for high-capacitance / AI-grade MLCC first, do not relax high-end locking on signs of consumer-grade spot softening; consumer grades can be negotiated as spot weakens.",
      "source": "TrendForce",
      "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html"
     },
     {
      "id": "warn-20270102-46",
      "title": "村田MLCC订单远超产能、万亿日元扩产",
-     "title_en": null,
+     "title_en": "Murata MLCC orders far exceed capacity; trillion-yen expansion",
      "urgency": "高",
      "deadline": "2028-03-31",
      "deadline_kind": "eol",
      "days_left": 454,
      "action": "高容 MLCC 锁定 2027 年分配、核查村田停产清单；1月调涨落地前完成一季度锁价，通用料现货松动只作议价筹码、不放松高阶料分配。",
-     "action_en": null,
+     "action_en": "Lock 2027 allocation for high-capacitance MLCC, check the Murata discontinuation list; complete Q1 price locks before the January increase lands, use standard-grade spot softening only as leverage, do not relax high-end allocation.",
      "source": "路透",
      "url": "https://srnnews.com/worlds-top-capacitor-maker-murata-races-to-meet-ai-data-centre-demand-ceo-says/"
     }
@@ -1010,7 +973,7 @@
    "name_en": "Circuit Breakers",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：自动化电气件1月调价簇成形、变频器涨5%-20%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: January automation/electrical price-adjustment cluster formed; drives +5%-20%; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -1039,13 +1002,13 @@
     {
      "id": "warn-20270102-04",
      "title": "自动化电气件1月调价簇成形、变频器涨5%-20%",
-     "title_en": null,
+     "title_en": "January automation/electrical price-adjustment cluster formed; drives +5%-20%",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，Q1新签订单逐单按新价核对，存量订单书面确认保价以订单日还是交付节点为准；交付超90天订单确认是否重新审价。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: check every Q1 order signed from now against the new prices line by line, confirm in writing whether existing orders are price-protected by order date or delivery milestone; for orders delivering beyond 90 days, confirm whether re-pricing applies.",
      "source": "传动网/MIR睿工业",
      "url": "https://www.chuandong.com/news/news268756.html"
     }
@@ -1075,7 +1038,7 @@
    "name_en": "Circuit Breakers & Contactors",
    "kind": "ee",
    "status_line_zh": "在册预警 2 条，最紧一条：西门子列表价调整生效日11-01，2026-12-31 前须处理（剩 -2 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "2 active warning(s); nearest action deadline 2026-12-31 (-2 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "2 active warning(s); most urgent: Siemens list-price adjustment effective date Nov 01; action due by 2026-12-31 (-2 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -1104,26 +1067,26 @@
     {
      "id": "warn-20270102-28",
      "title": "西门子列表价调整生效日11-01",
-     "title_en": null,
+     "title_en": "Siemens list-price adjustment effective date Nov 01",
      "urgency": "中",
      "deadline": "2026-12-31",
      "deadline_kind": "action",
      "days_left": -2,
      "action": "核查在途西门子工控/配电订单提货安排，12-31前完成未提货订单提货。",
-     "action_en": null,
+     "action_en": "Check pickup arrangements for in-transit Siemens industrial-control / distribution orders, complete pickup of uncollected orders before Dec 31.",
      "source": "",
      "url": ""
     },
     {
      "id": "warn-20270102-29",
      "title": "ABB低压电气2027-02-01拟涨价",
-     "title_en": null,
+     "title_en": "ABB low-voltage electricals propose increase on 2027-02-01",
      "urgency": "低",
      "deadline": "2027-02-01",
      "deadline_kind": "action",
      "days_left": 30,
      "action": "向ABB中国区核实2027年价格政策是否同步，提前锁定2027年Q1报价有效期。",
-     "action_en": null,
+     "action_en": "Check with ABB China whether the 2027 price policy is synchronised, lock 2027Q1 quote validity early.",
      "source": "",
      "url": ""
     }
@@ -1311,7 +1274,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -1463,7 +1426,7 @@
      "label_zh": "调价临近",
      "label_en": "Update",
      "value_zh": "TE全球价格调整2027-01-04实施倒计时2天，统一幅度仍未披露",
-     "value_en": null,
+     "value_en": "TE global price adjustment to be implemented on 2027-01-04, 2 days away; the uniform magnitude is still undisclosed",
      "date": "2027-01-02"
     },
     {
@@ -1507,7 +1470,7 @@
    "name_en": "Contactors",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：自动化电气件1月调价簇成形、变频器涨5%-20%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: January automation/electrical price-adjustment cluster formed; drives +5%-20%; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -1536,13 +1499,13 @@
     {
      "id": "warn-20270102-04",
      "title": "自动化电气件1月调价簇成形、变频器涨5%-20%",
-     "title_en": null,
+     "title_en": "January automation/electrical price-adjustment cluster formed; drives +5%-20%",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，Q1新签订单逐单按新价核对，存量订单书面确认保价以订单日还是交付节点为准；交付超90天订单确认是否重新审价。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: check every Q1 order signed from now against the new prices line by line, confirm in writing whether existing orders are price-protected by order date or delivery milestone; for orders delivering beyond 90 days, confirm whether re-pricing applies.",
      "source": "传动网/MIR睿工业",
      "url": "https://www.chuandong.com/news/news268756.html"
     }
@@ -1572,14 +1535,14 @@
    "name_en": "Control Valves",
    "kind": "base",
    "status_line_zh": "在册预警 3 条，最紧一条：钢板与保温/阀门/涂料 12 月涨价潮，2027-01-03 前须处理（剩 1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "3 active warning(s); nearest action deadline 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "3 active warning(s); most urgent: December price-increase wave in steel plate, insulation / valves / coatings; action due by 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -1601,39 +1564,39 @@
     {
      "id": "warn-20270102-20",
      "title": "钢板与保温/阀门/涂料 12 月涨价潮",
-     "title_en": null,
+     "title_en": "December price-increase wave in steel plate, insulation / valves / coatings",
      "urgency": "中",
      "deadline": "2027-01-03",
      "deadline_kind": "action",
      "days_left": 1,
      "action": "结构钢/钣金、保温材料与管材阀门料号核查库存覆盖，板材订单确认 12 月订货是否已提交。",
-     "action_en": null,
+     "action_en": "Check inventory coverage for structural steel / sheet metal, insulation materials and pipe/valve part numbers, confirm whether December plate orders have been submitted.",
      "source": "",
      "url": ""
     },
     {
      "id": "warn-20270102-15",
      "title": "空调排产内销大降、出口撑量",
-     "title_en": null,
+     "title_en": "Air-conditioner production schedules: domestic sales down sharply, exports carry volume",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "配套供应商按出口机型规格与认证排产，内销机型控制备料；2027年1月内销排产同比-28%，盯国补接续、渠道库存与能效新国标再定一季度备料量。",
-     "action_en": null,
+     "action_en": "Supporting suppliers schedule by export-model specifications and certifications, control stocking for domestic models; January 2027 domestic production schedule -28% YoY, set Q1 stocking after watching national-subsidy follow-up, channel inventory and the new energy-efficiency standard.",
      "source": "",
      "url": ""
     },
     {
      "id": "warn-20270102-42",
      "title": "美国 12 月阀门管件涨价、钢管第三轮 +100 美元/吨",
-     "title_en": null,
+     "title_en": "US December valve and fitting increases; steel pipe third round +USD 100/t",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查北美在途阀门、包装与线束订单新单价，12 月订货确认是否已按新价锁定。",
-     "action_en": null,
+     "action_en": "Check new prices on North America in-transit valve, packaging and harness orders, confirm whether December orders were locked at new prices.",
      "source": "",
      "url": ""
     }
@@ -1728,7 +1691,7 @@
    "name_en": "Copper & Silver",
    "kind": "base",
    "status_line_zh": "在册预警 2 条，最紧一条：美国精炼铜232关税15%生效、沪铜涨8.18%收98,950元/吨，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "2 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "2 active warning(s); most urgent: US refined copper Section 232 tariff of 15% in force; SHFE copper +8.18% to CNY 98,950/t; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": {
     "charts": [
      {
@@ -1756,14 +1719,14 @@
      "label_zh": "价格上涨",
      "label_en": "Price up",
      "value_zh": "LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元）；沪铜主力12-31收98,950元/吨、SMM现货1#电解铜均价101,235元/吨（昨日期已报口径，01-01元旦休市无新数据）；CBP 12-31发布关税实施指引、COMEX对LME溢价扩至约889–1,200美元/吨",
-     "value_en": null,
+     "value_en": "LME official cash settlement on Dec 31 was USD 12,280/t (+USD 295 vs Dec 30); SHFE copper main contract closed Dec 31 at CNY 98,950/t, SMM spot 1# electrolytic copper averaged CNY 101,235/t (basis reported yesterday; no new data on Jan 01, New Year holiday closure); CBP issued tariff implementation guidance on Dec 31, and the COMEX premium over LME widened to about USD 889-1,200/t",
      "date": "2027-01-02"
     },
     {
      "label_zh": "期货现货背离",
      "label_en": "Update",
      "value_zh": "12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A00铝现货收17,850元/吨跌340元、九连跌破18,000元/吨；螺纹钢主力收2,946元/吨涨0.20%；沪银主力收10,113元/千克涨2.15%",
-     "value_en": null,
+     "value_en": "Dec 31 futures-spot divergence: SHFE aluminum main contract closed at CNY 18,070/t, up 1.23%, SMM A00 aluminum spot closed at CNY 17,850/t, down CNY 340, a ninth consecutive fall below CNY 18,000/t; rebar main contract closed at CNY 2,946/t, up 0.20%; SHFE silver main contract closed at CNY 10,113/kg, up 2.15%",
      "date": "2027-01-02"
     },
     {
@@ -1778,26 +1741,26 @@
     {
      "id": "warn-20270102-02",
      "title": "美国精炼铜232关税15%生效、沪铜涨8.18%收98,950元/吨",
-     "title_en": null,
+     "title_en": "US refined copper Section 232 tariff of 15% in force; SHFE copper +8.18% to CNY 98,950/t",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "铜材与整机报价即刻按关税后成本重核；核查铜管、翅片、电机绕组库存覆盖与1月合约成本，近月用量优先锁价，美国基地涉精炼铜进口的料号逐单核对原产地与入境时点，并按CBP指引核对熔炼国/铸造国申报与保税区入区口径。",
-     "action_en": null,
+     "action_en": "Re-price copper materials and unit quotes on post-tariff costs immediately; check inventory coverage for copper tube, fins and motor windings and January contract costs, lock prices for near-month usage first, check origin and entry timing order by order for part numbers involving refined-copper imports at US bases, and check smelting-country / casting-country declarations and bonded-zone entry treatment against CBP guidance.",
      "source": "白宫 Fact Sheet",
      "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
     },
     {
      "id": "warn-20270102-11",
      "title": "中美贸易休兵延至2027-07-10、实施公告待发布",
-     "title_en": null,
+     "title_en": "China-US trade truce extended to 2027-07-10; implementation notices pending",
      "urgency": "中",
      "deadline": "2027-01-09",
      "deadline_kind": "action",
      "days_left": 7,
      "action": "301排除、海事费、稀土与关联企业规则暂停的实施公告发布前，仍按2027-01-09/01-10原到期日保留订舱与许可缓冲；公告落地后再放宽排产。",
-     "action_en": null,
+     "action_en": "Before implementation notices on the Section 301 exclusions, maritime fees, rare earths and the affiliated-enterprise rules suspension are published, keep booking and licence buffers against the original 2027-01-09 / 01-10 expiry dates; relax scheduling only after the notices land.",
      "source": "CargoCompass",
      "url": "https://www.cargocompass.eu/news/us-section-301-china-exclusions-expire-9-january-no-extension-yet/"
     }
@@ -1964,7 +1927,7 @@
    "name_en": "Diode",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：二极管交期拉至40周以上，未设明确节点。持续跟踪，纳入常规采购评审。",
-   "status_line_en": "1 active warning(s); no set deadline on the most urgent one. Keep tracking and cover it in the regular procurement review.",
+   "status_line_en": "1 active warning(s); most urgent: Diode lead times stretch past 40 weeks; no set deadline. Keep tracking and cover it in the regular procurement review.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -1979,13 +1942,13 @@
     {
      "id": "warn-20270102-35",
      "title": "二极管交期拉至40周以上",
-     "title_en": null,
+     "title_en": "Diode lead times stretch past 40 weeks",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查二极管与分立器件料号交期与库存覆盖，2027年Q1前完成锁价谈判，启动第二来源。",
-     "action_en": null,
+     "action_en": "Check lead times and inventory coverage for diode and discrete part numbers, complete price-lock talks before 2027Q1, start second sources.",
      "source": "",
      "url": ""
     }
@@ -2109,7 +2072,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -2138,7 +2101,7 @@
      "label_zh": "期货现货背离",
      "label_en": "Update",
      "value_zh": "12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A00铝现货收17,850元/吨跌340元、九连跌破18,000元/吨；螺纹钢主力收2,946元/吨涨0.20%；沪银主力收10,113元/千克涨2.15%",
-     "value_en": null,
+     "value_en": "Dec 31 futures-spot divergence: SHFE aluminum main contract closed at CNY 18,070/t, up 1.23%, SMM A00 aluminum spot closed at CNY 17,850/t, down CNY 340, a ninth consecutive fall below CNY 18,000/t; rebar main contract closed at CNY 2,946/t, up 0.20%; SHFE silver main contract closed at CNY 10,113/kg, up 2.15%",
      "date": "2027-01-02"
     },
     {
@@ -2218,7 +2181,7 @@
      "label_zh": "价格上涨",
      "label_en": "Price up",
      "value_zh": "LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元）；沪铜主力12-31收98,950元/吨、SMM现货1#电解铜均价101,235元/吨（昨日期已报口径，01-01元旦休市无新数据）；CBP 12-31发布关税实施指引、COMEX对LME溢价扩至约889–1,200美元/吨",
-     "value_en": null,
+     "value_en": "LME official cash settlement on Dec 31 was USD 12,280/t (+USD 295 vs Dec 30); SHFE copper main contract closed Dec 31 at CNY 98,950/t, SMM spot 1# electrolytic copper averaged CNY 101,235/t (basis reported yesterday; no new data on Jan 01, New Year holiday closure); CBP issued tariff implementation guidance on Dec 31, and the COMEX premium over LME widened to about USD 889-1,200/t",
      "date": "2027-01-02"
     },
     {
@@ -2596,7 +2559,7 @@
      "label_zh": "价格上涨",
      "label_en": "Price up",
      "value_zh": "LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元）；沪铜主力12-31收98,950元/吨、SMM现货1#电解铜均价101,235元/吨（昨日期已报口径，01-01元旦休市无新数据）；CBP 12-31发布关税实施指引、COMEX对LME溢价扩至约889–1,200美元/吨",
-     "value_en": null,
+     "value_en": "LME official cash settlement on Dec 31 was USD 12,280/t (+USD 295 vs Dec 30); SHFE copper main contract closed Dec 31 at CNY 98,950/t, SMM spot 1# electrolytic copper averaged CNY 101,235/t (basis reported yesterday; no new data on Jan 01, New Year holiday closure); CBP issued tariff implementation guidance on Dec 31, and the COMEX premium over LME widened to about USD 889-1,200/t",
      "date": "2027-01-02"
     },
     {
@@ -2690,7 +2653,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -2922,7 +2885,7 @@
    "name_en": "Heat Exchangers & Cold Plates",
    "kind": "ee",
    "status_line_zh": "在册预警 1 条，最紧一条：特灵67.5亿美元收购BAC、排热资产被整机厂锁定，最近节点 2027-06-30（剩 179 天）。暂无临近节点，持续跟踪，纳入常规采购评审。",
-   "status_line_en": "1 active warning(s); next milestone 2027-06-30 (179 days left). No near-term deadline; keep tracking and cover it in the regular procurement review.",
+   "status_line_en": "1 active warning(s); most urgent: Trane acquires BAC for USD 6.75 billion; heat-rejection assets locked up by an OEM; next milestone 2027-06-30 (179 days left). No near-term deadline; keep tracking and cover it in the regular procurement review.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -2936,7 +2899,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：板式换热器、漏液检测、流量计、水质分析窗口内无涨价/缺货/交期异常",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price, shortage or lead-time anomalies for plate heat exchangers, leak detection, flow meters or water-quality analysis in the window",
      "date": "2027-01-02"
     },
     {
@@ -2951,13 +2914,13 @@
     {
      "id": "warn-20270102-45",
      "title": "特灵67.5亿美元收购BAC、排热资产被整机厂锁定",
-     "title_en": null,
+     "title_en": "Trane acquires BAC for USD 6.75 billion; heat-rejection assets locked up by an OEM",
      "urgency": "中",
      "deadline": "2027-06-30",
      "deadline_kind": "action",
      "days_left": 179,
      "action": "核查冷却塔/干冷器在途订单与第二来源，2027年二季度交割前锁定排热设备产能与报价有效期；评估特灵系整机打包对独立采购议价的影响。",
-     "action_en": null,
+     "action_en": "Check in-transit cooling-tower / dry-cooler orders and second sources, lock heat-rejection capacity and quote validity before the Q2 2027 close; assess the effect of Trane-group bundling on independent-procurement leverage.",
      "source": "Trane Technologies",
      "url": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-to-Acquire-Baltimore-Aircoil-Company-Expanding-Leadership-in-Comprehensive-Thermal-Management-Solutions-for-Commercial-Industrial-and-Data-Center-Markets/default.aspx"
     }
@@ -3052,7 +3015,7 @@
      "label_zh": "期货现货背离",
      "label_en": "Update",
      "value_zh": "12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A00铝现货收17,850元/吨跌340元、九连跌破18,000元/吨；螺纹钢主力收2,946元/吨涨0.20%；沪银主力收10,113元/千克涨2.15%",
-     "value_en": null,
+     "value_en": "Dec 31 futures-spot divergence: SHFE aluminum main contract closed at CNY 18,070/t, up 1.23%, SMM A00 aluminum spot closed at CNY 17,850/t, down CNY 340, a ninth consecutive fall below CNY 18,000/t; rebar main contract closed at CNY 2,946/t, up 0.20%; SHFE silver main contract closed at CNY 10,113/kg, up 2.15%",
      "date": "2027-01-02"
     },
     {
@@ -3132,7 +3095,7 @@
    "name_en": "IGBT Modules",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：ST/NXP/瑞萨2027-01-01调价潮确认，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: ST / NXP / Renesas price-adjustment wave confirmed for 2027-01-01; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -3153,7 +3116,7 @@
      "label_zh": "涨价生效",
      "label_en": "Update",
      "value_zh": "ST/NXP/瑞萨调价已于01-01生效进入执行，公开口径仍无统一涨幅与料号清单，须按具体料号书面确认；英飞凌/安森美窗口内无新涨价函，交期口径不变（IGBT 14–52周）",
-     "value_en": null,
+     "value_en": "ST / NXP / Renesas price adjustments took effect on Jan 01 and are in execution; public readings still give no uniform increase or part-number list, so confirmation must be obtained in writing by specific part number; no new price-increase letters from Infineon or onsemi in the window, lead-time reading unchanged (IGBT 14-52 weeks)",
      "date": "2027-01-02"
     }
    ],
@@ -3161,13 +3124,13 @@
     {
      "id": "warn-20270102-09",
      "title": "ST/NXP/瑞萨2027-01-01调价潮确认",
-     "title_en": null,
+     "title_en": "ST / NXP / Renesas price-adjustment wave confirmed for 2027-01-01",
      "urgency": "中",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，与三家及分销商按具体料号书面确认新价与涨幅（公开口径无涨幅），核查2027Q1料号覆盖与替代方案。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: confirm new prices and increase ranges in writing with all three and distributors by part number (no increase range in public statements), check 2027Q1 part-number coverage and alternatives.",
      "source": "Torchip",
      "url": "https://torchip.com.cn/semiconductor-price-increases-early-2027/"
     }
@@ -3319,7 +3282,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -3573,7 +3536,7 @@
    "name_en": "Liquid Paint, Pre-Paint & Primers",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：钢板与保温/阀门/涂料 12 月涨价潮，2027-01-03 前须处理（剩 1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: December price-increase wave in steel plate, insulation / valves / coatings; action due by 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -3588,13 +3551,13 @@
     {
      "id": "warn-20270102-20",
      "title": "钢板与保温/阀门/涂料 12 月涨价潮",
-     "title_en": null,
+     "title_en": "December price-increase wave in steel plate, insulation / valves / coatings",
      "urgency": "中",
      "deadline": "2027-01-03",
      "deadline_kind": "action",
      "days_left": 1,
      "action": "结构钢/钣金、保温材料与管材阀门料号核查库存覆盖，板材订单确认 12 月订货是否已提交。",
-     "action_en": null,
+     "action_en": "Check inventory coverage for structural steel / sheet metal, insulation materials and pipe/valve part numbers, confirm whether December plate orders have been submitted.",
      "source": "",
      "url": ""
     }
@@ -3724,7 +3687,7 @@
      "label_zh": "涨价生效",
      "label_en": "Update",
      "value_zh": "Schaeffler轴承涨价至多6%已生效；其余电机/风机/水泵/传感器窗口内无新函件",
-     "value_en": null,
+     "value_en": "Schaeffler bearing price increases of up to 6% are now effective; no new letters for other motors / fans / pumps / sensors in the window",
      "date": "2027-01-02"
     }
    ],
@@ -3746,7 +3709,7 @@
    "name_en": "Magnets",
    "kind": "base",
    "status_line_zh": "在册预警 2 条，最紧一条：稀土高位持稳、钕铁硼毛坯全线持平，未设明确节点。持续跟踪，纳入常规采购评审。",
-   "status_line_en": "2 active warning(s); no set deadline on the most urgent one. Keep tracking and cover it in the regular procurement review.",
+   "status_line_en": "2 active warning(s); most urgent: Rare earths hold high and steady; NdFeB blanks flat across the board; no set deadline. Keep tracking and cover it in the regular procurement review.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -3775,26 +3738,26 @@
     {
      "id": "warn-20270102-30",
      "title": "稀土高位持稳、钕铁硼毛坯全线持平",
-     "title_en": null,
+     "title_en": "Rare earths hold high and steady; NdFeB blanks flat across the board",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查磁钢/电机用稀土库存覆盖，近月用量分批锁价。",
-     "action_en": null,
+     "action_en": "Check inventory coverage of rare earths for magnet steel / motors, lock prices for near-month use in batches.",
      "source": "Mysteel",
      "url": "https://list1.mysteel.com/zhishi/xzjssjgxq68998.html"
     },
     {
      "id": "warn-20270102-37",
      "title": "稀土出口管制暂停延至 2027-01-10",
-     "title_en": null,
+     "title_en": "Rare-earth export-control suspension extended to 2027-01-10",
      "urgency": "低",
      "deadline": "2027-01-10",
      "deadline_kind": "action",
      "days_left": 8,
      "action": "按 2027-01-10 窗口排产涉稀土料号采购，仍向供应商核实许可状态与库存覆盖；盯 2027-01-10 前后新公告。",
-     "action_en": null,
+     "action_en": "Schedule purchases of rare-earth part numbers against the 2027-01-10 window, still check licence status and inventory coverage with suppliers; watch for new notices around 2027-01-10.",
      "source": "",
      "url": ""
     }
@@ -3881,14 +3844,14 @@
    "name_en": "Memory",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：存储分化进入新阶段：DDR5现货跌破合约价、合约价未跌，未设明确节点。持续跟踪，纳入常规采购评审。",
-   "status_line_en": "1 active warning(s); no set deadline on the most urgent one. Keep tracking and cover it in the regular procurement review.",
+   "status_line_en": "1 active warning(s); most urgent: Memory split enters a new phase: DDR5 spot below contract price, contract price not down; no set deadline. Keep tracking and cover it in the regular procurement review.",
    "price_series_ref": null,
    "status_block": [
     {
      "label_zh": "价格分化",
      "label_en": "Price divergence",
      "value_zh": "TrendForce 12-29：2027Q1一般型DRAM合约价环比+3%–8%、NAND合约价环比-3%–8%（预测口径），企业级SSD持平",
-     "value_en": null,
+     "value_en": "TrendForce Dec 29: 2027Q1 conventional DRAM contract prices +3%-8% QoQ, NAND contract prices -3%-8% QoQ (forecast basis), enterprise SSDs flat",
      "date": "2027-01-02"
     },
     {
@@ -3910,13 +3873,13 @@
     {
      "id": "warn-20270102-10",
      "title": "存储分化进入新阶段：DDR5现货跌破合约价、合约价未跌",
-     "title_en": null,
+     "title_en": "Memory split enters a new phase: DDR5 spot below contract price, contract price not down",
      "urgency": "高",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "服务器DRAM/HBM长协照旧提前锁定；消费级DRAM/NAND暂缓追高、按季度议价；现货跌破合约价可作议价筹码，但合约价未跌前不放松分配锁定。",
-     "action_en": null,
+     "action_en": "Keep locking server DRAM / HBM long contracts early; hold off chasing consumer DRAM / NAND, negotiate quarterly; spot below contract can be used as leverage, but do not relax allocation locking before contract prices fall.",
      "source": "钜亨网（转述BlockBeats）",
      "url": "https://news.cnyes.com/news/id/6705717"
     }
@@ -3981,7 +3944,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -4053,7 +4016,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -4315,7 +4278,7 @@
    "name_en": "PCB Boards",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：建滔CCL第九轮涨价12-28生效、FR-4再涨10%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: Kingboard CCL ninth price increase effective Dec 28; FR-4 +10% again; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -4336,7 +4299,7 @@
      "label_zh": "涨价生效",
      "label_en": "Update",
      "value_zh": "建滔12-28涨价通知执行中：FR-4全系+10%、半固化片厚布+10%/薄布+20%，即日接单执行",
-     "value_en": null,
+     "value_en": "Kingboard's Dec 28 price-increase notice is in execution: FR-4 full range +10%, prepreg +10% for heavy cloth / +20% for thin cloth, effective for orders taken immediately",
      "date": "2027-01-02"
     }
    ],
@@ -4344,13 +4307,13 @@
     {
      "id": "warn-20270102-05",
      "title": "建滔CCL第九轮涨价12-28生效、FR-4再涨10%",
-     "title_en": null,
+     "title_en": "Kingboard CCL ninth price increase effective Dec 28; FR-4 +10% again",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "核查家电与标准FR-4料号库存覆盖与在途订单，锁定2027Q1报价有效期与分配；玻纤布与半固化片长协覆盖至2027H1，备选料号启动再认证。",
-     "action_en": null,
+     "action_en": "Check inventory coverage and in-transit orders for appliance and standard FR-4 part numbers, lock 2027Q1 quote validity and allocation; extend long-term cover on glass-fiber cloth and prepreg to 2027H1, start re-qualification of alternative part numbers.",
      "source": "智通财经/富途",
      "url": "https://news.futunn.com/en/post/1008427729/kanematsu-laminate-s-stock-price-rises-as-the-company-announces"
     }
@@ -4532,14 +4495,14 @@
    "name_en": "Plate - Steel",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：钢板与保温/阀门/涂料 12 月涨价潮，2027-01-03 前须处理（剩 1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: December price-increase wave in steel plate, insulation / valves / coatings; action due by 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
      "label_zh": "期货现货背离",
      "label_en": "Update",
      "value_zh": "12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A00铝现货收17,850元/吨跌340元、九连跌破18,000元/吨；螺纹钢主力收2,946元/吨涨0.20%；沪银主力收10,113元/千克涨2.15%",
-     "value_en": null,
+     "value_en": "Dec 31 futures-spot divergence: SHFE aluminum main contract closed at CNY 18,070/t, up 1.23%, SMM A00 aluminum spot closed at CNY 17,850/t, down CNY 340, a ninth consecutive fall below CNY 18,000/t; rebar main contract closed at CNY 2,946/t, up 0.20%; SHFE silver main contract closed at CNY 10,113/kg, up 2.15%",
      "date": "2027-01-02"
     },
     {
@@ -4561,13 +4524,13 @@
     {
      "id": "warn-20270102-20",
      "title": "钢板与保温/阀门/涂料 12 月涨价潮",
-     "title_en": null,
+     "title_en": "December price-increase wave in steel plate, insulation / valves / coatings",
      "urgency": "中",
      "deadline": "2027-01-03",
      "deadline_kind": "action",
      "days_left": 1,
      "action": "结构钢/钣金、保温材料与管材阀门料号核查库存覆盖，板材订单确认 12 月订货是否已提交。",
-     "action_en": null,
+     "action_en": "Check inventory coverage for structural steel / sheet metal, insulation materials and pipe/valve part numbers, confirm whether December plate orders have been submitted.",
      "source": "",
      "url": ""
     }
@@ -4604,7 +4567,7 @@
    "name_en": "Power Devices",
    "kind": "ee",
    "status_line_zh": "在册预警 7 条，最紧一条：芯片出口管制法案无签名成法、罚款上限升至120万美元即时生效，节点 2027-03-02（剩 59 天）。按节点推进，节点前完成备选与锁量确认。",
-   "status_line_en": "7 active warning(s); nearest milestone 2027-03-02 (59 days left). Progress by milestone: confirm alternates and volume locks ahead of the date.",
+   "status_line_en": "7 active warning(s); most urgent: Chip export-control act becomes law without signature; penalty cap raised to USD 1.2 million, effective immediately; milestone 2027-03-02 (59 days left). Progress by milestone: confirm alternates and volume locks ahead of the date.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -4625,7 +4588,7 @@
      "label_zh": "涨价生效",
      "label_en": "Update",
      "value_zh": "ST/NXP/瑞萨调价已于01-01生效进入执行，公开口径仍无统一涨幅与料号清单，须按具体料号书面确认；英飞凌/安森美窗口内无新涨价函，交期口径不变（IGBT 14–52周）",
-     "value_en": null,
+     "value_en": "ST / NXP / Renesas price adjustments took effect on Jan 01 and are in execution; public readings still give no uniform increase or part-number list, so confirmation must be obtained in writing by specific part number; no new price-increase letters from Infineon or onsemi in the window, lead-time reading unchanged (IGBT 14-52 weeks)",
      "date": "2027-01-02"
     }
    ],
@@ -4633,91 +4596,91 @@
     {
      "id": "warn-20270102-03",
      "title": "芯片出口管制法案无签名成法、罚款上限升至120万美元即时生效",
-     "title_en": null,
+     "title_en": "Chip export-control act becomes law without signature; penalty cap raised to USD 1.2 million, effective immediately",
      "urgency": "高",
      "deadline": "2027-03-02",
      "deadline_kind": "action",
      "days_left": 59,
      "action": "核查在途AI芯片与服务器订单许可状态，TPP≥21,000或DRAM带宽≥6,500 GB/s的芯片按拒发许可口径排产，对华交付量按不超过对美交付量50%的上限预审；合规审查按罚款上限120万美元/交易额4倍与10年追诉期更新口径；盯BIS远程算力访问规则（成法后60天内）。",
-     "action_en": null,
+     "action_en": "Check licence status of in-transit AI chip and server orders; schedule production for chips at TPP >=21,000 or DRAM bandwidth >=6,500 GB/s on a licence-denial basis and pre-screen China deliveries against the 50%-of-US-deliveries cap; update compliance review to the USD 1.2 million / 4x transaction value penalty cap and 10-year look-back; watch for the BIS remote-computing-access rules (within 60 days of enactment).",
      "source": "Troutman Pepper Locke律所分析",
      "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
     },
     {
      "id": "warn-20270102-14",
      "title": "安森美功率器件交期逾50周、分配仅约七成",
-     "title_en": null,
+     "title_en": "onsemi power-device lead times over 50 weeks; allocation only about 70%",
      "urgency": "高",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查安森美/ST/英飞凌/TI料号交期与分配，2027年Q1前完成锁价谈判，启动第二来源与替代认证。",
-     "action_en": null,
+     "action_en": "Check lead times and allocation for onsemi / ST / Infineon / TI part numbers, complete price-lock talks before 2027Q1, start second sources and alternative qualification.",
      "source": "",
      "url": ""
     },
     {
      "id": "warn-20270102-09",
      "title": "ST/NXP/瑞萨2027-01-01调价潮确认",
-     "title_en": null,
+     "title_en": "ST / NXP / Renesas price-adjustment wave confirmed for 2027-01-01",
      "urgency": "中",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，与三家及分销商按具体料号书面确认新价与涨幅（公开口径无涨幅），核查2027Q1料号覆盖与替代方案。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: confirm new prices and increase ranges in writing with all three and distributors by part number (no increase range in public statements), check 2027Q1 part-number coverage and alternatives.",
      "source": "Torchip",
      "url": "https://torchip.com.cn/semiconductor-price-increases-early-2027/"
     },
     {
      "id": "warn-20270102-12",
      "title": "环球晶2027年硅晶圆产能售罄、长约价全涨",
-     "title_en": null,
+     "title_en": "GlobalWafers 2027 silicon-wafer capacity sold out; long-contract prices all up",
      "urgency": "中",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "向 MCU/模拟/功率器件供应商确认硅晶圆长约涨价向 2027Q1 料号的传导幅度与时点，年底前锁定报价有效期；8 吋成熟制程料号优先核查分配。",
-     "action_en": null,
+     "action_en": "Confirm with MCU / analog / power-device suppliers how far and when silicon-wafer long-contract increases pass through to 2027Q1 part numbers, lock quote validity before year-end; check allocation first for 8-inch mature-process part numbers.",
      "source": "工商时报",
      "url": "https://www.ctee.com.tw/news/20261222700054-439901"
     },
     {
      "id": "warn-20270102-43",
      "title": "BIS实体清单12-18生效、新增47个实体含12家中企",
-     "title_en": null,
+     "title_en": "BIS Entity List effective Dec 18; 47 entities added including 12 Chinese firms",
      "urgency": "中",
      "deadline": "2027-01-19",
      "deadline_kind": "action",
      "days_left": 17,
      "action": "逐单核查在途订单与客户是否涉清单实体，EAR管制物项出口/再出口按需许可且推定拒绝处理，在途货物例外至2027-01-19前完成清关安排。",
-     "action_en": null,
+     "action_en": "Check in-transit orders and customers order by order for listed entities, treat EAR-controlled exports / re-exports as licence-required with presumption of denial, complete customs arrangements for in-transit goods under the exception by 2027-01-19.",
      "source": "环球商财网",
      "url": "https://www.econews.cn/kjyw/202612/16723.html"
     },
     {
      "id": "warn-20270102-17",
      "title": "英伟达 10-Q 已压线提交、治理风险未除",
-     "title_en": null,
+     "title_en": "NVIDIA 10-Q filed at the deadline; governance risk not cleared",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "跟踪 12-17 Lutnick 听证会与监管调查进展；CDU/液冷订单排产按 AI 需求分化留缓冲，勿因单日涨跌调整长期产能规划。",
-     "action_en": null,
+     "action_en": "Track the Dec 17 Lutnick hearing and regulatory investigations; keep buffers in CDU / liquid-cooling order scheduling for diverging AI demand, do not adjust long-term capacity plans on single-day moves.",
      "source": "",
      "url": ""
     },
     {
      "id": "warn-20270102-24",
      "title": "欧盟双重用途清单更新11-20生效",
-     "title_en": null,
+     "title_en": "EU dual-use list update effective Nov 20",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查涉欧出口料号（高压功率半导体、数据中心芯片及制造设备）的许可状态与最终用途文件，按新清单重审合规。",
-     "action_en": null,
+     "action_en": "Check licence status and end-use documents for Europe-bound part numbers (high-voltage power semiconductors, data-center chips and manufacturing equipment), re-review compliance against the new list.",
      "source": "",
      "url": ""
     }
@@ -5036,7 +4999,7 @@
    "name_en": "Refrigerant",
    "kind": "base",
    "status_line_zh": "在册预警 2 条，最紧一条：制冷剂报价坚挺、价表停更30天，2027-01-04 前须处理（剩 2 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "2 active warning(s); nearest action deadline 2027-01-04 (2 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "2 active warning(s); most urgent: Refrigerant quotes firm; price table stalled for 30 days; action due by 2027-01-04 (2 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": {
     "charts": [
      {
@@ -5064,7 +5027,7 @@
      "label_zh": "供应紧张",
      "label_en": "Tight supply",
      "value_zh": "华东现货持平：R32 63,500–64,500元/吨（ChemPriceHub 12-25~31散文周确认与12-28区间一致）、R410A 56,000–57,000元/吨（12-28口径、散文周周均价56,500元/吨佐证持平）；氟务在线企业报价（出厂口径）12-31 R32报68,000元/吨（仅2家报价、样本薄，只作方向交叉）；ChemPriceHub 10品价表停更30天（最新价表周2026-11-27–12-03，最新散文周2026-12-18–12-24、R410A周均价56,500元/吨）；2027年度HFCs配额公示01-04截止",
-     "value_en": null,
+     "value_en": "East China spot flat: R32 CNY 63,500-64,500/t (ChemPriceHub Dec 25-31 prose week confirms consistency with the Dec 28 range), R410A CNY 56,000-57,000/t (Dec 28 basis; prose-week weekly average CNY 56,500/t corroborates flat); Fuwuzaixian corporate quotes (ex-works basis) on Dec 31 put R32 at CNY 68,000/t (only 2 quotes, thin sample, directional cross-check only); ChemPriceHub 10-product price table has been stalled for 30 days (latest price-table week 2026-11-27 to 12-03; latest prose week 2026-12-18 to 12-24, R410A weekly average CNY 56,500/t); public notice for the 2027 HFCs quota closes Jan 04",
      "date": "2027-01-02"
     },
     {
@@ -5093,26 +5056,26 @@
     {
      "id": "warn-20270102-07",
      "title": "制冷剂报价坚挺、价表停更30天",
-     "title_en": null,
+     "title_en": "Refrigerant quotes firm; price table stalled for 30 days",
      "urgency": "中",
      "deadline": "2027-01-04",
      "deadline_kind": "action",
      "days_left": 2,
      "action": "向巨化/三美等核实内贸新报价与长协价差，近月R32/R125/R134a用量提前锁量；2027Q1长协谈判盯签价是否站上6.7万元/吨，散单逐单核对、勿按报价上限追高。",
-     "action_en": null,
+     "action_en": "Check new domestic quotes and long-contract spreads with Juhua / Sanmei and others, lock volume early for near-month R32 / R125 / R134a use; in 2027Q1 long-contract talks watch whether signing prices hold above CNY 67,000/t, check spot orders one by one and do not chase quote ceilings.",
      "source": "ChemPriceHub",
      "url": "https://www.chempricehub.com/news/detail-downstream-pricecutting-sentiment-remains-strong-the-new-guideline-price-for-next-month-is-likely-to-59fboaa3.html"
     },
     {
      "id": "warn-20270102-08",
      "title": "2027年度HFCs配额公示至2027-01-04",
-     "title_en": null,
+     "title_en": "2027 HFC quota notice open until 2027-01-04",
      "urgency": "中",
      "deadline": "2027-01-04",
      "deadline_kind": "action",
      "days_left": 2,
      "action": "按生态环境部公示核对巨化/三美/东岳等2027年配额口径与自家采购品类对应关系，公示期内完成异议与口径确认；2027年锁量谈判以公示配额为锚。",
-     "action_en": null,
+     "action_en": "Check the 2027 production / import quota basis for Juhua / Sanmei / Dongyue and others against the Ministry of Ecology and Environment notice and map it to own purchase categories; complete objections and basis confirmation within the notice period; anchor 2027 volume-lock talks on the published quotas.",
      "source": "Roncool（引生态环境部公示）",
      "url": "https://www.roncool.com/insights/china-2027-ods-hfc-quota-allocation-public-notice"
     }
@@ -5170,7 +5133,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：窗口内无制冷剂油涨价/缺料动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no refrigeration-oil price-increase or shortage news in the window",
      "date": "2027-01-02"
     },
     {
@@ -5206,7 +5169,7 @@
    "name_en": "Relay",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：自动化电气件1月调价簇成形、变频器涨5%-20%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: January automation/electrical price-adjustment cluster formed; drives +5%-20%; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -5235,13 +5198,13 @@
     {
      "id": "warn-20270102-04",
      "title": "自动化电气件1月调价簇成形、变频器涨5%-20%",
-     "title_en": null,
+     "title_en": "January automation/electrical price-adjustment cluster formed; drives +5%-20%",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，Q1新签订单逐单按新价核对，存量订单书面确认保价以订单日还是交付节点为准；交付超90天订单确认是否重新审价。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: check every Q1 order signed from now against the new prices line by line, confirm in writing whether existing orders are price-protected by order date or delivery milestone; for orders delivering beyond 90 days, confirm whether re-pricing applies.",
      "source": "传动网/MIR睿工业",
      "url": "https://www.chuandong.com/news/news268756.html"
     }
@@ -5307,7 +5270,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -5416,7 +5379,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -5755,7 +5718,7 @@
    "name_en": "Seals",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：EPDM续征反倾销税5年、无烟煤232关税2027-01-11生效，2027-01-11 前须处理（剩 9 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-11 (9 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: EPDM anti-dumping duty extended 5 years; anthracite Section 232 tariff effective 2027-01-11; action due by 2027-01-11 (9 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -5770,13 +5733,13 @@
     {
      "id": "warn-20270102-13",
      "title": "EPDM续征反倾销税5年、无烟煤232关税2027-01-11生效",
-     "title_en": null,
+     "title_en": "EPDM anti-dumping duty extended 5 years; anthracite Section 232 tariff effective 2027-01-11",
      "urgency": "中",
      "deadline": "2027-01-11",
      "deadline_kind": "action",
      "days_left": 9,
      "action": "核查 EPDM 进口料源与国产/替代源覆盖，续征期内按进口料源被锁排产；美国基地钢制件（机柜/结构件）询价预留电弧炉钢成本传导，2027-01-11 前确认在途订单入境时点。",
-     "action_en": null,
+     "action_en": "Check EPDM import sources and domestic / alternative cover, schedule production on the basis that import sources stay locked during the extension; for US-base steel parts (cabinets / structural parts) reserve pass-through of electric-arc-furnace steel costs in quotes, confirm entry timing of in-transit orders before 2027-01-11.",
      "source": "商务部公告2026年第69号",
      "url": "https://swt.ln.gov.cn/swt/tzgg/2026122108492652339/index.shtml"
     }
@@ -6072,7 +6035,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -6238,7 +6201,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -6426,7 +6389,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -6622,7 +6585,7 @@
    "name_en": "Transformers & Instrument Transformers",
    "kind": "ee",
    "status_line_zh": "在册预警 1 条，最紧一条：电网瓶颈升级：PJM警告2027夏或受控停电，2027-01-06 前须处理（剩 4 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-06 (4 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: Grid bottleneck escalates: PJM warns of possible controlled outages in summer 2027; action due by 2027-01-06 (4 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -6637,13 +6600,13 @@
     {
      "id": "warn-20270102-19",
      "title": "电网瓶颈升级：PJM警告2027夏或受控停电",
-     "title_en": null,
+     "title_en": "Grid bottleneck escalates: PJM warns of possible controlled outages in summer 2027",
      "urgency": "高",
      "deadline": "2027-01-06",
      "deadline_kind": "action",
      "days_left": 4,
      "action": "数据中心与 HVAC 项目配电设备提前 12 个月以上锁定产能。",
-     "action_en": null,
+     "action_en": "Lock capacity for data-center and HVAC project distribution equipment more than 12 months ahead.",
      "source": "",
      "url": ""
     }
@@ -6766,7 +6729,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
-     "value_en": null,
+     "value_en": "Checked, no anomalies: no price-increase or shortage news from Sanhua, DunAn or Yinlun in the window",
      "date": "2027-01-02"
     },
     {
@@ -6824,7 +6787,7 @@
      "label_zh": "价格上涨",
      "label_en": "Price up",
      "value_zh": "LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元）；沪铜主力12-31收98,950元/吨、SMM现货1#电解铜均价101,235元/吨（昨日期已报口径，01-01元旦休市无新数据）；CBP 12-31发布关税实施指引、COMEX对LME溢价扩至约889–1,200美元/吨",
-     "value_en": null,
+     "value_en": "LME official cash settlement on Dec 31 was USD 12,280/t (+USD 295 vs Dec 30); SHFE copper main contract closed Dec 31 at CNY 98,950/t, SMM spot 1# electrolytic copper averaged CNY 101,235/t (basis reported yesterday; no new data on Jan 01, New Year holiday closure); CBP issued tariff implementation guidance on Dec 31, and the COMEX premium over LME widened to about USD 889-1,200/t",
      "date": "2027-01-02"
     },
     {
@@ -6853,7 +6816,7 @@
    "name_en": "Tube & Pipe",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：钢板与保温/阀门/涂料 12 月涨价潮，2027-01-03 前须处理（剩 1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: December price-increase wave in steel plate, insulation / valves / coatings; action due by 2027-01-03 (1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -6868,13 +6831,13 @@
     {
      "id": "warn-20270102-20",
      "title": "钢板与保温/阀门/涂料 12 月涨价潮",
-     "title_en": null,
+     "title_en": "December price-increase wave in steel plate, insulation / valves / coatings",
      "urgency": "中",
      "deadline": "2027-01-03",
      "deadline_kind": "action",
      "days_left": 1,
      "action": "结构钢/钣金、保温材料与管材阀门料号核查库存覆盖，板材订单确认 12 月订货是否已提交。",
-     "action_en": null,
+     "action_en": "Check inventory coverage for structural steel / sheet metal, insulation materials and pipe/valve part numbers, confirm whether December plate orders have been submitted.",
      "source": "",
      "url": ""
     }
@@ -6918,7 +6881,7 @@
      "label_zh": "价格上涨",
      "label_en": "Price up",
      "value_zh": "LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元）；沪铜主力12-31收98,950元/吨、SMM现货1#电解铜均价101,235元/吨（昨日期已报口径，01-01元旦休市无新数据）；CBP 12-31发布关税实施指引、COMEX对LME溢价扩至约889–1,200美元/吨",
-     "value_en": null,
+     "value_en": "LME official cash settlement on Dec 31 was USD 12,280/t (+USD 295 vs Dec 30); SHFE copper main contract closed Dec 31 at CNY 98,950/t, SMM spot 1# electrolytic copper averaged CNY 101,235/t (basis reported yesterday; no new data on Jan 01, New Year holiday closure); CBP issued tariff implementation guidance on Dec 31, and the COMEX premium over LME widened to about USD 889-1,200/t",
      "date": "2027-01-02"
     },
     {
@@ -7128,7 +7091,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -7527,7 +7490,7 @@
    "name_en": "Variable Speed Drives Low Voltage",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：自动化电气件1月调价簇成形、变频器涨5%-20%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: January automation/electrical price-adjustment cluster formed; drives +5%-20%; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -7556,13 +7519,13 @@
     {
      "id": "warn-20270102-04",
      "title": "自动化电气件1月调价簇成形、变频器涨5%-20%",
-     "title_en": null,
+     "title_en": "January automation/electrical price-adjustment cluster formed; drives +5%-20%",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，Q1新签订单逐单按新价核对，存量订单书面确认保价以订单日还是交付节点为准；交付超90天订单确认是否重新审价。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: check every Q1 order signed from now against the new prices line by line, confirm in writing whether existing orders are price-protected by order date or delivery milestone; for orders delivering beyond 90 days, confirm whether re-pricing applies.",
      "source": "传动网/MIR睿工业",
      "url": "https://www.chuandong.com/news/news268756.html"
     }
@@ -7592,7 +7555,7 @@
    "name_en": "Variable Speed Drives Medium Voltage",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：自动化电气件1月调价簇成形、变频器涨5%-20%，2027-01-01 前须处理（剩 -1 天）。建议本周内确认备选与锁量安排。",
-   "status_line_en": "1 active warning(s); nearest action deadline 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
+   "status_line_en": "1 active warning(s); most urgent: January automation/electrical price-adjustment cluster formed; drives +5%-20%; action due by 2027-01-01 (-1 days left). Act this week: confirm alternates and lock volumes.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -7621,13 +7584,13 @@
     {
      "id": "warn-20270102-04",
      "title": "自动化电气件1月调价簇成形、变频器涨5%-20%",
-     "title_en": null,
+     "title_en": "January automation/electrical price-adjustment cluster formed; drives +5%-20%",
      "urgency": "高",
      "deadline": "2027-01-01",
      "deadline_kind": "action",
      "days_left": -1,
      "action": "调价今日生效，Q1新签订单逐单按新价核对，存量订单书面确认保价以订单日还是交付节点为准；交付超90天订单确认是否重新审价。",
-     "action_en": null,
+     "action_en": "Adjustments take effect today: check every Q1 order signed from now against the new prices line by line, confirm in writing whether existing orders are price-protected by order date or delivery milestone; for orders delivering beyond 90 days, confirm whether re-pricing applies.",
      "source": "传动网/MIR睿工业",
      "url": "https://www.chuandong.com/news/news268756.html"
     }
@@ -7693,7 +7656,7 @@
      "label_zh": "排查无异常",
      "label_en": "Checked, normal",
      "value_zh": "Tier B第6批13项排查无实质异常：Ball Valves、Communication Modules、E-Coat (Electrocoating)、Frame & Plate、Intrusion Sensors、Nylon Resin、Relief - Safety Valves、Steel - Expanded, Perforated & Wire Mesh、Uncategorized Drive Components、Washer、轴承与弹簧、冷凝水排放组件、管路总成",
-     "value_en": null,
+     "value_en": "Tier B batch 6: 13 items checked, no material anomalies: Ball Valves, Communication Modules, E-Coat (Electrocoating), Frame & Plate, Intrusion Sensors, Nylon Resin, Relief - Safety Valves, Steel - Expanded, Perforated & Wire Mesh, Uncategorized Drive Components, Washer, Bearings & Springs, Condensate Drainage Components, Piping Assemblies",
      "date": "2027-01-02"
     }
    ],
@@ -7787,7 +7750,7 @@
    "name_en": "Wire Harness",
    "kind": "base",
    "status_line_zh": "在册预警 1 条，最紧一条：美国 12 月阀门管件涨价、钢管第三轮 +100 美元/吨，未设明确节点。持续跟踪，纳入常规采购评审。",
-   "status_line_en": "1 active warning(s); no set deadline on the most urgent one. Keep tracking and cover it in the regular procurement review.",
+   "status_line_en": "1 active warning(s); most urgent: US December valve and fitting increases; steel pipe third round +USD 100/t; no set deadline. Keep tracking and cover it in the regular procurement review.",
    "price_series_ref": null,
    "status_block": [
     {
@@ -7802,13 +7765,13 @@
     {
      "id": "warn-20270102-42",
      "title": "美国 12 月阀门管件涨价、钢管第三轮 +100 美元/吨",
-     "title_en": null,
+     "title_en": "US December valve and fitting increases; steel pipe third round +USD 100/t",
      "urgency": "中",
      "deadline": null,
      "deadline_kind": "action",
      "days_left": null,
      "action": "核查北美在途阀门、包装与线束订单新单价，12 月订货确认是否已按新价锁定。",
-     "action_en": null,
+     "action_en": "Check new prices on North America in-transit valve, packaging and harness orders, confirm whether December orders were locked at new prices.",
      "source": "",
      "url": ""
     }
