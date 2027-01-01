@@ -413,6 +413,11 @@
      "date": "2026-12-26",
      "change": "UBS分销监测截至12-05：MLCC单价指数四周涨3%、村田涨6%、三星电机库存量降10%",
      "text_en": "UBS distributor monitor to Dec 5: MLCC unit price index up 3% over four weeks, Murata up 6%, SEMCO inventory volume down 10%"
+    },
+    {
+     "date": "2027-01-02",
+     "change": "TrendForce 12-30：1Q27 MLCC合约价谈判底定，平盘至季增逾30%，龙头控量优先AI与长约客户、AI规库存不到2周，消费规现货转弱（12月跌幅抹去3Q26涨幅五成以上）",
+     "text_en": "TrendForce Dec 30: 1Q27 MLCC contract prices largely settled, flat to up over 30% QoQ, leaders shifting to volume control favoring AI and long-term customers with AI-grade inventory under two weeks, while consumer-grade spot weakened (December drop erasing over half of 3Q26 gains)"
     }
    ],
    "title": "MLCC 涨价潮（三环/三星电机）",
@@ -807,6 +812,11 @@
      "date": "2027-01-01",
      "change": "美国精炼铜232关税15%今日生效，沪铜12-31涨8.18%收98,950元/吨、现货均价101,235元/吨，铜价高位再获关税成本推力",
      "text_en": "US refined-copper Section 232 tariff of 15% took effect today; SHFE copper rose 8.18% on Dec 31 to close at 98,950 yuan/t with spot averaging 101,235 yuan/t"
+    },
+    {
+     "date": "2027-01-02",
+     "change": "LME铜官方现金结算价12-31收12,280美元/吨（Westmetall口径，较12-30 +295美元），3个月官方价12,100美元/吨，补齐昨日期仅有盘中价的缺口",
+     "text_en": "LME official cash settlement closed Dec 31 at $12,280/t (Westmetall, +$295 vs Dec 30) with the 3-month official price at $12,100/t, filling yesterday's intraday-only gap"
     }
    ],
    "title": "铜价历史高位",
@@ -6817,7 +6827,7 @@
    "id": "evt-us-chip-export-controls-act-2026",
    "title": "美国出口管制现代化法案S.6088将于2027-01-01自动成法",
    "title_en": "US Export Controls Modernization Act S.6088 awaiting signature",
-   "status": "已通知",
+   "status": "已生效",
    "timeline": [
     {
      "date": "2026-12-26",
@@ -6853,6 +6863,11 @@
      "date": "2027-01-01",
      "change": "定于2027-01-01美东时间自动成法：参院12-20一致通过、众院12-21以331–0通过，总统不签不否决；发稿时美国仍为12-31，尚无Public Law编号确认，状态维持已通知待成法确认",
      "text_en": "Set to become law automatically on Jan 1, 2027 ET: passed the Senate unanimously on Dec 20 and the House 331-0 on Dec 21, with the President neither signing nor vetoing; as of writing it was still Dec 31 in the US and no Public Law number was confirmed yet"
+    },
+    {
+     "date": "2027-01-02",
+     "change": "法案于2027-01-01前后无签名成法（成法日01-01与01-02两说并存、Public Law编号未确认）；逐案许可/拒发/国会通知与罚款上限120万美元、追诉期10年成法日起执行，BIS远程访问规则等60–150天节点未到期，状态更新为已生效",
+     "text_en": "The act became law without signature around Jan 1, 2027 (Jan 1 vs Jan 2 dating disputed, no Public Law number confirmed); case-by-case licensing, denial rules, congressional notice, the $1.2M penalty cap and 10-year lookback apply from enactment, while BIS remote-access rules remain due within 60-150 days; status updated to in effect"
     }
    ]
   },
@@ -6923,6 +6938,39 @@
      "date": "2027-01-01",
      "change": "白宫12-30签署Section 232公告、12-31发布Fact Sheet：进口精炼铜及铜合金15%从价关税2027-01-01生效、2028-01-01升至30%；沪铜主力12-31收98,950元/吨涨8.18%，SMM现货1#电解铜均价101,235元/吨涨3.93%",
      "text_en": "The White House signed the Section 232 proclamation on Dec 30 and published the Fact Sheet on Dec 31: a 15% ad valorem tariff on imported refined copper and copper alloys takes effect Jan 1, 2027, rising to 30% on Jan 1, 2028; SHFE most-traded copper closed Dec 31 at 98,950 yuan/t, up 8.18%, and SMM spot #1 copper averaged 101,235 yuan/t, up 3.93%"
+    },
+    {
+     "date": "2027-01-02",
+     "change": "关税执行细则落地：白宫公告确认税号9903.82.27覆盖精炼铜7403.11–19与铜合金7403.21–29、须申报熔炼/铸造国；CBP 12-31发布实施指引；COMEX对LME溢价扩至约889–1,200美元/吨；LME官方现金结算价12-31为12,280美元/吨",
+     "text_en": "Tariff implementation details landed: the proclamation confirms HTS 9903.82.27 covering refined copper 7403.11-19 and copper alloys 7403.21-29 with smelt/cast country declaration; CBP issued guidance on Dec 31; the COMEX-LME premium widened to about $889-1,200/t; LME official cash settlement was $12,280/t on Dec 31"
+    }
+   ]
+  },
+  {
+   "id": "evt-haier-dc-research-shenzhen",
+   "title": "海尔在深圳成立数据中心研究院、建液冷/CDU实验室",
+   "title_en": "Haier sets up a data center research institute in Shenzhen with liquid-cooling/CDU labs",
+   "status": "已通知",
+   "seed": false,
+   "timeline": [
+    {
+     "date": "2027-01-02",
+     "change": "海尔12-29在深圳成立数据中心研究院，首期建液冷、氟泵、预制化实验室与电磁兼容实验室，预计2027年3月建成；数据中心业务收入截至2026年11月同比+165%",
+     "text_en": "Haier set up a data center research institute in Shenzhen on Dec 29, with first-phase liquid-cooling, fluoropump and prefabrication labs plus an EMC lab, due Mar 2027; data center revenue grew 165% YoY through Nov 2026"
+    }
+   ]
+  },
+  {
+   "id": "evt-hanggang-dc-south-2026",
+   "title": "杭钢股份拟投19.26亿元建浙江云计算数据中心南区（约70.4MW）",
+   "title_en": "Hanggang to invest RMB 1.926bn in Zhejiang Cloud data center south zone (about 70.4MW)",
+   "status": "已通知",
+   "seed": false,
+   "timeline": [
+    {
+     "date": "2027-01-02",
+     "change": "杭钢股份12-30公告：全资子公司拟投19.26亿元（不含服务器）自建数据中心南区，装机约70.4MW，拟2027-01-31开工、建设期约24个月",
+     "text_en": "Hanggang announced Dec 30 that a wholly owned subsidiary will invest RMB 1.926bn (excluding servers) in a self-built data center south zone of about 70.4MW, starting Jan 31, 2027 over about 24 months"
     }
    ]
   }
@@ -6936,5 +6984,5 @@
   "已落地",
   "已失效"
  ],
- "updated": "2026-12-31"
+ "updated": "2027-01-02"
 }
