@@ -15,7 +15,7 @@
   "status ball-valves 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
   "status bearings-springs 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
   "status communication-modules 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status connectors-harnesses 2027-01-02 detail: TE全球价格调整2027-01-04实施倒计时3天，统一幅度仍未披露",
+  "status connectors-harnesses 2027-01-02 detail: TE全球价格调整2027-01-04实施倒计时2天，统一幅度仍未披露",
   "status control-valves 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
   "status copper-silver 2027-01-02 detail: LME官方现金结算价12-31为12,280美元/吨（较12-30 +295美元",
   "status copper-silver 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
@@ -28,7 +28,7 @@
   "status hot-roll-steel-coil-sheet 2027-01-02 detail: 12-31期货与现货背离：沪铝主力收18,070元/吨涨1.23%，SMM A0",
   "status igbt-modules 2027-01-02 detail: ST/NXP/瑞萨调价已于01-01生效进入执行，公开口径仍无统一涨幅与料号清单",
   "status intrusion-sensors 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
-  "status magnetic-bearings 2027-01-02 detail: Schaeffler轴承涨价至多6%今日生效（既定锚点）；其余电机/风机/水泵/",
+  "status magnetic-bearings 2027-01-02 detail: Schaeffler轴承涨价至多6%已生效；其余电机/风机/水泵/传感器窗口内无",
   "status memory 2027-01-02 detail: TrendForce 12-29：2027Q1一般型DRAM合约价环比+3%–8",
   "status microchannel 2027-01-02 detail: 排查无异常：三花/盾安/银轮窗口内无涨价缺货动态",
   "status nylon-resin 2027-01-02 detail: Tier B第6批13项排查无实质异常：Ball Valves、Communic",
@@ -328,7 +328,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 19,
-   "entries_90d": 63,
+   "entries_90d": 64,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -415,7 +415,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 25,
-   "entries_90d": 56,
+   "entries_90d": 57,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -942,7 +942,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 19,
-   "entries_90d": 55,
+   "entries_90d": 56,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -1462,16 +1462,16 @@
     {
      "label_zh": "调价临近",
      "label_en": "Update",
-     "value_zh": "TE全球价格调整2027-01-04实施倒计时3天，统一幅度仍未披露",
+     "value_zh": "TE全球价格调整2027-01-04实施倒计时2天，统一幅度仍未披露",
      "value_en": null,
      "date": "2027-01-02"
     },
     {
-     "label_zh": "供应紧张",
-     "label_en": "Tight supply",
-     "value_zh": "TE 2027-01-04全球调价倒计时4天，渠道通知未披露统一幅度，TTI/Edgewater预估渠道价+3%-4%（分销商预估）；通知至生效日之间订单可能受接单量限制",
-     "value_en": "TE's global price adjustment on 2027-01-04 is 4 days away; channel notices disclose no uniform magnitude, and TTI/Edgewater estimate channel prices +3%-4% (distributor estimates); orders between notice and the effective date may face order-intake limits",
-     "date": "2026-12-31"
+     "label_zh": "调价临近",
+     "label_en": "Update",
+     "value_zh": "TE全球价格调整2027-01-04实施倒计时3天，统一幅度仍未披露",
+     "value_en": "TE's global price adjustment takes effect 2027-01-04, 3 days away; the uniform percentage is still undisclosed",
+     "date": "2027-01-01"
     }
    ],
    "active_warnings": [],
@@ -1497,7 +1497,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 28,
-   "entries_90d": 65,
+   "entries_90d": 66,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -3723,7 +3723,7 @@
     {
      "label_zh": "涨价生效",
      "label_en": "Update",
-     "value_zh": "Schaeffler轴承涨价至多6%今日生效（既定锚点）；其余电机/风机/水泵/传感器窗口内无新函件",
+     "value_zh": "Schaeffler轴承涨价至多6%已生效；其余电机/风机/水泵/传感器窗口内无新函件",
      "value_en": null,
      "date": "2027-01-02"
     }
@@ -3736,7 +3736,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 12,
-   "entries_90d": 47,
+   "entries_90d": 48,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -5839,7 +5839,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 25,
-   "entries_90d": 56,
+   "entries_90d": 57,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -5882,7 +5882,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 18,
-   "entries_90d": 41,
+   "entries_90d": 42,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -5954,7 +5954,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 18,
-   "entries_90d": 42,
+   "entries_90d": 43,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -5997,7 +5997,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 18,
-   "entries_90d": 41,
+   "entries_90d": 42,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -6149,7 +6149,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 25,
-   "entries_90d": 64,
+   "entries_90d": 65,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
@@ -7748,7 +7748,7 @@
     "snapshot_date": "2026-10-04"
    },
    "risk_score": 25,
-   "entries_90d": 64,
+   "entries_90d": 65,
    "last_seen": "2027-01-02",
    "updated": "2027-01-02"
   },
