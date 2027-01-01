@@ -2,11 +2,6 @@
   "note": "口径：LME 铜/铝均为 3 月期收盘价（美元/吨，Westmetall 历史表 \"3 months\" 列）；美元/人民币为中国外汇交易中心人民币汇率中间价（USD/CNY，4 位小数）。早报明写值（src=brief）优先；公开源（src=westmetall / chinamoney / conv）补缺失日期，且重叠日期相对偏差 >0.5% 时改用公开源值（早报原值保留在该点的 brief_value 字段）。白银：Westmetall Fine Silver 定盘（欧元/公斤）经欧洲央行 EUR/USD 参考汇率换算为美元/盎司（×31.1035/1000），src=conv。第九节专题大图另用近 1 年窗口序列：沪铜主力连续日收盘（新浪期货转上期所数据，src=sina）与 LME 铜 3M 近 1 年（Westmetall，src=westmetall）。冷媒现货：早报每日核实的华东 R32/R410A 现货区间中间价（元/吨，src=brief；区间 low/high 记于各点），滚动近 1 年窗口。重叠日期已交叉核对，偏差明细见 gen-series.py 运行输出。",
   "copper_lme_usd_t": [
     {
-      "date": "2025-12-31",
-      "value": 12466,
-      "src": "westmetall"
-    },
-    {
       "date": "2026-01-02",
       "value": 12511,
       "src": "westmetall"
@@ -1273,14 +1268,14 @@
       "date": "2026-12-30",
       "value": 12016.5,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-31",
+      "value": 12100,
+      "src": "westmetall"
     }
   ],
   "aluminium_lme_usd_t": [
-    {
-      "date": "2025-12-31",
-      "value": 2990,
-      "src": "westmetall"
-    },
     {
       "date": "2026-01-02",
       "value": 3010.5,
@@ -2540,14 +2535,14 @@
       "date": "2026-12-30",
       "value": 2532,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-31",
+      "value": 2465.5,
+      "src": "westmetall"
     }
   ],
   "usdcny": [
-    {
-      "date": "2025-12-31",
-      "value": 7.0288,
-      "src": "chinamoney"
-    },
     {
       "date": "2026-01-05",
       "value": 7.023,
@@ -5063,11 +5058,6 @@
   ],
   "copper_shfe_cny_t": [
     {
-      "date": "2025-12-31",
-      "value": 98240,
-      "src": "sina"
-    },
-    {
       "date": "2026-01-05",
       "value": 101350,
       "src": "sina"
@@ -6279,11 +6269,6 @@
     }
   ],
   "copper_lme_1y_usd_t": [
-    {
-      "date": "2025-12-31",
-      "value": 12466,
-      "src": "westmetall"
-    },
     {
       "date": "2026-01-02",
       "value": 12511,
@@ -7543,14 +7528,14 @@
       "date": "2026-12-30",
       "value": 12016.5,
       "src": "westmetall"
+    },
+    {
+      "date": "2026-12-31",
+      "value": 12100,
+      "src": "westmetall"
     }
   ],
   "steel_rb_cny_t": [
-    {
-      "date": "2025-12-31",
-      "value": 3122,
-      "src": "sina"
-    },
     {
       "date": "2026-01-05",
       "value": 3104,
@@ -9003,15 +8988,15 @@
   "percentiles": {
     "usdcny": {
       "pct": 0,
-      "n": 243,
+      "n": 242,
       "date": "2026-12-31",
       "value": 6.6988
     },
     "aluminium_lme_usd_t": {
       "pct": 0,
       "n": 253,
-      "date": "2026-12-30",
-      "value": 2532
+      "date": "2026-12-31",
+      "value": 2465.5
     },
     "silver_usd_oz": {
       "pct": 0,
@@ -9021,21 +9006,21 @@
     },
     "steel_rb_cny_t": {
       "pct": 2,
-      "n": 243,
+      "n": 242,
       "date": "2026-12-31",
       "value": 2946
     },
     "copper_shfe_cny_t": {
-      "pct": 21,
-      "n": 243,
+      "pct": 20,
+      "n": 242,
       "date": "2026-12-31",
       "value": 98950
     },
     "copper_lme_1y_usd_t": {
-      "pct": 6,
+      "pct": 7,
       "n": 253,
-      "date": "2026-12-30",
-      "value": 12016.5
+      "date": "2026-12-31",
+      "value": 12100
     }
   }
 }
