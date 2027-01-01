@@ -1,7 +1,7 @@
 {
  "version": 1,
- "as_of": "2027-01-01",
- "generated_for": "2027-01-01",
+ "as_of": "2027-01-02",
+ "generated_for": "2027-01-02",
  "triggers": [
   {
    "id": "r32-65000-stockup",
@@ -20,8 +20,8 @@
    "name_en": "ChemPriceHub table stale >21d - callout",
    "caliber_zh": "ChemPriceHub 最新价表发布超 21 天未更新即点名",
    "caliber_en": "Named once the latest ChemPriceHub price table is over 21 days old",
-   "current": "29 天",
-   "current_date": "2027-01-01",
+   "current": "30 天",
+   "current_date": "2027-01-02",
    "status": "triggered",
    "triggered_on": "2026-12-25"
   },
@@ -32,7 +32,7 @@
    "caliber_zh": "2027-01-31 判定：源站未恢复 10 品周均价表则撤表、改散文周关键数",
    "caliber_en": "Decision on 2027-01-31: retire the table if the 10-product weekly table has not resumed",
    "current": "尚未恢复（散文周最新 2026-12-18–12-24，R410A 周均价 56500 元/吨）",
-   "current_date": "2027-01-01",
+   "current_date": "2027-01-02",
    "status": "watching",
    "triggered_on": null
   },
